@@ -1,0 +1,12 @@
+#####"Discard Old Builds" plugin
+A great plugin to clean up the old builds. You can configure it to keep the build logs/reports for ever or a big number, but keep the artifacts only for the last 5 days (or any smaller number). Another way to clean up the repository is to use Git Plugin, with additional behavior of "Wipe out repository & force clone". 
+
+
+#####"Parameterized builds"
+You can add parameter to a jenkins job. Once a parameter is added to the job, when the job is started, you need to provide a value for the parameter and continue the build. It is a good way to allow customized builds without creating multiple jobs. For example, you can check "This build is parameterized" option, and then add a "choice" parameter of name "BuildConfiguration", and give it a list of values such as "Debug", "Release" and "Distribution". Once a job is started, you will be presented the choice and continue. The parameter is available to other parts of the job as "${BuildConfiguration}". 
+
+#####"Build triggers"
+You can use this setting to configure when a new build is made, either periodically (using value like "H 23 * * *, to build every night at 23:00) or "Build when a change is pushed to GitHub". 
+
+#####"Build Name Setter" plugin
+You can use this plugin to set a more meaningful build name, like "1.9.${BUILD_NUMBER}", instead of by default "${BUILD_NUMBER}". 
