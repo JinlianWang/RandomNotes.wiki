@@ -1,3 +1,5 @@
+This code snip covers how to merge a pull request from development branch to master branch. 
+
 #####Step 1: From your project repository, bring in the changes and test.
 
 ```
