@@ -1,3 +1,11 @@
+#####Jenkins workspace folder
+
+Jenkins workspace folder is a very important folder to look at to debug the jenkins build. It contains the source code checkouts, build folder and build artifacts. The build script root is the folder. 
+
+```
+/Users/[user login]/builds/jobs/[job name]/workspace
+```
+
 #####"Discard Old Builds" plugin
 A great plugin to clean up the old builds. You can configure it to keep the build logs/reports for ever or a big number, but keep the artifacts only for the last 5 days (or any smaller number). Another way to clean up the repository is to use Git Plugin, with additional behavior of "Wipe out repository & force clone". 
 
