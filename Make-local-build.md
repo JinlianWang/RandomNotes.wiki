@@ -1,5 +1,7 @@
 #####1. Prerequisites
+
 1). use `xcodebuild -showsdks` to get a list of sdk. 
+
 2). set up the right provisioning profile in xcode project. 
 
 #####2. Pick the right SDK
