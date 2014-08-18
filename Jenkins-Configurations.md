@@ -5,6 +5,8 @@ A great plugin to clean up the old builds. You can configure it to keep the buil
 #####"Parameterized builds"
 You can add parameter to a jenkins job. Once a parameter is added to the job, when the job is started, you need to provide a value for the parameter and continue the build. It is a good way to allow customized builds without creating multiple jobs. For example, you can check "This build is parameterized" option, and then add a "choice" parameter of name "BuildConfiguration", and give it a list of values such as "Debug", "Release" and "Distribution". Once a job is started, you will be presented the choice and continue. The parameter is available to other parts of the job as "${BuildConfiguration}". 
 
+To pass it to a gradle build script, you will set "-PBuildConfiguration=${BuildConfiguration}" as the switch and access the value in gradle xcode plugin as 'configuration=BuildConfiguration'.  
+
 #####"Build triggers"
 You can use this setting to configure when a new build is made, either periodically (using value like "H 23 * * *, to build every night at 23:00) or "Build when a change is pushed to GitHub". 
 
