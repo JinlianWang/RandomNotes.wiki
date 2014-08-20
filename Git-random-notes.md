@@ -1,0 +1,1 @@
+1. Use `git tag -d [tagname]` to delete a tag and then use `git push --tags` to push it. 
