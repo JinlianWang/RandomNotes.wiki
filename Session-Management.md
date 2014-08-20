@@ -1,2 +1,3 @@
 * [Open Web Application Security Project](https://www.owasp.org/index.php/Main_Page) has a very good [article on session management](https://www.owasp.org/index.php/Session_Management_Cheat_Sheet). Even though it is written for web, many concepts are applicable to mobile applications.  
 * Another good article on the Session Management [best practice](http://searchsecurity.techtarget.com/feature/State-based-attacks-Session-management). 
+* [A good video on session management](https://www.youtube.com/watch?v=gxHnUO0sVBw). 
