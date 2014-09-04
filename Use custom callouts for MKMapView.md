@@ -15,6 +15,7 @@
 
     return pinView;
 }
+```
 
 ##### 3. Implement this method in the same map view delegate to return the custom callout, a custom popover. Note that the callout direction and size can be customized as well as in related code below. 
 
