@@ -1,4 +1,8 @@
-##### 1. Add annotations to the map view, like: `[self.mapView addAnnotations:(**an array of annotation objects that implement MKAnnotation protocol**)];`
+##### 1. Add annotations to the map view, like: 
+```
+[self.mapView addAnnotations:(**an array of annotation objects that implement MKAnnotation protocol**)];
+```
+
 ##### 2. In the delegate of map view, implement this method to return the AnnotationView, aka, PinView. Please note the pinView.canShowCallout is set to NO, so that it will not show the default callout. 
 ```
 -(MKAnnotationView *)mapView:(MKMapView *)mapView viewForAnnotation:(id<MKAnnotation>)annotation
