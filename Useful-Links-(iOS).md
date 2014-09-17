@@ -1,0 +1,1 @@
+* [Handling unhandled exceptions and signals](http://www.cocoawithlove.com/2010/05/handling-unhandled-exceptions-and.html): A very nice article over logging when the app crashes. Amazingly helpful!
