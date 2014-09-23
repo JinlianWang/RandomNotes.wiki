@@ -1,4 +1,4 @@
-A very good reading material here: [](http://www.informit.com/articles/article.aspx?p=2150667). In summary, there are 3 strategies commonly used depending on how much scheme has changed and/or how much flexibility you want while migration. Before discussing the migration strategies, assume that you have done the following:
+A very good reading material here: [Learning Core Data for iOS: Managed Object Model Migration](http://www.informit.com/articles/article.aspx?p=2150667). In summary, there are 3 strategies commonly used depending on how much scheme has changed and/or how much flexibility you want while migration. Before discussing the migration strategies, assume that you have done the following:
 
 * You have already added a new model version (through menu Editor/Add Model Version) and make the necessary model changes;
 * You have set the current model version to the newly created model version in the above step (select the .xcdatamodeld file and in the file inspector, there is a dropdown listing all available model versions). 
