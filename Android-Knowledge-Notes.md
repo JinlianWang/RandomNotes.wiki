@@ -7,3 +7,18 @@ A good note: If you're just passing objects around then Parcelable was designed 
 2) [Start another activity for result or no result](http://stackoverflow.com/questions/10407159/how-to-manage-start-activity-for-result-on-android)
 
 A very good explanation over the process of how to start an activity through Activity.startActivityForResult, and handle either the second activity returns a result or in cases that the second activity is canceled (no result is returned), through the usage of request code, result code and Activity.onActivityResult. 
+
+3) [Using lists in Android (ListView) - Tutorial](http://www.vogella.com/tutorials/AndroidListView/article.html)
+
+An adapter is the Android counterpart of table view delegate/data source in iOS. It can be seen from the constructor of ArrayAdapter (which extends BaseAdapter that implements ListAdapter), `public ArrayAdapter (Context context, int resource, T[] objects)`. It takes an array of objects, and provides a list of methods for ListView to query for various information, most importantly, the `public View getView (int position, View convertView, ViewGroup parent)' method which provides each item view for rendering the ListView. 
+
+To monitor the touch/tap of a particular item/entry of ListView, the following code snip shows how:
+
+```
+listView.setOnItemClickListener(new OnItemClickListener() {
+    public void onItemClick(AdapterView<?> parent, View view, int position, long id) {
+        selectedFooListItem = (FooListItem) listView.getItemAtPosition(position);
+        gotoDetailActivity(selectedFooListItem);
+    }
+});
+```
