@@ -1,6 +1,6 @@
-* ps -ax | grep http
-* kill 91
-* pwd
+* `ps -ax | grep http`
+* `kill 91`
+* `pwd`
 * `defaults write com.apple.finder AppleShowAllFiles TRUE` to show every hidden files
 * `SHIFT+CMD+G` to bring up the go to dialog in finder
 * vi .bash_profile, `i` to get into edit mode, `esc`to command mode, `wq`to save and quit, `q`to quit, `q!` to force quit
