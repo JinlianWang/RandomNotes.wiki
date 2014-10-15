@@ -46,3 +46,12 @@ Intent i= new Intent(context, MyService.class);
 i.putExtra("KEY1", "Value to be used by the service");
 context.startService(i);
 ```
+
+6) Android emulator keeps spinning new instances
+
+This is one of most common emulator bugs - emulator is acting up. You can use the following command to reset the emulator:
+
+```
+adb kill-server
+sudo adb device
+```
