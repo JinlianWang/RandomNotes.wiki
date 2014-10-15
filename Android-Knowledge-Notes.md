@@ -26,3 +26,23 @@ listView.setOnItemClickListener(new OnItemClickListener() {
 4) [How to install a apk to device from PC](http://stackoverflow.com/questions/9718104/how-to-install-apk-from-pc)
 
 Couple ways: a) Through `adb install path-to-apk` command; b) Sent to gmail android client; c) Host it on web server and links to apk file; d) File manager app + copy to SD card. 
+
+5) [Android Service](http://www.vogella.com/tutorials/AndroidServices/article.html)
+
+Why do we need a service??? A service is declared in AndroidManifest.xml like Activity does:
+```
+<service
+  android:name="MyService"
+  android:icon="@drawable/icon"
+  android:label="@string/service_name"
+  >
+</service> 
+```
+And it is usually started in Activity or Application or other Android components, using Intent:
+```
+// use this to start and trigger a service
+Intent i= new Intent(context, MyService.class);
+// potentially add data to the intent
+i.putExtra("KEY1", "Value to be used by the service");
+context.startService(i);
+```
