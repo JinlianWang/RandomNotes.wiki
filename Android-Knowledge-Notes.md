@@ -57,3 +57,4 @@ sudo adb device
 ```
 
 7) Use this command `adb shell input text 'my string'` to copy and paste text to Android emulator
+8) [Parsing XML Data](http://developer.android.com/training/basics/network-ops/xml.html). In Android, the xml can be parsed using XmlPullParser. It works just like going through a string of information in serial,looking for the information that is needed. It probably does in this way to save the memory. To parse JSON though, it does differently, everything is loaded in memory, by creating a [JSONObject](http://developer.android.com/reference/org/json/JSONObject.html). 
