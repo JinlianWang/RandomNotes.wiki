@@ -1,1 +1,2 @@
 1. Use `git tag -d [tagname]` to delete a tag and then use `git push --tags` to push it. 
+2. FileMerge is the diff tool coming with Mac OX by default but it is not working great at times. You can use the DiffMerge which is better, and [here tells how to install it on mac](http://twobitlabs.com/2011/08/install-diffmerge-git-mac-os-x/). After the installation is done, go to SourceTree/Preferences/Diff section, and pick DiffMerge as the visual diff and merge tool. You are good to go. 
