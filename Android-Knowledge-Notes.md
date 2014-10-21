@@ -53,7 +53,7 @@ This is one of most common emulator bugs - emulator is acting up. You can use th
 
 ```
 adb kill-server
-sudo adb device
+sudo adb devices
 ```
 
 7) Use this command `adb shell input text 'my string'` to copy and paste text to Android emulator. 
