@@ -70,7 +70,7 @@ sudo adb devices
 
 * Design challenges/questions 2: How an upgrade is handled? Probably can rely on some schema upgrade action class, in which there will be an upgrade method without would call the SQLiteDatabase instance to perform upgrade actions, say adding a new column. 
 
-10)Like NSUserDefaults in iOS, [SharedPreferences](http://developer.android.com/reference/android/content/SharedPreferences.html) provide a way to store user preferences across application launch. Likewise, the preferences are deleted once the app is deleted (but stay the same when app is upgraded). If you need to have some storage option that persists across application delete/removal, try to use external storage or network/server storage, see [Data Storage](
+10) Like NSUserDefaults in iOS, [SharedPreferences](http://developer.android.com/reference/android/content/SharedPreferences.html) provide a way to store user preferences across application launch. Likewise, the preferences are deleted once the app is deleted (but stay the same when app is upgraded). If you need to have some storage option that persists across application delete/removal, try to use external storage or network/server storage, see [Data Storage](
 http://developer.android.com/guide/topics/data/data-storage.html). 
 
 The following code snippets show how to read/write preferences:
@@ -87,4 +87,4 @@ edit.putString(key, value);
 edit.commit();
 ```
 
-There are some variations of shared preference, like Activity preferences, see more discussion [Here](http://stackoverflow.com/questions/3310066/making-data-persistent-in-android)
+There are some variations of shared preference, like Activity preferences, see more discussion [Here](http://stackoverflow.com/questions/3310066/making-data-persistent-in-android). 
