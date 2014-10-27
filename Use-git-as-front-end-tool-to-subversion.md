@@ -1,4 +1,4 @@
-Cited from [Effectively Using Git With Subversion](http://viget.com/extend/effectively-using-git-with-subversion):
+Cited from [Effectively Using Git With Subversion](http://viget.com/extend/effectively-using-git-with-subversion) with some additions of my own experience: 
 
 1. Clone SVN into Git: `git svn clone -s http://example.com/my_subversion_repo local_dir`. Note: if the remote subversion are not standard layout, do not use `-s` flag. 
 
