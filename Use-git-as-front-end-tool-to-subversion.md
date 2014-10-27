@@ -14,4 +14,11 @@ Cited from [Effectively Using Git With Subversion](http://viget.com/extend/effec
 
 You can also use SourceTree to check out Subversion repo and treat it as a Git repo locally. Follow the same process of checking out a Git repo, you can check out a Subversion repo and treat it locally as Git repo. Follow the Git process to make change and commit locally and use Push menu to push it to Subversion as exactly the same as if the remote repo is Git-based. 
 
-Note: for Maverick, there is some bug about Subversion/Ruby according to this [article](http://blog.victorquinn.com/fix-git-svn-in-mountain-lion). Follow the steps to fix it and source tree would work fine. 
+Note: For Maverick, there is some bug about Subversion/Ruby according to this [article](http://blog.victorquinn.com/fix-git-svn-in-mountain-lion). Follow the steps to fix it and source tree would work fine. 
+
+Note: For Yosemite, I also run into some other problems (with error message like "Can't locate SVN/Core.pm in .....") that prevents me from committing or rebasing through SourceTree (though the command line works), I fixed it by following [this tip](https://confluence.atlassian.com/display/SOURCETREEKB/git-svn+problems+on+Mavericks), by changing the version from 5.16 to 5.18 though as the following commands:
+
+```
+sudo ln -s  /Applications/Xcode.app/Contents/Developer/Library/Perl/5.18/darwin-thread-multi-2level/SVN /System/Library/Perl/Extras/5.18/SVN
+sudo ln -s /Applications/Xcode.app/Contents/Developer/Library/Perl/5.18/darwin-thread-multi-2level/auto/SVN/ /System/Library/Perl/Extras/5.18/auto/SVN
+```
