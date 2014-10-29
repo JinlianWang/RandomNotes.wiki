@@ -94,3 +94,38 @@ There are some variations of shared preference, like Activity preferences, see m
 It contains two parts, [Part 1](http://neilgoodman.net/2011/12/26/modern-techniques-for-implementing-rest-clients-on-android-4-0-and-below-part-1/) is to use [Loaders](http://developer.android.com/reference/android/content/CursorLoader.html) and [Part 2](http://neilgoodman.net/2012/01/01/modern-techniques-for-implementing-rest-clients-on-android-4-0-and-below-part-2/) is to talk about [Using Service](http://developer.android.com/reference/android/app/IntentService.html). In general, Service is more preferable to Loaders, due to the nature of REST calls: it calls web services which can take long(not short lived), which fits well due to the very difference of Service and Loaders. Service lives outside the Activity’s life cycle and so can take as long as the REST calls needs, while for Loader’s case, it is tightly tied to the life cycles of Activity (through Loader Manager) and so not fit with REST calls. You do not want your REST calls to be finished and started when your Activity is restarted. However, the Loaders are a very good fit for loading SQLite databases and also local content providers, say Contacts, which also provides . A good reference for Loaders is on [Android API Guide](http://developer.android.com/guide/components/loaders.html). Two good tutorials, [Vogella Turoial on SQLiteDatabase, ContentProvider and Loaders](http://www.vogella.com/tutorials/AndroidSQLite/article.html), and this [tutorial](http://www.grokkingandroid.com/using-loaders-in-android/) explains the concept and API very clearly. 
 
 To make a REST call, URLConnection or HttpClient is previously used, however, with [Volley Library](http://developer.android.com/training/volley/index.html), it does not make sense anymore to rebuild the wheels for your app since Volley offers so many support for all kinds of usage scenarios(though it is not heavy at all), in particular, the automatic scheduling, prioritization and canceling. 
+
+12) [How to create Context Menu in Android](http://www.stealthcopter.com/blog/2010/04/android-context-menu-example-on-long-press-gridview/)
+
+It is a very good article about how to create a simple set of context menu. It contains 3 steps. First, register a view for context menu. 
+```
+Button btn = (Button) findViewById(R.id.button_example);  
+registerForContextMenu(btn); 
+```
+
+Secondly, override the onCreateContextMenu method to create the menu when long pressed event happens on the view: 
+```
+ @Override  
+   public void onCreateContextMenu(ContextMenu menu, View v,ContextMenuInfo menuInfo) {  
+super.onCreateContextMenu(menu, v, menuInfo);  
+    menu.setHeaderTitle("Context Menu");  
+    menu.add(0, v.getId(), 0, "Action 1");  
+    menu.add(0, v.getId(), 0, "Action 2");  
+}  
+```
+Thirdly, handle the event when the menu is selected:
+```
+   @Override  
+public boolean onContextItemSelected(MenuItem item) {  
+        if(item.getTitle()=="Action 1"){function1(item.getItemId());}  
+    else if(item.getTitle()=="Action 2"){function2(item.getItemId());}  
+    else {return false;}  
+return true;  
+}  
+```
+
+When handling the event, the MenuItem can also contains the MenuInfo which contains extra info where the context menu happens, for example a particular item in ListView:
+```
+AdapterContextMenuInfo info = (AdapterContextMenuInfo) item.getMenuInfo();
+int position = info.position; //the position in the adapter for which the context menu is being displayed.
+```
