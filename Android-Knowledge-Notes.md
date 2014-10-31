@@ -129,3 +129,25 @@ When handling the event, the MenuItem can also contains the MenuInfo which conta
 AdapterContextMenuInfo info = (AdapterContextMenuInfo) item.getMenuInfo();
 int position = info.position; //the position in the adapter for which the context menu is being displayed.
 ```
+
+13) [Application](http://developer.android.com/reference/android/app/Application.html) and [Application Declaration in AndroidManifest.xml](http://developer.android.com/guide/topics/manifest/application-element.html)
+
+Application plays a special role in Android app and it has two special characteristics. It is instantiated before any other app components, like Activity, Service or Receiver is created. And it is accessible from any other components through `getApplication` in Activity/Service and `(Application)view.getContext().getApplicationContext()`.  
+
+Due to the above two special characteristics, we usually initialize the model layer, the communication layer, the service layer (web services, database connection, business models, shared/user preferences, session management, etc.) in onCreate of your custom application object, and provide global access to other components of the applications. 
+
+[This article](http://yakivmospan.wordpress.com/2014/04/17/best-practice-application/) provides a very good summary of the best practices. It also provides two other usage of Application: 1) You can monitor when the application goes to background(through ComponentCallbacks2.TRIM_MEMORY_UI_HIDDEN flag); 2) You can monitor when the application is totally off by counting all activities are destroyed (through Application.ActivityLifecycleCallbacks). You can create and use a custom application in two steps:
+```
+public class App extends Application {
+    // your logic goes here
+}
+```
+And Initialize your custom Application in manifest (just add name tag that should matches your Application path)
+```
+<!--AndroidManifest.xml-->
+<application
+    android:name="yourpackage.App"
+    android:icon="@drawable/ic_launcher"
+    android:label="@string/app_name"
+    android:theme="@style/AppTheme">
+```
