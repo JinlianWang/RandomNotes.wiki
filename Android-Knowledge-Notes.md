@@ -136,7 +136,7 @@ Application plays a special role in Android app and it has two special character
 
 Due to the above two special characteristics, we usually initialize the model layer, the communication layer, the service layer (web services, database connection, business models, shared/user preferences, session management, etc.) in onCreate of your custom application object, and provide global access to other components of the applications. 
 
-[This article](http://yakivmospan.wordpress.com/2014/04/17/best-practice-application/) provides a very good summary of the best practices. It also provides two other usage of Application: 1) You can monitor when the application goes to background(through ComponentCallbacks2.TRIM_MEMORY_UI_HIDDEN flag); 2) You can monitor when the application is totally off by counting all activities are destroyed (through Application.ActivityLifecycleCallbacks). You can create and use a custom application in two steps:
+[BEST PRACTICE: APPLICATION](http://yakivmospan.wordpress.com/2014/04/17/best-practice-application/) provides a very good summary of the best practices. It also provides two other usage of Application: 1) You can monitor when the application goes to background(through ComponentCallbacks2.TRIM_MEMORY_UI_HIDDEN flag); 2) You can monitor when the application is totally off by counting all activities are destroyed (through Application.ActivityLifecycleCallbacks). You can create and use a custom application in two steps:
 ```
 public class App extends Application {
     // your logic goes here
