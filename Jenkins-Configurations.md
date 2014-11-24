@@ -20,3 +20,27 @@ You can use this setting to configure when a new build is made, either periodica
 
 #####"Build Name Setter" plugin
 You can use this plugin to set a more meaningful build name, like "1.9.${BUILD_NUMBER}", instead of by default "${BUILD_NUMBER}". 
+
+#####Environment Variables
+
+${BUILD_NUMBER} and ${SVN_REVISION} are available as part of Jenkins environment variable. They can be used as part of your build name or build artifacts name. 
+
+#####[Mask Passwords Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Mask+Passwords+Plugin) 
+
+Very useful to hide your passwords instead of exposing it on the console or shell scripts. 
+
+#####[Environment Variables Inject Plugin](https://wiki.jenkins-ci.org/display/JENKINS/EnvInject+Plugin)
+
+Very useful to inject a bunch of environment variables into the jenkins to be able throughout the job configuration. 
+
+#####[SCP Plugin](https://wiki.jenkins-ci.org/display/JENKINS/SCP+plugin)
+
+ Allows to upload build artifacts to repository sites using SCP (SSH) protocol. 
+
+#####[Navigator Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Naginator+Plugin)
+
+Allows to retry after build failures. 
+
+#####[Parameterized Trigger Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Parameterized+Trigger+Plugin)
+
+Allows to trigger other projects after the successful completion of the job. 
