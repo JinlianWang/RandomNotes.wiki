@@ -8,3 +8,4 @@
 * Add shortcut to ADB: `export PATH=$PATH:/Applications/Development/adt-bundle-mac-x86_64-20140702/sdk/platform-tools`
 * echo "password" | sudo -S ls
 * echo "good" > test.txt
+* CFBundleShortVer=$(/usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "$WORKSPACE/iPhone/ConcurMobile Gov Enterprise-Info.plist")
