@@ -151,3 +151,38 @@ And Initialize your custom Application in manifest (just add name tag that shoul
     android:label="@string/app_name"
     android:theme="@style/AppTheme">
 ```
+
+14) How to use dialog in Android? 
+
+There are two ways to display a [Dialog](http://developer.android.com/reference/android/app/Dialog.html) in Android, with fragment and without fragment. The later is recommended since it integrates well with the fragment concept and better management with Activity lifecycle. 
+
+To use a dialog without a fragment, you override the `protected Dialog onCreateDialog(int id)` method to return a dialog. The dialog can be created by instantiating a dialog directly or it can be created through 
+
+```
+ProgressDialog pDialog = new ProgressDialog(this);
+pDialog.setMessage(...);
+pDialog.setIndeterminate(true);
+pDialog.setCancelable(true);
+pDialog.setOnCancelListener(new OnCancelListener() {
+....
+});
+dialog = pDialog;
+return dialog;
+```
+
+or through dialog builder
+
+```
+AlertDialog.Builder dlgBldr = new AlertDialog.Builder(this);
+dlgBldr.setTitle(getErrorMsg());
+dlgBldr.setPositiveButton(getText(R.string.okay), new DialogInterface.OnClickListener() {
+      public void onClick(DialogInterface dialog, int which) {
+           dialog.dismiss();
+      }
+});
+return dlgBldr.create();
+```
+
+Once the dialog creation logic is done in onCreateDialog method, you can display a dialog through `public final void showDialog(int id) ` or ` public final boolean showDialog(int id, Bundle args)`, dismiss it through ` public final void dismissDialog(int id)`, or remove it through `public final void removeDialog(int id) `. 
+
+You can also prepare a dialog every time before it is being shown through `protected void onPrepareDialog(int id, Dialog dialog, Bundle args)`. 
