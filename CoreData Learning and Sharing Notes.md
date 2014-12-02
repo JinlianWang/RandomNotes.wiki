@@ -1,3 +1,5 @@
+#### CoreData Migration Strategies
+
 A very good reading material here: [Learning Core Data for iOS: Managed Object Model Migration](http://www.informit.com/articles/article.aspx?p=2150667). In summary, there are 3 strategies commonly used depending on how much scheme has changed and/or how much flexibility you want while migration. Before discussing the migration strategies, assume that you have done the following:
 
 * You have already added a new model version (through menu Editor/Add Model Version) and make the necessary model changes;
@@ -29,3 +31,19 @@ To create a mapping model, use New/File/CoreData/Mapping Model. Within the mappi
 ###### Migration Manager (by using NSMigrationManager) 
 
 The biggest reason to use the migration manager strategy over mapping model is that you can have more controls over the migration process, for example, notifying user the migration progress. To do so, You still need a mapping model, in addition to it, you have to put in some code to monitor the migration progress (through key value observing migrationProgress property of NSMigrationManager). 
+
+#### CoreData Code Naming/Organizaing Strategies
+
+A very good learning material: [Organising Core Data for iOS](http://blog.chrismiles.info/2011/06/organising-core-data-for-ios.html). Couple major points:
+
+1) Create a Models folder and a ManagedObjects subfolder. 
+2) Separate customized logic into categories implementation of auto-generated model classes, which often contains helper methods to query, insert, update and delete data in Core Data. Name the model as "MOxxx" and the categories as "MOxxx + Management".
+3) Put auto-generated managed object classes (.h and .m) inside ManagedObjects subfolder and categories into Models folder.
+
+By organizing in this way, the auto-generated managed object classes can be re-generated anytime necessary without overwriting the customized logic/implementation. 
+
+#### Other learning materials
+
+#####[Core Data Learning](http://code.tutsplus.com/categories/core-data)
+
+It contains new Core Data enhancements in iOS 8. 
