@@ -37,7 +37,9 @@ The biggest reason to use the migration manager strategy over mapping model is t
 A very good learning material: [Organising Core Data for iOS](http://blog.chrismiles.info/2011/06/organising-core-data-for-ios.html). Couple major points:
 
 1) Create a Models folder and a ManagedObjects subfolder. 
+
 2) Separate customized logic into categories implementation of auto-generated model classes, which often contains helper methods to query, insert, update and delete data in Core Data. Name the model as "MOxxx" and the categories as "MOxxx + Management".
+
 3) Put auto-generated managed object classes (.h and .m) inside ManagedObjects subfolder and categories into Models folder.
 
 By organizing in this way, the auto-generated managed object classes can be re-generated anytime necessary without overwriting the customized logic/implementation. 
