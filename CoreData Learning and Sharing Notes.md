@@ -44,6 +44,35 @@ A very good learning material: [Organising Core Data for iOS](http://blog.chrism
 
 By organizing in this way, the auto-generated managed object classes can be re-generated anytime necessary without overwriting the customized logic/implementation. 
 
+#### [Groupby and Count Results](http://mattconnolly.wordpress.com/2012/06/21/ios-core-data-group-by-and-count-results/)
+
+A very good article explains how to do group by, in particular, count. Say, if you want to execute the following SQL:
+
+```
+SELECT `Status`, COUNT(*) FROM `Records` GROUP BY `Status`
+```
+
+and the code shall be:
+
+```
+NSEntityDescription* entity = [NSEntityDescription entityForName:@"Record"
+                                          inManagedObjectContext:myManagedObjectContext];
+NSAttributeDescription* statusDesc = [entity.attributesByName objectForKey:@"status"];
+NSExpression *keyPathExpression = [NSExpression expressionForKeyPath: @"url"]; // Does not really matter
+NSExpression *countExpression = [NSExpression expressionForFunction: @"count:"
+                                                          arguments: [NSArray arrayWithObject:keyPathExpression]];
+NSExpressionDescription *expressionDescription = [[NSExpressionDescription alloc] init];
+[expressionDescription setName: @"count"];
+[expressionDescription setExpression: countExpression];
+[expressionDescription setExpressionResultType: NSInteger32AttributeType];
+
+[fetch setPropertiesToFetch:[NSArray arrayWithObjects:statusDesc, expressionDescription, nil]];
+[fetch setPropertiesToGroupBy:[NSArray arrayWithObject:statusDesc]];
+[fetch setResultType:NSDictionaryResultType];
+NSError* error = nil;
+NSArray *results = [myManagedObjectContext executeFetchRequest:fetch
+                                                         error:&error];
+```
 #### Other learning materials
 
 #####[Core Data Learning](http://code.tutsplus.com/categories/core-data)
