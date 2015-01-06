@@ -190,3 +190,34 @@ You can also prepare a dialog every time before it is being shown through `prote
 Showing dialog with a fragment is the recommended way of showing a dialog in Android. It encourages reuse of code and logic, and it also provides support for rotation without any extra work. To show a dialog with fragment, you have to create a fragment class that extends [DialogFragment](http://developer.android.com/reference/android/support/v4/app/DialogFragment.html), and overrides its method `public Dialog onCreateDialog (Bundle savedInstanceState)` to return a Dialog. The dialog returned can be created the same way as showing dialog without fragment as discuss above. 
 
 To show/display a dialog fragment, you can call the following methods on the fragment instance, `public void show (FragmentManager manager, String tag)` or `public int show (FragmentTransaction transaction, String tag)`.  To pass some data to fragment dialog, you can set the fragment arguments while creating the dialog fragment and retrieves the data anytime while creating the dialog. To pass the data back from fragment dialog, you can set the [targetFragment](http://developer.android.com/reference/android/support/v4/app/Fragment.html#getTargetFragment()) while creating the dialog fragment and then call `getTargetFragment.onActivityResult (int requestCode, int resultCode, Intent data)` when it is ready to pass back the data. 
+
+15) Network Connectivity and its Monitoring
+
+1) It is done by [ConnectivityManager](http://developer.android.com/reference/android/net/ConnectivityManager.html). ConnectivityManager can be accessed through the following code: 
+
+```
+ConnectivityManager cm = (ConnectivityManager) getSystemService(Context.CONNECTIVITY_SERVICE);
+```
+
+2) To get detailed information about the current connectivity, use `ConnectivityManager#getActiveNetworkInfo` and query for information such as network type, subtype, connected, roaming, etc;
+
+3) To monitor the network connectivity, you can register the system broadcast, using the following code:
+```
+protected final IntentFilter connectivityFilter = new IntentFilter(ConnectivityManager.CONNECTIVITY_ACTION);
+
+protected final BroadcastReceiver connectivityReceiver = new BroadcastReceiver() {
+        public void onReceive(Context context, Intent intent) {
+            boolean hasConnExtra = intent.hasExtra(ConnectivityManager.EXTRA_NO_CONNECTIVITY);
+            String connectType = "unknown";
+
+            if (hasConnExtra) {
+                connected = !intent.getBooleanExtra(ConnectivityManager.EXTRA_NO_CONNECTIVITY, false);
+            } else if (intent.hasExtra(ConnectivityManager.EXTRA_NETWORK_INFO)) {
+                NetworkInfo ni = intent.getParcelableExtra(ConnectivityManager.EXTRA_NETWORK_INFO);
+                connectType = ni.getTypeName();
+                connected = ni.isConnected();
+            }
+        }
+    };
+```
+It is usually done when the app is launched, so put it under `Application#onCreate` implementation and register by `registerReceiver(connectivityReceiver, connectivityFilter)`. 
