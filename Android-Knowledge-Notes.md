@@ -193,15 +193,15 @@ To show/display a dialog fragment, you can call the following methods on the fra
 
 15) Network Connectivity and its Monitoring
 
-1) It is done by [ConnectivityManager](http://developer.android.com/reference/android/net/ConnectivityManager.html). ConnectivityManager can be accessed through the following code: 
+It is done by [ConnectivityManager](http://developer.android.com/reference/android/net/ConnectivityManager.html). ConnectivityManager can be accessed through the following code: 
 
 ```
 ConnectivityManager cm = (ConnectivityManager) getSystemService(Context.CONNECTIVITY_SERVICE);
 ```
 
-2) To get detailed information about the current connectivity, use `ConnectivityManager#getActiveNetworkInfo` and query for information such as network type, subtype, connected, roaming, etc;
+To get detailed information about the current connectivity, use `ConnectivityManager#getActiveNetworkInfo` and query for information such as network type, subtype, connected, roaming, etc;
 
-3) To monitor the network connectivity, you can register the system broadcast, using the following code:
+To monitor the network connectivity, you can register the system broadcast, using the following code:
 ```
 protected final IntentFilter connectivityFilter = new IntentFilter(ConnectivityManager.CONNECTIVITY_ACTION);
 
