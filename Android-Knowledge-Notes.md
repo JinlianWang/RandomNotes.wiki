@@ -221,3 +221,42 @@ protected final BroadcastReceiver connectivityReceiver = new BroadcastReceiver()
     };
 ```
 It is usually done when the app is launched, so put it under `Application#onCreate` implementation and register by `registerReceiver(connectivityReceiver, connectivityFilter)`. 
+
+16) How to create a splash screen for Android apps? 
+
+When the application is first launched, usually it may need to download certain configuration files or check whether to login the user automatically. It would take sometime, and it would not be user friendly if the user is shown a blank screen or not responsive screen. Here is when the splash screen comes from. Splash screen will be shown as soon as possible when the app is launched and take as long as the time that is necessary to prepare the app before showing it to the user. 
+
+There is no such launch image setting as in iOS app. So to create an Android splash screen, you have to resort to Activity: use the first Activity (the launcher) to display the launch image. The image has to be set to the background image of the Activity content, it would be shown much quicker. 
+
+A good implementation can be found here on [stack overflow article](http://stackoverflow.com/questions/5486789/how-do-i-make-a-splash-screen-in-android), and the code is posted below:
+
+```
+public class Splash extends Activity {
+
+    /** Duration of wait **/
+    private final int SPLASH_DISPLAY_LENGTH = 1000;
+
+    /** Called when the activity is first created. */
+    @Override
+    public void onCreate(Bundle icicle) {
+        super.onCreate(icicle);
+        setContentView(R.layout.splashscreen);
+
+        /* New Handler to start the Menu-Activity 
+         * and close this Splash-Screen after some seconds.*/
+        new Handler().postDelayed(new Runnable(){
+            @Override
+            public void run() {
+                /* Create an Intent that will start the Menu-Activity. */
+                Intent mainIntent = new Intent(Splash.this,Menu.class);
+                Splash.this.startActivity(mainIntent);
+                Splash.this.finish();
+            }
+        }, SPLASH_DISPLAY_LENGTH);
+    }
+}
+
+
+```
+
+Another implementation of a splash screen is to show a loading progress indicator, as [How to Handle Common Android UI Components](http://www.informit.com/articles/article.aspx?p=2066699). 
