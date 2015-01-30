@@ -9,3 +9,4 @@
 * echo "password" | sudo -S ls
 * echo "good" > test.txt
 * CFBundleShortVer=$(/usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "$WORKSPACE/iPhone/ConcurMobile Gov Enterprise-Info.plist")
+* `rm -rf <dir>` to remove a directory
