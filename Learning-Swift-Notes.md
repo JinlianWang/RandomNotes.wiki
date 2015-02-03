@@ -10,13 +10,13 @@ It is interesting how hard I searched, no single tutorial out there talking abou
 
 Observations:
 
-Glitch 1: The new swift file would include `import Cocoa`, but it produces a compiler error. It should be changed to `import UIKit` instead; Not exactly why there is such an obvious glitch, but quite hard for beginner to figure out;
+* Glitch 1: The new swift file would include `import Cocoa`, but it produces a compiler error. It should be changed to `import UIKit` instead; Not exactly why there is such an obvious glitch, but quite hard for beginner to figure out;
 
-Glitch 2: While I type `self.dismissViewControllerAnimated(true, completion: nil);` to dismiss the view controller in Swift,  the auto complete for true is bothering. It always presents TRUE which does not compile; 
+* Glitch 2: While I type `self.dismissViewControllerAnimated(true, completion: nil);` to dismiss the view controller in Swift,  the auto complete for true is bothering. It always presents TRUE which does not compile; 
 
-Glitch 3: To use Swift classes in Objective C, we need to import the umbrella header file, like `#import "TestSwift2-swift.h"`, there is no auto complete for this header file;
+* Glitch 3: To use Swift classes in Objective C, we need to import the umbrella header file, like `#import "TestSwift2-swift.h"`, there is no auto complete for this header file;
 
-Glitch 4: For a UIViewController in Objective C, you do not need to specify its nib file name if it is the same name as the .m file. However, in Swift, you have to load nib file explicitly, even if the nib file and .swift file share the same name: 
+* Glitch 4: For a UIViewController in Objective C, you do not need to specify its nib file name if it is the same name as the .m file. However, in Swift, you have to load nib file explicitly, even if the nib file and .swift file share the same name: 
 ```
 SwiftViewController *controller = [[SwiftViewController alloc] initWithNibName:@"SwiftViewController" bundle:nil];
 [self presentViewController:controller animated:YES completion:nil];
