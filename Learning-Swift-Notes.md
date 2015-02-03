@@ -4,9 +4,9 @@ I have been to some presentations over Swift language, but never sit down and ge
 
 It is interesting how hard I searched, no single tutorial out there talking about this topic: how do you call a new UIViewController (a piece of new interface) that is implemented in Swift, though there are tons of articles about a normal Swift class without an interface. But hey, the most likely way of integrating Swift is to implement a new feature in Swift and call it from old plain Objective C code. So here we go, I did a bit of research of my own.  And here is the steps:
 
-1) Add new "Cocoa Touch Class" to project, specifying class name as "SwiftViewController",  extending from UIViewController, language in Swift, check "Also create NIB file";
+* Add new "Cocoa Touch Class" to project, specifying class name as "SwiftViewController",  extending from UIViewController, language in Swift, check "Also create NIB file";
 
-2) Try to use this new UIViewController from Objective C code. 
+* Try to use this new UIViewController from Objective C code. 
 
 Observations:
 
