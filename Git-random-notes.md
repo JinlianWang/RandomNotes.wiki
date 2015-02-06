@@ -2,3 +2,6 @@
 2. FileMerge is the diff tool coming with Mac OX by default but it is not working great at times. You can use the DiffMerge which is better, and [here tells how to install it on mac](http://twobitlabs.com/2011/08/install-diffmerge-git-mac-os-x/). After the installation is done, go to SourceTree/Preferences/Diff section, and pick DiffMerge as the visual diff and merge tool. You are good to go. 
 3. Use 'git reset --hard' to clean up the working copy.
 4. Use 'git reset HEAD~n' to revert the recent commits but keep them in the working copy. 
+
+
+Note: Asked to give a presentation over Git. The slides can be found [Here](https://github.com/JinlianWang/RandomNotes/blob/master/A%20brief%20introduction%20to%20Git_JinlianWang.pptx)
