@@ -11,4 +11,5 @@
 * CFBundleShortVer=$(/usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "$WORKSPACE/iPhone/ConcurMobile Gov Enterprise-Info.plist")
 * `rm -rf <dir>` to remove a directory
 * Curl command 1: `curl -H "Content-Type: application/xml" -d '<Credentials><Locale>en</Locale><LoginID>shaneg@concur.com</LoginID><Password>Welcome123456!</Password></Credentials>' -k https://preview.xxx.com/mobile/MobileSession/PPLogin -o login.txt`
+
 Curl command 2: `curl -X GET -H "X-SessionID: 9D37053E-23AD-4BB5-A118-969E94A19FF1" https://preview.xxx.com/Mobile/GovTravelManager/GetAllTMDocuments/All`
