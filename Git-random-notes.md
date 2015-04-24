@@ -4,3 +4,4 @@
 4. Use 'git reset HEAD~n' to revert the recent commits but keep them in the working copy. 
 5. Use git as a web server `http://htmlpreview.github.io/?https://github.com/JinlianWang/RandomNotes/blob/gh-pages/index.html`
 6. Note: Asked to give a presentation over Git. The slides can be found [Here](https://github.com/JinlianWang/RandomNotes/blob/master/A%20brief%20introduction%20to%20Git_JinlianWang.pptx).
+7. git log --author="[pattern]" to list all commit by one person.
