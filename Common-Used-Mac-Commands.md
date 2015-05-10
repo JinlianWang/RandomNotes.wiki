@@ -13,3 +13,5 @@
 * Curl command 1: `curl -H "Content-Type: application/xml" -d '<Credentials><Locale>en</Locale><LoginID>shaneg@concur.com</LoginID><Password>Welcome123456!</Password></Credentials>' -k https://preview.xxx.com/mobile/MobileSession/PPLogin -o login.txt`
 
 * Curl command 2: `curl -X GET -H "X-SessionID: 9D37053E-23AD-4BB5-A118-969E94A19FF1" https://preview.xxx.com/Mobile/GovTravelManager/GetAllTMDocuments/All`
+
+* `/usr/libexec/java_home -v 1.7` to find out the java home, and then use `export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.7.0_79.jdk/Contents/Home` to use the java version.
