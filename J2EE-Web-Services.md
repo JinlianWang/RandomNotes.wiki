@@ -5,13 +5,16 @@
 
 *To debug in Jetty from eclipse, 
 .bash_proifle: 
+
 ``
 export M2_HOME=/Applications/apache-maven-3.0.5
 export PATH=$PATH:$M2_HOME/bin
 export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_45.jdk/Contents/Home
 export MAVEN_OPTS="-Xmx2048m -Xdebug -Djava.compiler=NONE -Xrunjdwp:transport=dt_socket,address=4000,server=y,suspend=n"
 ``
+
 and in terminal, 
+
 ``
 mvn -P devint-test jetty:run
 ``
