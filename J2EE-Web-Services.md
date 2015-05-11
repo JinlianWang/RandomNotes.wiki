@@ -2,3 +2,18 @@
 * [JPA 2.0 with EclipseLink - Tutorial](http://www.vogella.com/tutorials/JavaPersistenceAPI/article.html)
 * [Create rich data-centric web applications using JAX-RS, JPA, and Dojo](http://www.ibm.com/developerworks/library/wa-datawebapp/)
 * [Spring Tutorial - Installation and setup](https://www.youtube.com/watch?v=lw3fPT8whOc)
+
+*To debug in Jetty from eclipse, 
+.bash_proifle: 
+``
+export M2_HOME=/Applications/apache-maven-3.0.5
+export PATH=$PATH:$M2_HOME/bin
+export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_45.jdk/Contents/Home
+export MAVEN_OPTS="-Xmx2048m -Xdebug -Djava.compiler=NONE -Xrunjdwp:transport=dt_socket,address=4000,server=y,suspend=n"
+``
+and in terminal, 
+``
+mvn -P devint-test jetty:run
+``
+
+Once server started, set a break point in eclipse, create a remote debug configuration by connecting to localhost and port 4000. Hit enter on the command line to restart Jetty, then hit the web service, the breakpoint shall take effect. 
