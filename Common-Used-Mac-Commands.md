@@ -15,3 +15,5 @@
 * Curl command 2: `curl -X GET -H "X-SessionID: 9D37053E-23AD-4BB5-A118-969E94A19FF1" https://preview.xxx.com/Mobile/GovTravelManager/GetAllTMDocuments/All`
 
 * `/usr/libexec/java_home -v 1.7` to find out the java home, and then use `export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.7.0_79.jdk/Contents/Home` to use the java version.
+
+* `xcodebuild test -project LoyalCardsPro.xcodeproj -scheme LoyalCardsPro -destination \'platform=iOS Simulator,id=6C030961-EB08-4EAD-A8BC-626E834C3E6D,OS=8.1\'` to run test in command line. 
