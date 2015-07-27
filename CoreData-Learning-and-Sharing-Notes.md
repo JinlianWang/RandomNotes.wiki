@@ -73,6 +73,14 @@ NSError* error = nil;
 NSArray *results = [myManagedObjectContext executeFetchRequest:fetch
                                                          error:&error];
 ```
+
+#### Multi-context Core Data
+
+A very nice article over [Multi-context Core Data](http://www.cocoanetics.com/2012/07/multi-context-coredata/), and a complete code sample with other insights can be found at [My Core Data Stack](http://martiancraft.com/blog/2015/03/core-data-stack/). [Concurrent Core Data Stacks – Performance Shootout](http://floriankugler.com/2013/04/29/concurrent-core-data-stack-performance-shootout/) explores the performance implication of these different core data concurrency best practice in terms of performance, and if you want to know the root reason, read [Backstage with Nested Managed Object Contexts](http://floriankugler.com/2013/05/13/backstage-with-nested-managed-object-contexts/).  
+
+In summary, we shall try to use a master context on private queue devoting to read/write from disk so that it does not block the main thread, use a main context on main queue which is responsible to update a main UI, and create various child contexts on private queue whenever that is needed to edit/display core data if the result has a chance to be discarded. The 3 types of context forms a nice stack of object contexts which makes the code much more maintainable for concurrency situations. However, if performance is a big concern in some case, then we may want to use a separate context on the same persistence coordinator as the master queue to perform all the works (for example large importing) and then merge all the changes to main context.  
+
+
 #### Other learning materials
 
 #####[Core Data Learning](http://code.tutsplus.com/categories/core-data)
