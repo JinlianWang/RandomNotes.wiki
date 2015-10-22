@@ -6,3 +6,4 @@
 6. Note: Asked to give a presentation over Git. The slides can be found [Here](https://github.com/JinlianWang/RandomNotes/blob/master/A%20brief%20introduction%20to%20Git_JinlianWang.pptx).
 7. git log --author="[pattern]" to list all commit by one person.
 8. `git log --oneline --graph --color --all --decorate` to view git log visually
+9. Find out all the gits from an author: `git log --author="[author name or part of it]"`
