@@ -7,3 +7,14 @@
 7. git log --author="[pattern]" to list all commit by one person.
 8. `git log --oneline --graph --color --all --decorate` to view git log visually
 9. Find out all the gits from an author: `git log --author="[author name or part of it]"`
+10. It is not easy to update submodules in git. The following command may be helpful: 
+```
+git submodule deinit -f [submodule name]
+git rm [submodule name]
+git rm --cached [submodule name]
+cd .git/modules/
+rm -rf [submodule name]
+git submodule add 'git@github.kdc.capitalone.com:atk847/card.io-dmz.git' [submodule name]
+git submodule update --init
+git submodule status
+```
