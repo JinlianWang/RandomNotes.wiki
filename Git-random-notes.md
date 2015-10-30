@@ -14,7 +14,7 @@ git rm [submodule name]
 git rm --cached [submodule name]
 cd .git/modules/
 rm -rf [submodule name]
-git submodule add 'git@github.kdc.capitalone.com:atk847/card.io-dmz.git' [submodule name]
+git submodule add '[submodule url]' [submodule name]
 git submodule update --init
 git submodule status
 ```
