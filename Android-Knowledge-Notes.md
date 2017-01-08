@@ -286,3 +286,11 @@ You can use broadcast receiver to communicate between an app and its services. T
 
 System level broadcasts have security concerns. First, other apps may try to listen to it; Second, other apps may try to broadcast it. Some ways to reduce the concerns: First, create a custom permission with protection level = "signature" to limit it to only your own app, see [Stackoverflow - android-make-broadcast-receiver-secure](http://stackoverflow.com/questions/15977410/android-make-broadcast-receiver-secure). Second, Use [Local Broadcast Manager](https://developer.android.com/reference/android/support/v4/content/LocalBroadcastManager.html), which would limit the broadcast within the app, see [Using LocalBroadcastManager in Service to Activity Communications
 ](https://www.intertech.com/Blog/using-localbroadcastmanager-in-service-to-activity-communications/). 
+
+19) Multithreading/Multi-Process/Networking
+
+[AsynTask](https://developer.android.com/reference/android/os/AsyncTask.html) enables multithreading without creating Thread/Handler yourself; simply overriding couple methods to perform the task and update UI when done, see methods like doInBackground and onPostExecute. See [Make a network call using Asyntask](http://stacktips.com/tutorials/android/android-recyclerview-example#25-activity-using-recyclerview) for a good example of making a network call and update UI using the response. With this said, it is usually a better idea to use a good open source library for serious networking purpose, like [Using Retrofit 2.0 as REST client - Tutorial](http://www.vogella.com/tutorials/Retrofit/article.html). 
+
+AsynTask is only for task of shorter period, for long lasting background task, it is recommended to use, see []() or starting a IntentService, especially if you want your task to survive your activity, see explanation on [StackOverflow](http://stackoverflow.com/questions/19572337/which-strategy-to-choose-when-doing-long-running-tasks-on-android). 
+
+
