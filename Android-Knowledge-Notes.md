@@ -46,8 +46,10 @@ Intent i= new Intent(context, MyService.class);
 i.putExtra("KEY1", "Value to be used by the service");
 context.startService(i);
 ```
+
 [Call Service from Another App](http://stackoverflow.com/questions/16336595/using-application-service-in-another-application)
-[Permission to Use Service from Another App](https://groups.google.com/forum/?fromgroups=#!topic/android-developers/f8twQW8zdkA)
+
+
 6) Android emulator keeps spinning new instances
 
 This is one of most common emulator bugs - emulator is acting up. You can use the following command to reset the emulator:
@@ -267,5 +269,7 @@ Another implementation of a splash screen is to show a loading progress indicato
 The biggest reason to use content provider is to provide data access to other apps. It does have some benefits to have a specific pattern to expose data to the same app, at the cost of more work, see [StackOverflow debates](http://stackoverflow.com/questions/4936712/when-to-use-a-content-provider). 
 
 [Android SQLite database and content provider - Tutorial](http://www.vogella.com/tutorials/AndroidSQLite/article.html)
+
 [Access Content Provider from a different app](http://stackoverflow.com/questions/5714224/accessing-custom-content-provider-from-different-app)
+
 [Permission Model to consume content provider from another app](https://groups.google.com/forum/?fromgroups=#!topic/android-developers/f8twQW8zdkA)
