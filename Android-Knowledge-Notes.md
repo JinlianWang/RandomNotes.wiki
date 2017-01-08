@@ -23,6 +23,9 @@ listView.setOnItemClickListener(new OnItemClickListener() {
 });
 ```
 
+[Using lists and grids in Android with RecylerView - Tutorial](http://www.vogella.com/tutorials/AndroidRecyclerView/article.html) talks about how to use a RecyclerView which is preferred over ListView. 
+
+
 4) [How to install a apk to device from PC](http://stackoverflow.com/questions/9718104/how-to-install-apk-from-pc)
 
 Couple ways: a) Through `adb install path-to-apk` command; b) Sent to gmail android client; c) Host it on web server and links to apk file; d) File manager app + copy to SD card. 
