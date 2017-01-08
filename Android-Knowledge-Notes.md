@@ -47,7 +47,8 @@ i.putExtra("KEY1", "Value to be used by the service");
 context.startService(i);
 ```
 
-[Call Service from Another App](http://stackoverflow.com/questions/16336595/using-application-service-in-another-application)
+[Call Service from Another App by action](http://stackoverflow.com/questions/16336595/using-application-service-in-another-application)
+[Call Service from another app by class name](http://stackoverflow.com/questions/17316232/how-to-start-android-service-from-another-android-app)
 
 
 6) Android emulator keeps spinning new instances
