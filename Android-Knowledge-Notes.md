@@ -274,3 +274,12 @@ The biggest reason to use content provider is to provide data access to other ap
 [Access Content Provider from a different app](http://stackoverflow.com/questions/5714224/accessing-custom-content-provider-from-different-app)
 
 [Permission Model to consume content provider from another app](https://groups.google.com/forum/?fromgroups=#!topic/android-developers/f8twQW8zdkA)
+
+18) [Broadcast Receiver](https://developer.android.com/reference/android/content/BroadcastReceiver.html)
+
+[Android BroadcastReceiver - Tutorial](http://www.vogella.com/tutorials/AndroidBroadcastReceiver/article.html)
+
+You can use broadcast receiver to communicate between an app and its services. There are system level broadcasts, like system booted, batter level change, and receiving a phone call,etc, see a list constants defined within [Context](https://developer.android.com/reference/android/content/Context.html). 
+
+System level broadcasts have security concerns. First, other apps may try to listen to it; Second, other apps may try to broadcast it. Some ways to reduce the concerns: First, create a custom permission with protection level = "signature" to limit it to only your own app, see [Stackoverflow - android-make-broadcast-receiver-secure](http://stackoverflow.com/questions/15977410/android-make-broadcast-receiver-secure). Second, Use [Local Broadcast Manager](https://developer.android.com/reference/android/support/v4/content/LocalBroadcastManager.html), which would limit the broadcast within the app, see [Using LocalBroadcastManager in Service to Activity Communications
+](https://www.intertech.com/Blog/using-localbroadcastmanager-in-service-to-activity-communications/). 
