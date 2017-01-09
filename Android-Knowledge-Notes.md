@@ -25,6 +25,8 @@ listView.setOnItemClickListener(new OnItemClickListener() {
 
 [Using lists and grids in Android with RecylerView - Tutorial](http://www.vogella.com/tutorials/AndroidRecyclerView/article.html) talks about how to use a RecyclerView which is preferred over ListView. 
 
+[Fragment transitions with shared elements](https://medium.com/@bherbst/fragment-transitions-with-shared-elements-7c7d71d31cbb#.3ib65t6sn) not only presents how to build a shared element transition introduced in Lollipop, but also shows how to build a grid layout (similar to collection layout in iOS) using RecyclerView. 
+
 
 4) [How to install a apk to device from PC](http://stackoverflow.com/questions/9718104/how-to-install-apk-from-pc)
 
