@@ -1,2 +1,4 @@
-1. Run Spring Boot: ```mvn spring-boot:run```
-2. Stop Program: Ctrl + C
+1. Run Spring Boot in Command Line: ```mvn spring-boot:run```
+2. Stop Program in Command Line: Ctrl + C
+3. Run Spring Boot in Eclipse: RMC, Run As/Debug As, Spring Boot App
+4. Stop Spring Boot in Eclipse: RMC, Terminate and Remove
