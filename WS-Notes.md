@@ -5,3 +5,5 @@
 5. [Maven Plugin in Eclipse](http://www.vogella.com/tutorials/EclipseMaven/article.html)
 6. Offline Mode: ```mvn -o [goals]```
    Grab dependencies for offline: ```mvn dependency:go-offline```
+7. [Spring Boot Reference Guide](http://docs.spring.io/spring-boot/docs/current/reference/html/index.html)
+8. [Maven: The Complete Reference](https://books.sonatype.com/mvnref-book/reference/public-book.html)
