@@ -16,3 +16,4 @@
 14. [Pattern: Backends For Frontends by Sam Newman](http://samnewman.io/patterns/architectural/bff/)
 15. [Backends For Frontends @ SoundCloud](https://www.thoughtworks.com/insights/blog/bff-soundcloud)
 16. [Spring Cloud Netflix](http://cloud.spring.io/spring-cloud-netflix/spring-cloud-netflix.html)
+17. [Implementing API Gateway pattern with Netflix Zuul and Spring Cloud](http://kubecloud.io/apigatewaypattern/)
