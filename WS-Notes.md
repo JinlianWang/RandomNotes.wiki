@@ -7,3 +7,6 @@
    Grab dependencies for offline: ```mvn dependency:go-offline```
 7. [Spring Boot Reference Guide](http://docs.spring.io/spring-boot/docs/current/reference/html/index.html)
 8. [Maven: The Complete Reference](https://books.sonatype.com/mvnref-book/reference/public-book.html)
+9. [Building an Application with Spring Boot](https://spring.io/guides/gs/spring-boot/)
+10. [Properties & configuration](https://docs.spring.io/spring-boot/docs/current/reference/html/howto-properties-and-configuration.html)
+11. [Routing and Filtering](https://spring.io/guides/gs/routing-and-filtering/)
