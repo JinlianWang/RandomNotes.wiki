@@ -11,3 +11,6 @@
 9. [Building an Application with Spring Boot](https://spring.io/guides/gs/spring-boot/)
 10. [Properties & configuration](https://docs.spring.io/spring-boot/docs/current/reference/html/howto-properties-and-configuration.html)
 11. [Routing and Filtering](https://spring.io/guides/gs/routing-and-filtering/)
+12. [Pattern: API Gateway by Chris Richardson](http://microservices.io/patterns/apigateway.html)
+13. Various MicroService Patterns: [A pattern language for microservices by Chris Richardson](http://microservices.io/patterns/index.html)
+14. [Pattern: Backends For Frontends by Sam Newman](http://samnewman.io/patterns/architectural/bff/)
