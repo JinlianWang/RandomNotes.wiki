@@ -3,3 +3,5 @@
 3. Run Spring Boot in Eclipse: RMC, Run As/Debug As, Spring Boot App
 4. Stop Spring Boot in Eclipse: RMC, Terminate and Remove
 5. [Maven Plugin in Eclipse](http://www.vogella.com/tutorials/EclipseMaven/article.html)
+6. Offline Mode: ```mvn -o [goals]```
+   Grab dependencies for offline: ```mvn dependency:go-offline```
