@@ -15,3 +15,4 @@
 13. Various MicroService Patterns: [A pattern language for microservices by Chris Richardson](http://microservices.io/patterns/index.html)
 14. [Pattern: Backends For Frontends by Sam Newman](http://samnewman.io/patterns/architectural/bff/)
 15. [Backends For Frontends @ SoundCloud](https://www.thoughtworks.com/insights/blog/bff-soundcloud)
+16. [Spring Cloud Netflix](http://cloud.spring.io/spring-cloud-netflix/spring-cloud-netflix.html)
