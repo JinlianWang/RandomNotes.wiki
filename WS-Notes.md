@@ -20,5 +20,6 @@
 18. Spring Tutorial: [Centralized Configuration](https://spring.io/guides/gs/centralized-configuration/)
 19. Spring Tutorial: [Service Registration and Discovery](https://spring.io/guides/gs/service-registration-and-discovery/)
 20. Spring Tutorial: [Circuit Breaker through Hystrix](https://spring.io/guides/gs/circuit-breaker/)
-21. Hystrix/Turbine Article:[Hystrix / Monitor Dashboard and Turbine](https://fernandoabcampos.wordpress.com/2016/05/03/hystrix-monitor-dashboard-and-turbine/)
+21. Hystrix/Turbine Article:[Hystrix / Monitor Dashboard and Turbine](http://ryanjbaxter.com/2015/10/12/building-cloud-native-apps-with-spring-part-5/)
+and many other spring cloud articles by[Ryan J. Baxter](http://ryanjbaxter.com/)
 22. Hystrix/Turbine Article:[Spring Cloud With Turbine](https://dzone.com/articles/spring-cloud-with-turbine)
