@@ -23,3 +23,4 @@
 21. Hystrix/Turbine Article:[Hystrix / Monitor Dashboard and Turbine](http://ryanjbaxter.com/2015/10/12/building-cloud-native-apps-with-spring-part-5/)
 and many other spring cloud articles by[Ryan J. Baxter](http://ryanjbaxter.com/)
 22. Hystrix/Turbine Article:[Spring Cloud With Turbine](https://dzone.com/articles/spring-cloud-with-turbine)
+23. Spring Tutorial: [Tracing In Microservices With Spring Cloud Sleuth](http://ryanjbaxter.com/cloud/spring%20cloud/spring/2016/07/07/spring-cloud-sleuth.html)
