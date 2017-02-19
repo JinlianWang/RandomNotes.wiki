@@ -24,3 +24,4 @@
 and many other spring cloud articles by[Ryan J. Baxter](http://ryanjbaxter.com/)
 22. Hystrix/Turbine Article:[Spring Cloud With Turbine](https://dzone.com/articles/spring-cloud-with-turbine)
 23. Spring Tutorial: [Tracing In Microservices With Spring Cloud Sleuth](http://ryanjbaxter.com/cloud/spring%20cloud/spring/2016/07/07/spring-cloud-sleuth.html)
+24. [Spring Dependency Injection by PanKaj at http://www.journaldev.com/](http://www.journaldev.com/2410/spring-dependency-injection)
