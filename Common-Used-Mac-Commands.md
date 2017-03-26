@@ -19,3 +19,9 @@
 * `xcodebuild test -project LoyalCardsPro.xcodeproj -scheme LoyalCardsPro -destination 'platform=iOS Simulator,id=6C030961-EB08-4EAD-A8BC-626E834C3E6D,OS=8.1'` to run test in command line. 
 
 * use `defaults write com.apple.finder AppleShowAllFiles YES/NO` to show/hide hidden files/folders. 
+
+* Use `lsof -i :port -S` to find out the process on specific port.
+
+* Use `mvn dependency:tree | grep "icce-core"` to find out the dependency version.
+
+* Use `scp -i icce.pem "/Users/oqc540/Downloads/orchestrator-icce-edge-$edgeversion.jar" ec2-user@10.203.145.30:/home/ec2-user` to copy file remotely. 
