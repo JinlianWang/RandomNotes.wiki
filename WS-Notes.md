@@ -1,4 +1,4 @@
-0. To kill a process: ```kill `sudo lsof -t -i:8080````
+0. To kill a process: ```kill \`sudo lsof -t -i:8080\````
 1. Run Spring Boot in Command Line: ```mvn spring-boot:run```
 2. Stop Program in Command Line: Ctrl + C
 3. Run Spring Boot in Eclipse: RMC, Run As/Debug As, Spring Boot App
