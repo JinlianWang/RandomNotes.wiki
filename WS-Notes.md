@@ -38,3 +38,4 @@ and many other spring cloud articles by[Ryan J. Baxter](http://ryanjbaxter.com/)
 35. [Aspect Oriented Programming With Spring Boot](https://dzone.com/articles/aspect-oriented-programming-with-springboot)
 36. [
 Spring Bean Life Cycle Tutorial - by Arvind Rai](http://www.concretepage.com/spring/spring-bean-life-cycle-tutorial)
+37. [Spring 4 MVC+AngularJS CRUD Example using $http service](http://websystique.com/springmvc/spring-mvc-4-angularjs-example/)
