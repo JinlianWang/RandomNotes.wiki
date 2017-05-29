@@ -296,7 +296,6 @@ System level broadcasts have security concerns. First, other apps may try to lis
 AsynTask is only for task of shorter period(see explanation [here](http://stackoverflow.com/questions/12797550/android-asynctask-for-long-running-operations)), for long lasting background task, it is recommended to use FutureTask, see [Java FutureTask Example Program](http://www.journaldev.com/1650/java-futuretask-example-program) or starting a IntentService, especially if you want your task to survive your activity, see explanation on [StackOverflow](http://stackoverflow.com/questions/19572337/which-strategy-to-choose-when-doing-long-running-tasks-on-android). 
 
 
-* References: 
+## References: 
 
-1) [How to Start Android Development with an iOS Background
-](https://savvyapps.com/blog/how-to-start-android-development-with-an-ios-background)
+* [How to Start Android Development with an iOS Background](https://savvyapps.com/blog/how-to-start-android-development-with-an-ios-background)
