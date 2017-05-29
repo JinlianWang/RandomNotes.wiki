@@ -299,3 +299,4 @@ AsynTask is only for task of shorter period(see explanation [here](http://stacko
 ## References: 
 
 * [How to Start Android Development with an iOS Background](https://savvyapps.com/blog/how-to-start-android-development-with-an-ios-background)
+* [Learning Android Development: an iOS Developer's Perspective](https://www.bignerdranch.com/blog/learning-android-development-ios-developers-perspective/)
