@@ -297,7 +297,7 @@ AsynTask is only for task of shorter period(see explanation [here](http://stacko
 
 20) Android Gesture Support
 
-Use [Gesture Detector](https://developer.android.com/reference/android/view/GestureDetector.html) to determine whether a gesture has happened to a View, see [Android Gestures and Touch Mechanics](https://www.sitepoint.com/android-gestures-and-touch-mechanics/) for detecting common gestures like single tap, double tap, swipe/fling, scroll, scale, etc. Note that Android used a [ScaleGestureDetector](https://developer.android.com/reference/android/view/ScaleGestureDetector.html) for detecting scale/pinch gesture, and it goes not provide a native support for swipe/fling direction, though a generic implementation is described in [Stack Overflow](https://stackoverflow.com/questions/4139288/android-how-to-handle-right-to-left-swipe-gestures). 
+Use [Gesture Detector](https://developer.android.com/reference/android/view/GestureDetector.html) to determine whether a gesture has happened to a View, see [Android Gestures and Touch Mechanics](https://www.sitepoint.com/android-gestures-and-touch-mechanics/) for detecting common gestures like single tap, double tap, swipe/fling, scroll, scale, etc. Note that Android uses a [ScaleGestureDetector](https://developer.android.com/reference/android/view/ScaleGestureDetector.html) for detecting scale/pinch gesture, and it does not provide a native support for swipe/fling direction, though a generic implementation is described in [Stack Overflow](https://stackoverflow.com/questions/4139288/android-how-to-handle-right-to-left-swipe-gestures). 
 
 
 ## References: 
