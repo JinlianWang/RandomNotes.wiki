@@ -1,14 +1,14 @@
 Hard to remember many technical details, if you are not working on Android every day. So it is worth to put down some notes so that it is easier to pick up. 
 
-1) [Pass object from one activity to another through intent](http://stackoverflow.com/questions/2139134/how-to-send-an-object-from-one-android-activity-to-another-using-intents)
+### [Pass object from one activity to another through intent](http://stackoverflow.com/questions/2139134/how-to-send-an-object-from-one-android-activity-to-another-using-intents)
 
 A good note: If you're just passing objects around then Parcelable was designed for this. It requires a little more effort to use than using Java's native serialization, but it's way faster (and I mean way, WAY faster). Also explain very well over how Parcel interface can be implemented. 
 
-2) [Start another activity for result or no result](http://stackoverflow.com/questions/10407159/how-to-manage-start-activity-for-result-on-android)
+### [Start another activity for result or no result](http://stackoverflow.com/questions/10407159/how-to-manage-start-activity-for-result-on-android)
 
 A very good explanation over the process of how to start an activity through Activity.startActivityForResult, and handle either the second activity returns a result or in cases that the second activity is canceled (no result is returned), through the usage of request code, result code and Activity.onActivityResult. 
 
-3) [Using lists in Android (ListView) - Tutorial](http://www.vogella.com/tutorials/AndroidListView/article.html)
+### [Using lists in Android (ListView) - Tutorial](http://www.vogella.com/tutorials/AndroidListView/article.html)
 
 An adapter is the Android counterpart of table view delegate/data source in iOS. It can be seen from the constructor of ArrayAdapter (which extends BaseAdapter that implements ListAdapter), `public ArrayAdapter (Context context, int resource, T[] objects)`. It takes an array of objects, and provides a list of methods for ListView to query for various information, most importantly, the `public View getView (int position, View convertView, ViewGroup parent)' method which provides each item view for rendering the ListView. 
 
