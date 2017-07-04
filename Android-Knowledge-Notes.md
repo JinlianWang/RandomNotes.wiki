@@ -299,6 +299,44 @@ AsynTask is only for task of shorter period(see explanation [here](http://stacko
 
 Use [Gesture Detector](https://developer.android.com/reference/android/view/GestureDetector.html) to determine whether a gesture has happened to a View, see [Android Gestures and Touch Mechanics](https://www.sitepoint.com/android-gestures-and-touch-mechanics/) for detecting common gestures like single tap, double tap, swipe/fling, scroll, scale, etc. Note that Android uses a [ScaleGestureDetector](https://developer.android.com/reference/android/view/ScaleGestureDetector.html) for detecting scale/pinch gesture, and it does not provide a native support for swipe/fling direction, though a generic implementation is described in [Stack Overflow](https://stackoverflow.com/questions/4139288/android-how-to-handle-right-to-left-swipe-gestures). 
 
+21) [Service Call using Retrofit](https://github.com/square/retrofit)
+
+A quick documentation about [using Retrofit](http://square.github.io/retrofit/). A great tutorial - [Using Retrofit 2.x as REST client](http://www.vogella.com/tutorials/Retrofit/article.html). 
+
+* Code Snippet to Define an API, Create a Interceptor, Create API instance, and Call the API -
+
+```
+public interface StackOverflowAPI {
+@GET("user")
+Call<UserDetails> getUserDetails(@Header("Authorization") String credentials)
+}
+
+OkHttpClient okHttpClient = new OkHttpClient().newBuilder().addInterceptor(new Interceptor() {
+            @Override
+            public okhttp3.Response intercept(Chain chain) throws IOException {
+                Request originalRequest = chain.request();
+
+                Request.Builder builder = originalRequest.newBuilder().header("Authorization",
+                        Credentials.basic("aUsername", "aPassword"));
+
+                Request newRequest = builder.build();
+                return chain.proceed(newRequest);
+            }
+        }).build();
+
+Retrofit retrofit = new Retrofit.Builder()
+    .baseUrl("https://api.example.com")
+    .client(okHttpClient)
+    .build();
+
+StackOverflowAPI stackoverflowAPI = retrofit.create(StackOverflowAPI.class);
+
+stackoverflowAPI.getUserDetails().enqueue(new Callback<UserDetails>() {
+        @Override
+        public void onResponse(Call<UserDetails> call, Response<UserDetails> response) {
+});
+
+```
 
 ## References: 
 
