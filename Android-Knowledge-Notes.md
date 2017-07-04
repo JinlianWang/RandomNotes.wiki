@@ -28,11 +28,11 @@ listView.setOnItemClickListener(new OnItemClickListener() {
 [Fragment transitions with shared elements](https://medium.com/@bherbst/fragment-transitions-with-shared-elements-7c7d71d31cbb#.3ib65t6sn) not only presents how to build a shared element transition introduced in Lollipop, but also shows how to build a grid layout (similar to collection layout in iOS) using RecyclerView. 
 
 
-4) [How to install a apk to device from PC](http://stackoverflow.com/questions/9718104/how-to-install-apk-from-pc)
+### [How to install a apk to device from PC](http://stackoverflow.com/questions/9718104/how-to-install-apk-from-pc)
 
 Couple ways: a) Through `adb install path-to-apk` command; b) Sent to gmail android client; c) Host it on web server and links to apk file; d) File manager app + copy to SD card. 
 
-5) [Android Service](http://www.vogella.com/tutorials/AndroidServices/article.html)
+### [Android Service](http://www.vogella.com/tutorials/AndroidServices/article.html)
 
 Why do we need a service??? A service is declared in AndroidManifest.xml like Activity does:
 ```
@@ -56,7 +56,7 @@ context.startService(i);
 [Call Service from another app by class name](http://stackoverflow.com/questions/17316232/how-to-start-android-service-from-another-android-app)
 
 
-6) Android emulator keeps spinning new instances
+### Android emulator keeps spinning new instances
 
 This is one of most common emulator bugs - emulator is acting up. You can use the following command to reset the emulator:
 
@@ -65,11 +65,11 @@ adb kill-server
 sudo adb devices
 ```
 
-7) Use this command `adb shell input text 'my string'` to copy and paste text to Android emulator. 
+### Use this command `adb shell input text 'my string'` to copy and paste text to Android emulator. 
 
-8) [Parsing XML Data](http://developer.android.com/training/basics/network-ops/xml.html). In Android, the xml can be parsed using XmlPullParser. It works just like going through a string of information in serial,looking for the information that is needed. It probably does in this way to save the memory. To parse JSON though, it does differently, everything is loaded in memory, by creating a [JSONObject](http://developer.android.com/reference/org/json/JSONObject.html), and then the values can be queried anytime when needed. 
+### [Parsing XML Data](http://developer.android.com/training/basics/network-ops/xml.html). In Android, the xml can be parsed using XmlPullParser. It works just like going through a string of information in serial,looking for the information that is needed. It probably does in this way to save the memory. To parse JSON though, it does differently, everything is loaded in memory, by creating a [JSONObject](http://developer.android.com/reference/org/json/JSONObject.html), and then the values can be queried anytime when needed. 
 
-9) How to use SQLite in Android?
+### How to use SQLite in Android?
 
 * There are two big players in Android SQLite, [SQLiteOpenHelper](http://developer.android.com/reference/android/database/sqlite/SQLiteOpenHelper.html) and [SQLiteDatabase](http://developer.android.com/reference/android/database/sqlite/SQLiteDatabase.html). SQLiteDatabase is the one used to query, delete, update records in SQLite tables. It also exposes interface to work with SQL Transactions. It is usually used as it is without creating any subclass.  SQLiteHelper is a helper class that is used to help with database creation and version management. You usually create your own helper subclass overriding the onCreate, onUpgrade and onOpen methods. 
 
@@ -79,7 +79,7 @@ sudo adb devices
 
 * Design challenges/questions 2: How an upgrade is handled? Probably can rely on some schema upgrade action class, in which there will be an upgrade method without would call the SQLiteDatabase instance to perform upgrade actions, say adding a new column. 
 
-10) Like NSUserDefaults in iOS, [SharedPreferences](http://developer.android.com/reference/android/content/SharedPreferences.html) provide a way to store user preferences across application launch. Likewise, the preferences are deleted once the app is deleted (but stay the same when app is upgraded). If you need to have some storage option that persists across application delete/removal, try to use external storage or network/server storage, see [Data Storage](
+### Like NSUserDefaults in iOS, [SharedPreferences](http://developer.android.com/reference/android/content/SharedPreferences.html) provide a way to store user preferences across application launch. Likewise, the preferences are deleted once the app is deleted (but stay the same when app is upgraded). If you need to have some storage option that persists across application delete/removal, try to use external storage or network/server storage, see [Data Storage](
 http://developer.android.com/guide/topics/data/data-storage.html). 
 
 The following code snippets show how to read/write preferences:
@@ -98,13 +98,13 @@ edit.commit();
 
 There are some variations of shared preference, like Activity preferences, see more discussion [Here](http://stackoverflow.com/questions/3310066/making-data-persistent-in-android). 
 
-11) “Modern techniques for implementing REST clients on Android 4.0 and below” is a very good article (though some part are a bit dated due to its published in 2012). 
+### “Modern techniques for implementing REST clients on Android 4.0 and below” is a very good article (though some part are a bit dated due to its published in 2012). 
 
 It contains two parts, [Part 1](http://neilgoodman.net/2011/12/26/modern-techniques-for-implementing-rest-clients-on-android-4-0-and-below-part-1/) is to use [Loaders](http://developer.android.com/reference/android/content/CursorLoader.html) and [Part 2](http://neilgoodman.net/2012/01/01/modern-techniques-for-implementing-rest-clients-on-android-4-0-and-below-part-2/) is to talk about [Using Service](http://developer.android.com/reference/android/app/IntentService.html). In general, Service is more preferable to Loaders, due to the nature of REST calls: it calls web services which can take long(not short lived), which fits well due to the very difference of Service and Loaders. Service lives outside the Activity’s life cycle and so can take as long as the REST calls needs, while for Loader’s case, it is tightly tied to the life cycles of Activity (through Loader Manager) and so not fit with REST calls. You do not want your REST calls to be finished and started when your Activity is restarted. However, the Loaders are a very good fit for loading SQLite databases and also local content providers, say Contacts, which also provides . A good reference for Loaders is on [Android API Guide](http://developer.android.com/guide/components/loaders.html). Two good tutorials, [Vogella Turoial on SQLiteDatabase, ContentProvider and Loaders](http://www.vogella.com/tutorials/AndroidSQLite/article.html), and this [tutorial](http://www.grokkingandroid.com/using-loaders-in-android/) explains the concept and API very clearly. 
 
 To make a REST call, URLConnection or HttpClient is previously used, however, with [Volley Library](http://developer.android.com/training/volley/index.html), it does not make sense anymore to rebuild the wheels for your app since Volley offers so many support for all kinds of usage scenarios(though it is not heavy at all), in particular, the automatic scheduling, prioritization and canceling. 
 
-12) [How to create Context Menu in Android](http://www.stealthcopter.com/blog/2010/04/android-context-menu-example-on-long-press-gridview/)
+### [How to create Context Menu in Android](http://www.stealthcopter.com/blog/2010/04/android-context-menu-example-on-long-press-gridview/)
 
 It is a very good article about how to create a simple set of context menu. It contains 3 steps. First, register a view for context menu. 
 ```
@@ -139,7 +139,7 @@ AdapterContextMenuInfo info = (AdapterContextMenuInfo) item.getMenuInfo();
 int position = info.position; //the position in the adapter for which the context menu is being displayed.
 ```
 
-13) [Application](http://developer.android.com/reference/android/app/Application.html) and [Application Declaration in AndroidManifest.xml](http://developer.android.com/guide/topics/manifest/application-element.html)
+### [Application](http://developer.android.com/reference/android/app/Application.html) and [Application Declaration in AndroidManifest.xml](http://developer.android.com/guide/topics/manifest/application-element.html)
 
 Application plays a special role in Android app and it has two special characteristics. It is instantiated before any other app components, like Activity, Service or Receiver is created. And it is accessible from any other components through `getApplication` in Activity/Service and `(Application)view.getContext().getApplicationContext()`.  
 
@@ -161,7 +161,7 @@ And Initialize your custom Application in manifest (just add name tag that shoul
     android:theme="@style/AppTheme">
 ```
 
-14) How to use dialog in Android? 
+### How to use dialog in Android? 
 
 There are two ways to display a [Dialog](http://developer.android.com/reference/android/app/Dialog.html) in Android, with fragment and without fragment. The later is recommended since it integrates well with the fragment concept and better management with Activity lifecycle. 
 
@@ -200,7 +200,7 @@ Showing dialog with a fragment is the recommended way of showing a dialog in And
 
 To show/display a dialog fragment, you can call the following methods on the fragment instance, `public void show (FragmentManager manager, String tag)` or `public int show (FragmentTransaction transaction, String tag)`.  To pass some data to fragment dialog, you can set the fragment arguments while creating the dialog fragment and retrieves the data anytime while creating the dialog. To pass the data back from fragment dialog, you can set the [targetFragment](http://developer.android.com/reference/android/support/v4/app/Fragment.html#getTargetFragment()) while creating the dialog fragment and then call `getTargetFragment.onActivityResult (int requestCode, int resultCode, Intent data)` when it is ready to pass back the data. 
 
-15) Network Connectivity and its Monitoring
+### Network Connectivity and its Monitoring
 
 It is done by [ConnectivityManager](http://developer.android.com/reference/android/net/ConnectivityManager.html). ConnectivityManager can be accessed through the following code: 
 
@@ -231,7 +231,7 @@ protected final BroadcastReceiver connectivityReceiver = new BroadcastReceiver()
 ```
 It is usually done when the app is launched, so put it under `Application#onCreate` implementation and register by `registerReceiver(connectivityReceiver, connectivityFilter)`. 
 
-16) How to create a splash screen for Android apps? 
+### How to create a splash screen for Android apps? 
 
 When the application is first launched, usually it may need to download certain configuration files or check whether to login the user automatically. It would take sometime, and it would not be user friendly if the user is shown a blank screen or not responsive screen. Here is when the splash screen comes from. Splash screen will be shown as soon as possible when the app is launched and take as long as the time that is necessary to prepare the app before showing it to the user. 
 
@@ -270,7 +270,7 @@ public class Splash extends Activity {
 
 Another implementation of a splash screen is to show a loading progress indicator, as [How to Handle Common Android UI Components](http://www.informit.com/articles/article.aspx?p=2066699). 
 
-17) [Content Provider](https://developer.android.com/guide/topics/providers/content-providers.html)
+### [Content Provider](https://developer.android.com/guide/topics/providers/content-providers.html)
 
 The biggest reason to use content provider is to provide data access to other apps. It does have some benefits to have a specific pattern to expose data to the same app, at the cost of more work, see [StackOverflow debates](http://stackoverflow.com/questions/4936712/when-to-use-a-content-provider). 
 
@@ -280,7 +280,7 @@ The biggest reason to use content provider is to provide data access to other ap
 
 [Permission Model to consume content provider from another app](https://groups.google.com/forum/?fromgroups=#!topic/android-developers/f8twQW8zdkA)
 
-18) [Broadcast Receiver](https://developer.android.com/reference/android/content/BroadcastReceiver.html)
+### [Broadcast Receiver](https://developer.android.com/reference/android/content/BroadcastReceiver.html)
 
 [Android BroadcastReceiver - Tutorial](http://www.vogella.com/tutorials/AndroidBroadcastReceiver/article.html)
 
@@ -289,17 +289,17 @@ You can use broadcast receiver to communicate between an app and its services. T
 System level broadcasts have security concerns. First, other apps may try to listen to it; Second, other apps may try to broadcast it. Some ways to reduce the concerns: First, create a custom permission with protection level = "signature" to limit it to only your own app, see [Stackoverflow - android-make-broadcast-receiver-secure](http://stackoverflow.com/questions/15977410/android-make-broadcast-receiver-secure). Second, Use [Local Broadcast Manager](https://developer.android.com/reference/android/support/v4/content/LocalBroadcastManager.html), which would limit the broadcast within the app, see [Using LocalBroadcastManager in Service to Activity Communications
 ](https://www.intertech.com/Blog/using-localbroadcastmanager-in-service-to-activity-communications/). 
 
-19) Multithreading/Multi-Process/Networking
+### Multithreading/Multi-Process/Networking
 
 [AsynTask](https://developer.android.com/reference/android/os/AsyncTask.html) enables multithreading without creating Thread/Handler yourself; simply overriding couple methods to perform the task and update UI when done, see methods like doInBackground and onPostExecute. See [Make a network call using Asyntask](http://stacktips.com/tutorials/android/android-recyclerview-example#25-activity-using-recyclerview) for a good example of making a network call and update UI using the response. With this said, it is usually a better idea to use a good open source library for serious networking purpose, like [Using Retrofit 2.0 as REST client - Tutorial](http://www.vogella.com/tutorials/Retrofit/article.html). 
 
 AsynTask is only for task of shorter period(see explanation [here](http://stackoverflow.com/questions/12797550/android-asynctask-for-long-running-operations)), for long lasting background task, it is recommended to use FutureTask, see [Java FutureTask Example Program](http://www.journaldev.com/1650/java-futuretask-example-program) or starting a IntentService, especially if you want your task to survive your activity, see explanation on [StackOverflow](http://stackoverflow.com/questions/19572337/which-strategy-to-choose-when-doing-long-running-tasks-on-android). 
 
-20) Android Gesture Support
+### Android Gesture Support
 
 Use [Gesture Detector](https://developer.android.com/reference/android/view/GestureDetector.html) to determine whether a gesture has happened to a View, see [Android Gestures and Touch Mechanics](https://www.sitepoint.com/android-gestures-and-touch-mechanics/) for detecting common gestures like single tap, double tap, swipe/fling, scroll, scale, etc. Note that Android uses a [ScaleGestureDetector](https://developer.android.com/reference/android/view/ScaleGestureDetector.html) for detecting scale/pinch gesture, and it does not provide a native support for swipe/fling direction, though a generic implementation is described in [Stack Overflow](https://stackoverflow.com/questions/4139288/android-how-to-handle-right-to-left-swipe-gestures). 
 
-21) [Service Call using Retrofit](https://github.com/square/retrofit)
+### [Service Call using Retrofit](https://github.com/square/retrofit)
 
 A quick documentation about [using Retrofit](http://square.github.io/retrofit/). A great tutorial - [Using Retrofit 2.x as REST client](http://www.vogella.com/tutorials/Retrofit/article.html), see the following code snippet: 
 
@@ -356,7 +356,7 @@ Callback<OAuthToken> tokenCallback = new Callback<OAuthToken>() {
 twitterApi.postCredentials("client_credentials").enqueue(tokenCallback);
 ```
 
-### Relevant Classes Used
+##### Relevant Classes Used
 
 * API Interface - define request and response;
 * RetrofitClient - add intercepter (where common headers are added);
