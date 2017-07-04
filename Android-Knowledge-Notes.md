@@ -306,36 +306,56 @@ A quick documentation about [using Retrofit](http://square.github.io/retrofit/).
 * Code Snippet to Define an API, Create a Interceptor, Create API instance, and Call the API -
 
 ```
-public interface StackOverflowAPI {
-@GET("user")
-Call<UserDetails> getUserDetails(@Header("Authorization") String credentials)
+//Define API Interface
+public interface TwitterApi {
+    String BASE_URL = "https://api.twitter.com/";
+
+    @FormUrlEncoded
+    @POST("oauth2/token")
+    Call<OAuthToken> postCredentials(@Field("grant_type") String grantType);
+
 }
 
-OkHttpClient okHttpClient = new OkHttpClient().newBuilder().addInterceptor(new Interceptor() {
+
+//Create http client
+OkHttpClient okHttpClient = new OkHttpClient.Builder().addInterceptor(new Interceptor() {
             @Override
             public okhttp3.Response intercept(Chain chain) throws IOException {
                 Request originalRequest = chain.request();
 
                 Request.Builder builder = originalRequest.newBuilder().header("Authorization",
-                        Credentials.basic("aUsername", "aPassword"));
+                        token != null ? token.getAuthorization() : credentials);
 
                 Request newRequest = builder.build();
                 return chain.proceed(newRequest);
             }
         }).build();
 
+//Create Retrofit
 Retrofit retrofit = new Retrofit.Builder()
-    .baseUrl("https://api.example.com")
-    .client(okHttpClient)
-    .build();
+		.baseUrl(TwitterApi.BASE_URL)
+		.client(okHttpClient)
+		.addConverterFactory(GsonConverterFactory.create())
+		.build();
 
-StackOverflowAPI stackoverflowAPI = retrofit.create(StackOverflowAPI.class);
+//Create API instance
+twitterApi = retrofit.create(TwitterApi.class);
+    
+//Define Callback    
+Callback<OAuthToken> tokenCallback = new Callback<OAuthToken>() {
+	@Override
+	public void onResponse(Call<OAuthToken> call, Response<OAuthToken> response) {
+		...
+	}
 
-stackoverflowAPI.getUserDetails().enqueue(new Callback<UserDetails>() {
-        @Override
-        public void onResponse(Call<UserDetails> call, Response<UserDetails> response) {
-});
-
+	@Override
+	public void onFailure(Call<OAuthToken> call, Throwable t) {
+		t.printStackTrace();
+	}
+};
+    
+//Make the call    
+twitterApi.postCredentials("client_credentials").enqueue(tokenCallback);
 ```
 
 ## References: 
