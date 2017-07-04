@@ -83,7 +83,9 @@ In Android, the xml can be parsed using XmlPullParser. It works just like going 
 
 * Design challenges/questions 2: How an upgrade is handled? Probably can rely on some schema upgrade action class, in which there will be an upgrade method without would call the SQLiteDatabase instance to perform upgrade actions, say adding a new column. 
 
-### Like NSUserDefaults in iOS, [SharedPreferences](http://developer.android.com/reference/android/content/SharedPreferences.html) provide a way to store user preferences across application launch. Likewise, the preferences are deleted once the app is deleted (but stay the same when app is upgraded). If you need to have some storage option that persists across application delete/removal, try to use external storage or network/server storage, see [Data Storage](
+### User Defaults/Preferences
+
+Like NSUserDefaults in iOS, [SharedPreferences](http://developer.android.com/reference/android/content/SharedPreferences.html) provide a way to store user preferences across application launch. Likewise, the preferences are deleted once the app is deleted (but stay the same when app is upgraded). If you need to have some storage option that persists across application delete/removal, try to use external storage or network/server storage, see [Data Storage](
 http://developer.android.com/guide/topics/data/data-storage.html). 
 
 The following code snippets show how to read/write preferences:
@@ -102,7 +104,9 @@ edit.commit();
 
 There are some variations of shared preference, like Activity preferences, see more discussion [Here](http://stackoverflow.com/questions/3310066/making-data-persistent-in-android). 
 
-### “Modern techniques for implementing REST clients on Android 4.0 and below” is a very good article (though some part are a bit dated due to its published in 2012). 
+### Rest Clients
+
+“Modern techniques for implementing REST clients on Android 4.0 and below” is a very good article (though some part are a bit dated due to its published in 2012). 
 
 It contains two parts, [Part 1](http://neilgoodman.net/2011/12/26/modern-techniques-for-implementing-rest-clients-on-android-4-0-and-below-part-1/) is to use [Loaders](http://developer.android.com/reference/android/content/CursorLoader.html) and [Part 2](http://neilgoodman.net/2012/01/01/modern-techniques-for-implementing-rest-clients-on-android-4-0-and-below-part-2/) is to talk about [Using Service](http://developer.android.com/reference/android/app/IntentService.html). In general, Service is more preferable to Loaders, due to the nature of REST calls: it calls web services which can take long(not short lived), which fits well due to the very difference of Service and Loaders. Service lives outside the Activity’s life cycle and so can take as long as the REST calls needs, while for Loader’s case, it is tightly tied to the life cycles of Activity (through Loader Manager) and so not fit with REST calls. You do not want your REST calls to be finished and started when your Activity is restarted. However, the Loaders are a very good fit for loading SQLite databases and also local content providers, say Contacts, which also provides . A good reference for Loaders is on [Android API Guide](http://developer.android.com/guide/components/loaders.html). Two good tutorials, [Vogella Turoial on SQLiteDatabase, ContentProvider and Loaders](http://www.vogella.com/tutorials/AndroidSQLite/article.html), and this [tutorial](http://www.grokkingandroid.com/using-loaders-in-android/) explains the concept and API very clearly. 
 
