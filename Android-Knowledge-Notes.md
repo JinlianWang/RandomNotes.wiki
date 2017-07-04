@@ -301,9 +301,7 @@ Use [Gesture Detector](https://developer.android.com/reference/android/view/Gest
 
 21) [Service Call using Retrofit](https://github.com/square/retrofit)
 
-A quick documentation about [using Retrofit](http://square.github.io/retrofit/). A great tutorial - [Using Retrofit 2.x as REST client](http://www.vogella.com/tutorials/Retrofit/article.html). 
-
-* Code Snippet to Define an API, Create a Interceptor, Create API instance, and Call the API -
+A quick documentation about [using Retrofit](http://square.github.io/retrofit/). A great tutorial - [Using Retrofit 2.x as REST client](http://www.vogella.com/tutorials/Retrofit/article.html), see the following code snippet: 
 
 ```
 //Define API Interface
@@ -357,6 +355,18 @@ Callback<OAuthToken> tokenCallback = new Callback<OAuthToken>() {
 //Make the call    
 twitterApi.postCredentials("client_credentials").enqueue(tokenCallback);
 ```
+
+### Relevant Classes Used
+
+* API Interface - define request and response;
+* RetrofitClient - add intercepter (where common headers are added);
+* Abstract Service Callback - generic call back implementation to extract out common service/error handling;
+* Service Manager - singleton to create API interface instance;
+* Service Contract - one interface for View, another one for Presenter;
+* Service Presenter - use Service Manager to call the API and handle the success/failures by updating relevant Service Contract View interface;
+* View - implements the Service Contract View Interface, and owns Service Presenter and call its "Presenter" interface method to call APIs;
+* Model - business logic/model;
+* Response - wrap around model classes. 
 
 ## References: 
 
