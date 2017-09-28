@@ -20,3 +20,32 @@ mvn -P devint-test jetty:run
 ``
 
 Once server started, set a break point in eclipse, create a remote debug configuration by connecting to localhost and port 4000. Hit enter on the command line to restart Jetty, then hit the web service, the breakpoint shall take effect. 
+
+* How to create OAuth2RestTemplate
+
+```
+public OAuth2RestOperations oAuth2RestOperations() {
+            ClientCredentialsAccessTokenProvider provider = new ClientCredentialsAccessTokenProvider();
+            ClientCredentialsResourceDetails clientResourceDetails = new ClientCredentialsResourceDetails();
+            clientResourceDetails.setClientId("d3516b747a634c91b7fbdd88fd65d01b");
+            clientResourceDetails.setClientSecret("e6108e48ee7cc67dc3cf462a28f25637");
+            clientResourceDetails.setAccessTokenUri("https://api-it.cloud.capitalone.com/oauth/oauth20/token");
+            OAuth2AccessToken accessToken = provider.obtainAccessToken(clientResourceDetails,
+                    new DefaultAccessTokenRequest());
+            OAuth2RestTemplate restTemplate = new OAuth2RestTemplate(clientResourceDetails,
+                    new DefaultOAuth2ClientContext(accessToken));
+            CloseableHttpClient client = HttpClients.custom().disableCookieManagement().setMaxConnPerRoute(1000)
+                    .setMaxConnTotal(1000).build();
+            HttpComponentsClientHttpRequestFactory requestFactory = new HttpComponentsClientHttpRequestFactory(client);
+            requestFactory.setReadTimeout(1000000);
+            requestFactory.setConnectTimeout(1000000);
+            restTemplate.setRequestFactory(requestFactory);
+            return restTemplate;
+        }
+```
+
+To make a call using it, 
+
+```
+ResponseEntity<MerchantResponse[]> apiResponse = oAuth2RestOperations.exchange(serviceUrl, HttpMethod.POST, requestEntity,MerchantResponse[].class);
+```
