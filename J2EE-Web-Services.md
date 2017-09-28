@@ -27,9 +27,9 @@ Once server started, set a break point in eclipse, create a remote debug configu
 public OAuth2RestOperations oAuth2RestOperations() {
             ClientCredentialsAccessTokenProvider provider = new ClientCredentialsAccessTokenProvider();
             ClientCredentialsResourceDetails clientResourceDetails = new ClientCredentialsResourceDetails();
-            clientResourceDetails.setClientId("d3516b747a634c91b7fbdd88fd65d01b");
-            clientResourceDetails.setClientSecret("e6108e48ee7cc67dc3cf462a28f25637");
-            clientResourceDetails.setAccessTokenUri("https://api-it.cloud.capitalone.com/oauth/oauth20/token");
+            clientResourceDetails.setClientId(clientId);
+            clientResourceDetails.setClientSecret(clientSecret);
+            clientResourceDetails.setAccessTokenUri(tokenUri);
             OAuth2AccessToken accessToken = provider.obtainAccessToken(clientResourceDetails,
                     new DefaultAccessTokenRequest());
             OAuth2RestTemplate restTemplate = new OAuth2RestTemplate(clientResourceDetails,
