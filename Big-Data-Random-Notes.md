@@ -2,3 +2,4 @@
 * [Structured Streaming Programming Guide
 ](https://spark.apache.org/docs/latest/structured-streaming-programming-guide.html)
 * [Spark Streaming - Spark 2.2.0 Documentation - Apache Spark](https://spark.apache.org/docs/latest/streaming-programming-guide.html)
+* [Structured Streaming + Kafka Integration Guide](https://spark.apache.org/docs/2.2.0/structured-streaming-kafka-integration.html) 
