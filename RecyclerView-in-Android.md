@@ -1,5 +1,6 @@
 ## References
 * [Using lists and grids in Android with RecyclerView - Tutorial](http://www.vogella.com/tutorials/AndroidRecyclerView/article.html)
+* [StaggeredGridLayoutManager Tutorial](https://inducesmile.com/android/android-staggeredgridlayoutmanager-example-tutorial/)
 
 ## RecyclerView.Adapter Example - A table view with header
 
@@ -94,5 +95,7 @@ View Holders tends to have a constructor which takes a view as parameter, and st
 ```
 mRecyclerView = (RecyclerView) findViewById(R.id.recycler_view);
 mRecyclerView.setLayoutManager(new LinearLayoutManager(this));
+//Use Staggered Grid Layout
+//mRecyclerView.setLayoutManager(new StaggeredGridLayoutManager(spanCount, StaggeredGridLayoutManager.VERTICAL));
 mRecyclerView.setAdapter(new ReportsAdapter(this, CacheManager.get().getReports()));
 ```
