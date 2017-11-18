@@ -94,5 +94,5 @@ View Holders tends to have a constructor which takes a view as parameter, and st
 ```
 mRecyclerView = (RecyclerView) findViewById(R.id.recycler_view);
 mRecyclerView.setLayoutManager(new LinearLayoutManager(this));
-mRecyclerView.setAdapter(new ReportsAdapter(this, CacheManager.get().getFinishedReports()));
+mRecyclerView.setAdapter(new ReportsAdapter(this, CacheManager.get().getReports()));
 ```
