@@ -12,7 +12,7 @@ public class ReportsAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
     private Context mContext;
     private List<Report> mReports;
 
-    public ReportsAdapter(Context ctx, List<String> reports) {
+    public ReportsAdapter(Context ctx, List<Report> reports) {
         mContext = ctx;
         mReports = reports;
     }
