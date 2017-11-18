@@ -405,6 +405,84 @@ animator.addListener(object : Animator.AnimatorListener {
 animator.start()
 ```
 
+### Gallery Operations
+
+* Get album names
+```
+private List<Album> getAlbums() {
+	List<Album> albums = new ArrayList<>();
+	String[] projection = new String[]{
+			MediaStore.Images.Media.DATA,
+			MediaStore.Images.Media.BUCKET_DISPLAY_NAME,
+			MediaStore.Images.Media.DATE_TAKEN
+	};
+
+	Cursor cur = getContext().getContentResolver().query(MediaStore.Images.Media.EXTERNAL_CONTENT_URI,
+			projection, // Which columns to return
+			null,       // Which rows to return (all rows)
+			null,       // Selection arguments (none)
+			MediaStore.Images.Media.BUCKET_DISPLAY_NAME + " COLLATE NOCASE");
+
+	if (cur != null) {
+		Album allPhotosAlbum = null;
+		Album lastAlbum = null;
+		while (cur.moveToNext()) {
+			if (allPhotosAlbum == null) {
+				allPhotosAlbum = new Album();
+				allPhotosAlbum.setImageCount(cur.getCount());
+				allPhotosAlbum.setAlbumTitle(getString(R.string.all_photos));
+				allPhotosAlbum.setThumbnailImageFile(getImageFile(cur));
+				albums.add(allPhotosAlbum);
+			}
+
+			String albumName = cur.getString(cur.getColumnIndex(MediaStore.Images.Media.BUCKET_DISPLAY_NAME));
+			//New album
+			if (lastAlbum == null || !albumName.equals(lastAlbum.getAlbumTitle())) {
+				lastAlbum = new Album();
+				lastAlbum.setAlbumTitle(albumName);
+				lastAlbum.setThumbnailImageFile(new File(cur.getString(cur.getColumnIndex(MediaStore.Images.Media.DATA))));
+				albums.add(lastAlbum);
+			}
+			lastAlbum.setImageCount(lastAlbum.getImageCount() + 1);
+		}
+		cur.close();
+	}
+	return albums;
+}
+```
+
+* Get images by album name
+```
+List<File> setImageFileNames(String albumName) {
+	private List<File> files = new ArrayList<>();
+	String[] projection = new String[]{
+			MediaStore.Images.Media.DATA,
+			MediaStore.Images.Media.BUCKET_DISPLAY_NAME,
+			MediaStore.Images.Media.DATE_TAKEN
+	};
+
+	Cursor cur = null;
+	if (albumName.equals(getString(R.string.all_photos))) {
+		cur = getContext().getContentResolver().query(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, projection, null, null,
+				MediaStore.Images.Media.DATE_TAKEN + " DESC");
+	} else {
+		cur = getContext().getContentResolver().query(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, projection,
+				MediaStore.Images.Media.BUCKET_DISPLAY_NAME + " = ? ", new String[]{albumName}, MediaStore.Images.Media.DATE_TAKEN +
+						" DESC");
+	}
+
+	if (cur != null) {
+		while (cur.moveToNext()) {
+			files.add(new File(cur.getString(cur.getColumnIndex(MediaStore
+					.Images.Media.DATA))));
+		}
+		cur.close();
+	}
+	return files;
+}
+```
+
+
 ## References: 
 
 * [How to Start Android Development with an iOS Background](https://savvyapps.com/blog/how-to-start-android-development-with-an-ios-background)
