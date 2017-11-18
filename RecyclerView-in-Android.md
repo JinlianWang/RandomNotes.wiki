@@ -36,9 +36,9 @@ public class ReportsAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
     }
 
     @Override
-    public void onBindViewHolder(RecyclerView.ViewHolder viewHolder, int i) {
+    public void onBindViewHolder(RecyclerView.ViewHolder viewHolder, int position) {
         if (viewHolder instanceof ReportViewHolder) {
-            ((ReportViewHolder) viewHolder).update(mReports.get(i - 1));
+            ((ReportViewHolder) viewHolder).update(mReports.get(position - 1));
         }
     }
 
@@ -78,7 +78,7 @@ As you can see, to create an adapter, you need to override the following methods
 * ```public int getItemCount()``` it returns the total number of items in the recycler view. 
 * ```public int getItemViewType(int position)``` it returns the view type at specific position. This enables the recycler view to have different type of rows with different view types. 
 * ```public RecyclerView.ViewHolder onCreateViewHolder(ViewGroup parent, int viewType)``` it returns different view holder for different view type. View holder takes a view and holds its subviews for later access. 
-* ```public void onBindViewHolder(RecyclerView.ViewHolder viewHolder, int i)``` it gets called to update the view of different view holders with data. 
+* ```public void onBindViewHolder(RecyclerView.ViewHolder viewHolder, int position)``` it gets called to update the view of different view holders with data. 
 
 View Holders tends to have a constructor which takes a view as parameter, and stores access to its subviews. If the subview needs to handle certain onClick event, it will also set up in the constructor. It may also have another method like ```update(Model m)``` which populates the subviews in the view holder with model data. 
 
