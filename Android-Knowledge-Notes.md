@@ -376,6 +376,35 @@ twitterApi.postCredentials("client_credentials").enqueue(tokenCallback);
 * Model - business logic/model;
 * Response - wrap around model classes. 
 
+### [How to expand a layout height with animation?](https://stackoverflow.com/questions/8063466/how-to-expand-a-layout-height-with-animation)
+
+```
+val animator = ValueAnimator.ofInt(0, viewExpandedHeight)
+animator.duration = mAnimationDuration
+animator.addUpdateListener { animation ->
+	view.layoutParams.height = animation.animatedValue as Int
+	view.requestLayout()
+}
+animator.addListener(object : Animator.AnimatorListener {
+	override fun onAnimationStart(animation: Animator) {
+		view.visibility = VISIBLE
+	}
+
+	override fun onAnimationEnd(animation: Animator) {
+
+	}
+
+	override fun onAnimationCancel(animation: Animator) {
+
+	}
+
+	override fun onAnimationRepeat(animation: Animator) {
+
+	}
+})
+animator.start()
+```
+
 ## References: 
 
 * [How to Start Android Development with an iOS Background](https://savvyapps.com/blog/how-to-start-android-development-with-an-ios-background)
