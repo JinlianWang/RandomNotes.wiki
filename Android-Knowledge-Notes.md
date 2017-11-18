@@ -376,7 +376,7 @@ twitterApi.postCredentials("client_credentials").enqueue(tokenCallback);
 * Model - business logic/model;
 * Response - wrap around model classes. 
 
-### [How to expand a layout height with animation?](https://stackoverflow.com/questions/8063466/how-to-expand-a-layout-height-with-animation)
+### [Layout Change Animations (Sliding Height)](https://coderwall.com/p/35xi3w/layout-change-animations-sliding-height)
 
 ```
 val animator = ValueAnimator.ofInt(0, viewExpandedHeight)
