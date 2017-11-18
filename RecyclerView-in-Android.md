@@ -51,6 +51,13 @@ public class ReportsAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
 
         ReportHeaderViewHolder(View itemView) {
             super(itemView);
+            TextView mBtnToggle = (TextView) view.findViewById(R.id.btn_toggle);
+            mBtnToggle.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View view) {
+                    //toggle show/hide reports
+                }
+            });
         }
     }
 
