@@ -93,7 +93,9 @@ As you can see, to create an adapter, you need to override the following methods
 * ```public RecyclerView.ViewHolder onCreateViewHolder(ViewGroup parent, int viewType)``` it returns different view holder for different view type. View holder takes a view and holds its subviews for later access. 
 * ```public void onBindViewHolder(RecyclerView.ViewHolder viewHolder, int position)``` it gets called to update the view of different view holders with data. 
 
-View Holders tends to have a constructor which takes a view as parameter, and stores access to its subviews. If the subview needs to handle certain onClick event, it will also set up in the constructor. It may also have another method like ```update(Model m)``` which populates the subviews in the view holder with model data. 
+Other than overriding the above methods, Adapter's constructor tends to take the following parameters, the Context, a list of model values, and a Callback. The Callback is for the adapter to notify the RecyclerView creator about the events happen on the RecyclerView, like a item is clicked or selected. 
+
+View Holder is another important concept in RecyclerView. It tends to have a constructor which takes a view as parameter, and stores access to its subviews. If the subview needs to handle certain onClick event, it will also set up in the constructor. It may also have another method like ```update(Model m)``` which populates the subviews in the view holder with model data. 
 
 ## How to use RecyclerAdapter? 
 
