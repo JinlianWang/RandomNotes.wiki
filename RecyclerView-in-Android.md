@@ -13,7 +13,12 @@ public class ReportsAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
     private Context mContext;
     private List<Report> mReports;
 
-    public ReportsAdapter(Context ctx, List<Report> reports) {
+    public interface Callback {
+        void updateSelection(boolean isSelected);
+        void updateMultiSelection(boolean isMultiSelected);
+    }
+
+    public ReportsAdapter(Context ctx, List<Report> reports, Callback callback) {
         mContext = ctx;
         mReports = reports;
     }
