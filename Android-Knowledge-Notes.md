@@ -482,6 +482,10 @@ List<File> setImageFileNames(String albumName) {
 }
 ```
 
+### [Android Activity as a dialog](https://stackoverflow.com/questions/1979369/android-activity-as-a-dialog)
+[Android Activity As Dialog Example](http://tutorialsbuzz.com/2014/06/android-activity-as-dialog-example.html)
+
+Other than using AlertDialog.Builder, it seems to be better(new way) to use an Activity as a Dialog. 
 
 ## References: 
 
