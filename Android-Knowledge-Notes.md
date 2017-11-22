@@ -506,7 +506,7 @@ DFragment dFragment = new DFragment();
 dFragment.show(fm, "Dialog Fragment");
 ```
 
-### [](http://www.androhub.com/bottom-sheets-dialog-in-android/)
+### [Bottom Sheet Dialog in Android](http://www.androhub.com/bottom-sheets-dialog-in-android/)
 
 Create bottom sheet dialog, using
 ```
