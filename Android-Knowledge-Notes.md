@@ -485,8 +485,73 @@ List<File> setImageFileNames(String albumName) {
 ### [Android Activity as a dialog](https://stackoverflow.com/questions/1979369/android-activity-as-a-dialog)
 [Android Activity As Dialog Example](http://tutorialsbuzz.com/2014/06/android-activity-as-dialog-example.html)
 
-Other than using AlertDialog.Builder, it seems to be better(new way) to use an Activity as a Dialog. 
+You can also use DialogFragment to create dialog, see [Android DialogFragment Tutorial](http://www.androidbegin.com/tutorial/android-dialogfragment-tutorial/). First create dialog fragment, 
+```
+public class DFragment extends DialogFragment {
+	@Override
+	public View onCreateView(LayoutInflater inflater, ViewGroup container,
+			Bundle savedInstanceState) {
+		View rootView = inflater.inflate(R.layout.dialogfragment, container,
+				false);
+		getDialog().setTitle("DialogFragment Tutorial");		
+		// Do something else
+		return rootView;
+	}
+}
+```
+and use it: 
+```
+DFragment dFragment = new DFragment();
+// Show DialogFragment
+dFragment.show(fm, "Dialog Fragment");
+```
 
+### [](http://www.androhub.com/bottom-sheets-dialog-in-android/)
+
+Create bottom sheet dialog, using
+```
+public class BottomSheetFragment extends BottomSheetDialogFragment {
+ 
+    //Bottom Sheet Callback
+    private BottomSheetBehavior.BottomSheetCallback mBottomSheetBehaviorCallback = new BottomSheetBehavior.BottomSheetCallback() {
+ 
+        @Override
+        public void onStateChanged(@NonNull View bottomSheet, int newState) {
+            if (newState == BottomSheetBehavior.STATE_HIDDEN) {
+                dismiss();
+            }
+ 
+        }
+ 
+        @Override
+        public void onSlide(@NonNull View bottomSheet, float slideOffset) {
+        }
+    };
+ 
+    @Override
+    public void setupDialog(Dialog dialog, int style) {
+        super.setupDialog(dialog, style);
+        //Get the content View
+        View contentView = View.inflate(getContext(), R.layout.fragment_bottom_sheet, null);
+        dialog.setContentView(contentView);
+ 
+        //Set the coordinator layout behavior
+        CoordinatorLayout.LayoutParams params = (CoordinatorLayout.LayoutParams) ((View) contentView.getParent()).getLayoutParams();
+        CoordinatorLayout.Behavior behavior = params.getBehavior();
+ 
+        //Set callback
+        if (behavior != null && behavior instanceof BottomSheetBehavior) {
+            ((BottomSheetBehavior) behavior).setBottomSheetCallback(mBottomSheetBehaviorCallback);
+        }
+    }
+ 
+}
+```
+and use it, 
+```
+BottomSheetDialogFragment bottomSheetDialogFragment = new BottomSheetFragment();
+bottomSheetDialogFragment.show(getSupportFragmentManager(), "Bottom Sheet Dialog Fragment");
+```
 ## References: 
 
 * [How to Start Android Development with an iOS Background](https://savvyapps.com/blog/how-to-start-android-development-with-an-ios-background)
