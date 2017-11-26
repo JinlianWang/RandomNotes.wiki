@@ -554,5 +554,6 @@ bottomSheetDialogFragment.show(getSupportFragmentManager(), "Bottom Sheet Dialog
 ```
 ## References: 
 
+* [Android Cheatsheet for Graphic Designers](http://petrnohejl.github.io/Android-Cheatsheet-For-Graphic-Designers/)
 * [How to Start Android Development with an iOS Background](https://savvyapps.com/blog/how-to-start-android-development-with-an-ios-background)
 * [Learning Android Development: an iOS Developer's Perspective](https://www.bignerdranch.com/blog/learning-android-development-ios-developers-perspective/)
