@@ -239,6 +239,7 @@ protected final BroadcastReceiver connectivityReceiver = new BroadcastReceiver()
 ```
 It is usually done when the app is launched, so put it under `Application#onCreate` implementation and register by `registerReceiver(connectivityReceiver, connectivityFilter)`. 
 
+
 ### How to create a splash screen for Android apps? 
 
 When the application is first launched, usually it may need to download certain configuration files or check whether to login the user automatically. It would take sometime, and it would not be user friendly if the user is shown a blank screen or not responsive screen. Here is when the splash screen comes from. Splash screen will be shown as soon as possible when the app is launched and take as long as the time that is necessary to prepare the app before showing it to the user. 
@@ -298,6 +299,35 @@ You can use broadcast receiver to communicate between an app and its services. T
 System level broadcasts have security concerns. First, other apps may try to listen to it; Second, other apps may try to broadcast it. Some ways to reduce the concerns: First, create a custom permission with protection level = "signature" to limit it to only your own app, see [Stackoverflow - android-make-broadcast-receiver-secure](http://stackoverflow.com/questions/15977410/android-make-broadcast-receiver-secure). Second, Use [Local Broadcast Manager](https://developer.android.com/reference/android/support/v4/content/LocalBroadcastManager.html), which would limit the broadcast within the app, see [Using LocalBroadcastManager in Service to Activity Communications
 ](https://www.intertech.com/Blog/using-localbroadcastmanager-in-service-to-activity-communications/). 
 
+See the following snippets on Broadcast Receiver: 
+
+```
+private BroadcastReceiver broadcastReceiver = new BroadcastReceiver() {
+	@Override
+	public void onReceive(Context context, Intent intent) {
+		String action = intent.getAction();
+		switch (action) {
+			case ACTION_REPORT_REFRESHED:
+				//refresh the UI in a different activity to update the report
+				break;
+		}
+	}
+};
+
+@Override
+public void onResume() {
+	super.onResume();
+	LocalBroadcastManager.getInstance(getContext()).registerReceiver(broadcastReceiver, new IntentFilter(ACTION_REPORT_REFRESHED));
+}
+
+public void onPause() {
+	super.onPause();
+	LocalBroadcastManager.getInstance(getContext()).unregisterReceiver(broadcastReceiver);
+}
+
+//Send a broadcast to refresh the report in a different activity
+LocalBroadcastManager.getInstance(ImageSelectionActivity.this).sendBroadcast(new Intent(ACTION_REPORT_REFRESHED));
+```
 ### Multithreading/Multi-Process/Networking
 
 [AsynTask](https://developer.android.com/reference/android/os/AsyncTask.html) enables multithreading without creating Thread/Handler yourself; simply overriding couple methods to perform the task and update UI when done, see methods like doInBackground and onPostExecute. See [Make a network call using Asyntask](http://stacktips.com/tutorials/android/android-recyclerview-example#25-activity-using-recyclerview) for a good example of making a network call and update UI using the response. With this said, it is usually a better idea to use a good open source library for serious networking purpose, like [Using Retrofit 2.0 as REST client - Tutorial](http://www.vogella.com/tutorials/Retrofit/article.html). 
