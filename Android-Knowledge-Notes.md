@@ -273,6 +273,7 @@ public class Splash extends Activity {
     }
 }
 
+Note: [Splash Screens the Right Way](https://www.bignerdranch.com/blog/splash-screens-the-right-way/) talks about doing the splash the right way: instead of delaying for a fixed time, show the splash screen until the app is ready. 
 
 ```
 
