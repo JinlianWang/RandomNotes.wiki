@@ -592,3 +592,4 @@ bottomSheetDialogFragment.show(getSupportFragmentManager(), "Bottom Sheet Dialog
 * [https://www.raywenderlich.com](https://www.raywenderlich.com/category/android)
 * [How to Start Android Development with an iOS Background](https://savvyapps.com/blog/how-to-start-android-development-with-an-ios-background)
 * [Learning Android Development: an iOS Developer's Perspective](https://www.bignerdranch.com/blog/learning-android-development-ios-developers-perspective/)
+* [Communication between Application and WebView with JavaScript](https://www.tanelikorri.com/tutorial/android/communication-between-application-and-webview/)
