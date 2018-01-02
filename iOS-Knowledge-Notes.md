@@ -1,3 +1,9 @@
+### Creating an Share Extension
+
+[Building a Simple Share Extension in iOS 8 App - ImageUploader](https://www.appcoda.com/ios8-share-extension-swift/)
+[How-to Build an iOS Share Extension in Swift - Post URL](https://hackernoon.com/how-to-build-an-ios-share-extension-in-swift-4a2019935b2e)
+[Building Action Extensions in iOS 8 - Bookmarker](https://www.appcoda.com/ios-8-action-extensions-tutorial/)
+
 #### XML Parsing
 
 ```
