@@ -583,6 +583,12 @@ and use it,
 BottomSheetDialogFragment bottomSheetDialogFragment = new BottomSheetFragment();
 bottomSheetDialogFragment.show(getSupportFragmentManager(), "Bottom Sheet Dialog Fragment");
 ```
+
+### Android Multi-threading
+
+* [Understanding Android Core: Looper, Handler, and HandlerThread](https://blog.mindorks.com/android-core-looper-handler-and-handlerthread-bd54d69fe91a)
+
+
 ## References: 
 
 * [Android Cheatsheet for Graphic Designers](http://petrnohejl.github.io/Android-Cheatsheet-For-Graphic-Designers/)
