@@ -586,13 +586,15 @@ bottomSheetDialogFragment.show(getSupportFragmentManager(), "Bottom Sheet Dialog
 
 ### Android Multi-threading
 
-#### Using Handler 
+1. Using Handler 
 
 * [Understanding Android Core: Looper, Handler, and HandlerThread](https://blog.mindorks.com/android-core-looper-handler-and-handlerthread-bd54d69fe91a)
+* [Introduction to background processing in Android - Vogella Tutorial](http://www.vogella.com/tutorials/AndroidBackgroundProcessing/article.html)
 * [Message](https://developer.android.com/reference/android/os/Message.html)
 * [Handler](https://developer.android.com/reference/android/os/Handler.html)
 * [Looper](https://developer.android.com/reference/android/os/Looper.html)
 
+2. Using Service 
 
 ## References: 
 
