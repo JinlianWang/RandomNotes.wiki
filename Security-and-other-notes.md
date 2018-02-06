@@ -3,3 +3,4 @@
 * [Security with HTTPS and SSL](https://developer.android.com/training/articles/security-ssl.html#Pinning) 
 * [TrustKit-Android Git Repo](https://github.com/datatheorem/TrustKit-Android)
 * [SSL Utils - Git Repo](https://github.com/mklimek/ssl-utils-android) and related article - [Trust specific certificate on JVM-based platforms](https://mklimek.github.io/trust-specific-certificate-on-jvm/). 
+
