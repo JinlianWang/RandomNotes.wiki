@@ -603,6 +603,10 @@ bottomSheetDialogFragment.show(getSupportFragmentManager(), "Bottom Sheet Dialog
 * [ViewPager with previous and next page boundaries](http://deepshikhapuri.blogspot.in/2017/07/viewpager-with-previous-and-next-page.html)
 * [android-viewpager-transformers](https://mobikul.com/android-viewpager-next-previous-visible-pages/)
 
+## Coordinator Layout
+
+* [Mastering the Coordinator Layout](http://saulmm.github.io/mastering-coordinator)
+
 ## References: 
 
 * [Android Cheatsheet for Graphic Designers](http://petrnohejl.github.io/Android-Cheatsheet-For-Graphic-Designers/)
