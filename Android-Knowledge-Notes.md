@@ -596,6 +596,13 @@ bottomSheetDialogFragment.show(getSupportFragmentManager(), "Bottom Sheet Dialog
 
 2. Using Service 
 
+### ViewPager and its Transformers
+
+* [Using ViewPager for Screen Slides](https://developer.android.com/training/animation/screen-slide.html)
+* [ViewPager with vertical Swiping ability](https://medium.com/@jimitpatel/viewpager-with-vertical-swiping-ability-e40200094281)
+* [ViewPager with previous and next page boundaries](http://deepshikhapuri.blogspot.in/2017/07/viewpager-with-previous-and-next-page.html)
+* [android-viewpager-transformers](https://mobikul.com/android-viewpager-next-previous-visible-pages/)
+
 ## References: 
 
 * [Android Cheatsheet for Graphic Designers](http://petrnohejl.github.io/Android-Cheatsheet-For-Graphic-Designers/)
