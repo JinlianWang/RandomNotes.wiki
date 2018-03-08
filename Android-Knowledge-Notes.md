@@ -607,6 +607,12 @@ bottomSheetDialogFragment.show(getSupportFragmentManager(), "Bottom Sheet Dialog
 
 * [Mastering the Coordinator Layout](http://saulmm.github.io/mastering-coordinator)
 
+### Espresso UI Testing
+
+* [Android user interface testing with Espresso](http://www.vogella.com/tutorials/AndroidTestingEspresso/article.html)
+* [Test from the Command Line](https://stackoverflow.com/questions/38278676/android-espresso-running-test-from-command-line)
+* [android espresso: running test from command line](https://stackoverflow.com/questions/38278676/android-espresso-running-test-from-command-line)
+
 ## References: 
 
 * [Android Cheatsheet for Graphic Designers](http://petrnohejl.github.io/Android-Cheatsheet-For-Graphic-Designers/)
