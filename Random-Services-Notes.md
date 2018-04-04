@@ -2,6 +2,9 @@
 
 * [Drools Rule Engine Tutorial](https://examples.javacodegeeks.com/enterprise-java/jboss-drools/drools-rule-engine-tutorial/)
 
+### Run Services
+
+```mvn clean install``` to build and ```mvn package -P devint-test cargo:run``` to run from within the “web” module
 
 ### Session Validation
 
