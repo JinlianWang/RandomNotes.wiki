@@ -6,6 +6,8 @@
 
 ```mvn clean install``` to build and ```mvn package -P devint-test cargo:run``` to run from within the “web” module; to debug ```mvnDebug package -P devint-test cargo:run```, and then set up Remote Java Application to connect to the listening port - 8000. See [this stackoverflow](https://stackoverflow.com/questions/29310760/debugging-in-maven-with-mvndebug-command) for arguments - ```MAVEN_DEBUG_OPT=-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=8000```
 
+Use ```-DskipTests``` to skip tests. 
+
 ### Attach source code and docs
 
 To download sources for your dependencies: ```mvn eclipse:eclipse -DdownloadSources=true```
