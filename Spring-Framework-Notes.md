@@ -1,6 +1,88 @@
+### To define a DB entity for Account -
+
+```
+@Entity
+@Table(name = "accounts")
+public class Account implements Serializable {
+    @Id
+    @Column(name = "acct_id")
+    private Long accountId;
+    
+    @Column(name="acct_name")
+    private String name; 
+}
+
+```
+
+### To define one to many relationship - 
+
+One Account has multiple Roles, while one Role may have only one Account. 
+
+In Account-
+
+```
+    @OneToMany(mappedBy = "account")
+    @OrderBy
+    private Set<Role> roles = new LinkedHashSet<>();
+```    
+    
+In Role -
+
+```
+    @ManyToOne
+    @JoinColumn(name = "acct_id", referencedColumnName = "acct_id")
+    private Account account;
+```    
 
 
+### To define many to many relationship. 
 
+
+In Role -
+
+```    
+    @ManyToMany
+    @OrderBy
+    @JoinTable(name = "roles_permissions",
+            joinColumns = @JoinColumn(name = "role_id"),
+            inverseJoinColumns = @JoinColumn(name = "permission_id"))
+    private Set<Permission> permissions = new LinkedHashSet<>();
+```
+  
+In Permissions -
+```
+    @Id
+    @Column(name = "permission_id")
+    private Integer permissionId;
+```
+    
+If it is uni-directional, we do not need to define anything. If it is bi-directional, it shall have a field defined: 
+```
+    @ManyToMany(mappedBy = "permissions")
+    private Set<Role> roles = new LinkedHashSet<>();
+```
+        
+    
+### To define a named entity graph -    
+
+```
+@NamedEntityGraph(name = "roles", attributeNodes = {@NamedAttributeNode(value = "roles", subgraph = "permissions")},
+            subgraphs = @NamedSubgraph(name = "permissions", attributeNodes = {@NamedAttributeNode(value = "permissions")}))
+public class Account implements Serializable {    
+
+}
+```
+
+To use it in JPA repository -
+
+```
+public interface AccountRepository extends JpaRepository<Account, Long> {
+
+    @EntityGraph(value = "roles", type = EntityGraph.EntityGraphType.LOAD)
+    Account findByAccountId(Long accountId);
+    
+}
+```
 
 ### References
 * [JPA 2.1 Entity Graph – Part 1: Named entity graphs](https://www.thoughts-on-java.org/jpa-21-entity-graph-part-1-named-entity/)
