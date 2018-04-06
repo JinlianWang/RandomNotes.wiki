@@ -96,4 +96,5 @@ public interface AccountRepository extends JpaRepository<Account, Long> {
 * [JPA 2.1 Entity Graph – Part 2: Define lazy/eager loading at runtime](https://www.thoughts-on-java.org/jpa-21-entity-graph-part-2-define/)
 * [How to implement a JPA Attribute Converter](https://www.thoughts-on-java.org/jpa-21-how-to-implement-type-converter/)
 * [How to use PostgreSQL’s JSONB data type with Hibernate](https://www.thoughts-on-java.org/persist-postgresqls-jsonb-data-type-hibernate/)
+* [Guide to Spring Type Conversions](http://www.baeldung.com/spring-type-conversions)
 * [Instant SQL Formatter](http://www.dpriver.com/pp/sqlformat.htm)
