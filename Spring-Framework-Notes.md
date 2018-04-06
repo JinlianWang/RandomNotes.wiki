@@ -84,8 +84,16 @@ public interface AccountRepository extends JpaRepository<Account, Long> {
 }
 ```
 
+### To use a JSONB field in PostgreSQL
+
+1. Create a POJO corresponding to the JSONB field;
+1. Create a Custom User Type;
+1. Register JSONB field support;
+1. Use the UserType in Entity definition;
+
 ### References
 * [JPA 2.1 Entity Graph – Part 1: Named entity graphs](https://www.thoughts-on-java.org/jpa-21-entity-graph-part-1-named-entity/)
 * [JPA 2.1 Entity Graph – Part 2: Define lazy/eager loading at runtime](https://www.thoughts-on-java.org/jpa-21-entity-graph-part-2-define/)
 * [How to implement a JPA Attribute Converter](https://www.thoughts-on-java.org/jpa-21-how-to-implement-type-converter/)
+* [How to use PostgreSQL’s JSONB data type with Hibernate](https://www.thoughts-on-java.org/persist-postgresqls-jsonb-data-type-hibernate/)
 * [Instant SQL Formatter](http://www.dpriver.com/pp/sqlformat.htm)
