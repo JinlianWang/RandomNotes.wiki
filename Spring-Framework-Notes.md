@@ -97,4 +97,5 @@ public interface AccountRepository extends JpaRepository<Account, Long> {
 * [How to implement a JPA Attribute Converter](https://www.thoughts-on-java.org/jpa-21-how-to-implement-type-converter/)
 * [How to use PostgreSQL’s JSONB data type with Hibernate](https://www.thoughts-on-java.org/persist-postgresqls-jsonb-data-type-hibernate/)
 * [Guide to Spring Type Conversions](http://www.baeldung.com/spring-type-conversions)
+* [Transactions with Spring 4 and JPA](http://www.baeldung.com/transaction-configuration-with-jpa-and-spring)
 * [Instant SQL Formatter](http://www.dpriver.com/pp/sqlformat.htm)
