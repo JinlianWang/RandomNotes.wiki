@@ -10,14 +10,14 @@ Use ```-DskipTests``` to skip tests.
 
 ### Attach source code and docs
 
+Simple, get your sources and JavaDocs:
+
+```mvn dependency:resolve -Dclassifier=javadoc -Dclassifier=sources```
+
+
 To download sources for your dependencies: ```mvn eclipse:eclipse -DdownloadSources=true```
 
 To attach sources to an installation: ```mvn source:jar install```
-
-Simple, get your sources and JavaDocs:
-
-mvn dependency:resolve -Dclassifier=javadoc
-mvn dependency:resolve -Dclassifier=sources
 
 From [this stackoverflow](https://stackoverflow.com/questions/5102571/how-to-install-maven-artifact-with-sources-from-command-line)
 
