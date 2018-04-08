@@ -98,4 +98,5 @@ public interface AccountRepository extends JpaRepository<Account, Long> {
 * [How to use PostgreSQL’s JSONB data type with Hibernate](https://www.thoughts-on-java.org/persist-postgresqls-jsonb-data-type-hibernate/)
 * [Guide to Spring Type Conversions](http://www.baeldung.com/spring-type-conversions)
 * [Transactions with Spring 4 and JPA](http://www.baeldung.com/transaction-configuration-with-jpa-and-spring)
+* [Where does the @Transactional annotation belong?](https://stackoverflow.com/questions/1079114/where-does-the-transactional-annotation-belong)
 * [Instant SQL Formatter](http://www.dpriver.com/pp/sqlformat.htm)
