@@ -100,3 +100,4 @@ public interface AccountRepository extends JpaRepository<Account, Long> {
 * [Transactions with Spring 4 and JPA](http://www.baeldung.com/transaction-configuration-with-jpa-and-spring)
 * [Where does the @Transactional annotation belong?](https://stackoverflow.com/questions/1079114/where-does-the-transactional-annotation-belong)
 * [Instant SQL Formatter](http://www.dpriver.com/pp/sqlformat.htm)
+* [Wiring in Spring: @Autowired, @Resource and @Inject](http://www.baeldung.com/spring-annotations-resource-inject-autowire)
