@@ -102,3 +102,4 @@ public interface AccountRepository extends JpaRepository<Account, Long> {
 * [Instant SQL Formatter](http://www.dpriver.com/pp/sqlformat.htm)
 * [Wiring in Spring: @Autowired, @Resource and @Inject](http://www.baeldung.com/spring-annotations-resource-inject-autowire)
 * [How to respond with HTTP 400 error in a Spring MVC @ResponseBody method returning String?](https://stackoverflow.com/questions/16232833/how-to-respond-with-http-400-error-in-a-spring-mvc-responsebody-method-returnin)
+* [USING LOGBACK WITH SPRING BOOT](https://springframework.guru/using-logback-spring-boot/)
