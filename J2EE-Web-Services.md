@@ -49,3 +49,15 @@ To make a call using it,
 ```
 ResponseEntity<MerchantResponse[]> apiResponse = oAuth2RestOperations.exchange(serviceUrl, HttpMethod.POST, requestEntity,MerchantResponse[].class);
 ```
+* Generate Heap Dump
+
+```
+jmap -dump:format=b,file=user_heap.hprof <pid>
+```
+
+or Add the below JVM property for the container.
+```
+-XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=/tmp/heap/out_of_memory_<any_number_that_uniquely_identifies_the_container>.hprof
+```
+
+Reference: [HOW TO CAPTURE HEAP DUMP?](https://blog.gceasy.io/2015/08/14/how-to-capture-heap-dump-jmap/)
