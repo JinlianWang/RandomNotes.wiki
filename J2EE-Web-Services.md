@@ -3,7 +3,7 @@
 * [Create rich data-centric web applications using JAX-RS, JPA, and Dojo](http://www.ibm.com/developerworks/library/wa-datawebapp/)
 * [Spring Tutorial - Installation and setup](https://www.youtube.com/watch?v=lw3fPT8whOc)
 
-*To debug in Jetty from eclipse, 
+### To debug in Jetty from eclipse, 
 .bash_proifle: 
 
 ``
@@ -21,7 +21,7 @@ mvn -P devint-test jetty:run
 
 Once server started, set a break point in eclipse, create a remote debug configuration by connecting to localhost and port 4000. Hit enter on the command line to restart Jetty, then hit the web service, the breakpoint shall take effect. 
 
-* How to create OAuth2RestTemplate
+### How to create OAuth2RestTemplate
 
 ```
 public OAuth2RestOperations oAuth2RestOperations() {
@@ -49,7 +49,7 @@ To make a call using it,
 ```
 ResponseEntity<MerchantResponse[]> apiResponse = oAuth2RestOperations.exchange(serviceUrl, HttpMethod.POST, requestEntity,MerchantResponse[].class);
 ```
-* Generate Heap Dump
+### Generate Heap Dump
 
 ```
 jmap -dump:format=b,file=user_heap.hprof <pid>
@@ -61,3 +61,8 @@ or Add the below JVM property for the container.
 ```
 
 Reference: [HOW TO CAPTURE HEAP DUMP?](https://blog.gceasy.io/2015/08/14/how-to-capture-heap-dump-jmap/)
+
+### API Gateway
+
+* [Building Microservices: Using an API Gateway Part 2](https://dzone.com/articles/building-microservices-using-an-api-gateway-part-2)
+* [Comparing API Gateway Performances: NGINX vs. ZUUL vs. Spring Cloud Gateway vs. Linkerd](https://engineering.opsgenie.com/comparing-api-gateway-performances-nginx-vs-zuul-vs-spring-cloud-gateway-vs-linkerd-b2cc59c65369)
