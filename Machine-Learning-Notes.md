@@ -3,3 +3,4 @@
 * [Stanford: CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu/)
 * Book: Machine Learning by Absolute Beginners, second edition by Oliver Theobald
 * Book: Make Your Own Neural Networks, by Tariq Rashid
+* [How we're teaching computers to understand pictures (TED2015)](https://www.youtube.com/watch?v=40riCqvRoMs) by Fei Fei Li
