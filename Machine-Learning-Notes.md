@@ -7,3 +7,4 @@
 * [ImageNet Project](http://image-net.org/index)
 * [Codelabs for ML Kit for Firebase: iOS](https://github.com/googlecodelabs/mlkit-ios)
 * [Codelabs for ML Kit for Firebase: Android](https://github.com/googlecodelabs/mlkit-android)
+* [Deep Learning: Keras Short Tutorial](https://www.youtube.com/watch?v=Tp3SaRbql4k)
