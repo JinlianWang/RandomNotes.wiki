@@ -8,3 +8,8 @@
 * [Codelabs for ML Kit for Firebase: iOS](https://github.com/googlecodelabs/mlkit-ios)
 * [Codelabs for ML Kit for Firebase: Android](https://github.com/googlecodelabs/mlkit-android)
 * [Deep Learning: Keras Short Tutorial](https://www.youtube.com/watch?v=Tp3SaRbql4k)
+* [Why you need to improve your training data, and how to do it](https://petewarden.com/2018/05/28/why-you-need-to-improve-your-training-data-and-how-to-do-it/)
+* [Pete Warden's blog on Machine Learning](https://petewarden.com)
+* [Learn How to Code and Deploy Machine Learning Models on Spark Structured Streaming](https://towardsdatascience.com/learn-how-to-code-and-deploy-machine-learning-models-on-structured-streaming-868b4081d242?gi=699fb9c87b79)
+* [General code to convert a trained keras model into an inference tensorflow model](https://github.com/amir-abdi/keras_to_tensorflow)
+* [Intro to Machine Learning on Android — How to convert a custom model to TensorFlow Lite](https://heartbeat.fritz.ai/intro-to-machine-learning-on-android-how-to-convert-a-custom-model-to-tensorflow-lite-e07d2d9d50e3)
