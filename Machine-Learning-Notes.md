@@ -13,3 +13,5 @@
 * [Learn How to Code and Deploy Machine Learning Models on Spark Structured Streaming](https://towardsdatascience.com/learn-how-to-code-and-deploy-machine-learning-models-on-structured-streaming-868b4081d242?gi=699fb9c87b79)
 * [General code to convert a trained keras model into an inference tensorflow model](https://github.com/amir-abdi/keras_to_tensorflow)
 * [Intro to Machine Learning on Android — How to convert a custom model to TensorFlow Lite](https://heartbeat.fritz.ai/intro-to-machine-learning-on-android-how-to-convert-a-custom-model-to-tensorflow-lite-e07d2d9d50e3)
+* [Core ML: Machine Learning for iOS](https://www.udacity.com/course/core-ml--ud1038)
+* [22: "A path for learning", with special guest Meghan Kane](https://www.swiftbysundell.com/podcast/22)
