@@ -15,3 +15,5 @@
 * [Intro to Machine Learning on Android — How to convert a custom model to TensorFlow Lite](https://heartbeat.fritz.ai/intro-to-machine-learning-on-android-how-to-convert-a-custom-model-to-tensorflow-lite-e07d2d9d50e3)
 * [Core ML: Machine Learning for iOS](https://www.udacity.com/course/core-ml--ud1038)
 * [22: "A path for learning", with special guest Meghan Kane](https://www.swiftbysundell.com/podcast/22)
+* [A COMPARISON OF DEEP LEARNING FRAMEWORKS](https://www.exastax.com/deep-learning/a-comparison-of-deep-learning-frameworks/)
+* [Wiki: Comparison of deep learning software](https://en.wikipedia.org/wiki/Comparison_of_deep_learning_software)
