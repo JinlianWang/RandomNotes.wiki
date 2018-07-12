@@ -18,3 +18,4 @@
 * [A COMPARISON OF DEEP LEARNING FRAMEWORKS](https://www.exastax.com/deep-learning/a-comparison-of-deep-learning-frameworks/)
 * [Wiki: Comparison of deep learning software](https://en.wikipedia.org/wiki/Comparison_of_deep_learning_software)
 * [Battle of the Deep Learning frameworks — Part I: 2017, even more frameworks and interfaces](https://towardsdatascience.com/battle-of-the-deep-learning-frameworks-part-i-cff0e3841750)
+* [A Brief History of CNNs in Image Segmentation: From R-CNN to Mask R-CNN](https://blog.athelas.com/a-brief-history-of-cnns-in-image-segmentation-from-r-cnn-to-mask-r-cnn-34ea83205de4)
