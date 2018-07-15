@@ -24,3 +24,4 @@
 * [AI & Machine Learning News. 02, July 2018](https://info.cloudquant.com/2018/07/machinelearning20180702/)
 * [Image Classification using Convolutional Neural Networks in Keras](https://www.learnopencv.com/image-classification-using-convolutional-neural-networks-in-keras/)
 * [Learn OpenCV : C++ and Python Examples](https://github.com/spmallick/learnopencv)
+* [Behind the Magic: How we built the ARKit Sudoku Solver](https://blog.prototypr.io/behind-the-magic-how-we-built-the-arkit-sudoku-solver-e586e5b685b0)
