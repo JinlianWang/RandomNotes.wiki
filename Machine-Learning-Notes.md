@@ -22,3 +22,5 @@
 * [Understanding and Building an Object Detection Model from Scratch in Python]
 (https://www.analyticsvidhya.com/blog/2018/06/understanding-building-object-detection-model-python/)
 * [AI & Machine Learning News. 02, July 2018](https://info.cloudquant.com/2018/07/machinelearning20180702/)
+* [Image Classification using Convolutional Neural Networks in Keras](https://www.learnopencv.com/image-classification-using-convolutional-neural-networks-in-keras/)
+* [Learn OpenCV : C++ and Python Examples](https://github.com/spmallick/learnopencv)
