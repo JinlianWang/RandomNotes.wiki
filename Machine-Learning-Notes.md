@@ -1,6 +1,6 @@
 * [Keras Tutorial: The Ultimate Beginner’s Guide to Deep Learning in Python](https://elitedatascience.com/keras-tutorial-deep-learning-in-python)
-* [Stanford: CS229 - Machine Learning](https://see.stanford.edu/course/cs229)
-* [Stanford: CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu/)
+* [Stanford Course: CS229 - Machine Learning](https://see.stanford.edu/course/cs229)
+* [Stanford Course: CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu/)
 * Book: Machine Learning by Absolute Beginners, second edition by Oliver Theobald
 * Book: Make Your Own Neural Networks, by Tariq Rashid
 * [How we're teaching computers to understand pictures (TED2015)](https://www.youtube.com/watch?v=40riCqvRoMs) by Fei Fei Li
@@ -26,4 +26,4 @@
 * [Learn OpenCV : C++ and Python Examples](https://github.com/spmallick/learnopencv)
 * [Behind the Magic: How we built the ARKit Sudoku Solver](https://blog.prototypr.io/behind-the-magic-how-we-built-the-arkit-sudoku-solver-e586e5b685b0)
 * [How to break a CAPTCHA system in 15 minutes with Machine Learning](https://medium.com/@ageitgey/how-to-break-a-captcha-system-in-15-minutes-with-machine-learning-dbebb035a710)
-* [OpenCV for Beginners](https://courses.learnopencv.com/p/opencv-for-beginners)
+* [Course: OpenCV for Beginners](https://courses.learnopencv.com/p/opencv-for-beginners)
