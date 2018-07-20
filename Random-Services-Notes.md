@@ -100,7 +100,8 @@ public void audit(Auditable auditable) {
 }
 ```
 
-Note that point cut can be defined separately from Advice - 
+4. Note that point cut can be defined separately from Advice - 
+
 ```
 @Pointcut("com.xyz.lib.Pointcuts.anyPublicMethod() && @annotation(auditable)")
 public void pointcutDemo() {}
