@@ -29,3 +29,4 @@
 * [Course: OpenCV for Beginners](https://courses.learnopencv.com/p/opencv-for-beginners)
 * [CoreML, Keras and TensorFlow — a super simple end to end test](https://medium.com/@JMangia/super-simple-end-to-end-test-of-keras-tensorflow-and-coreml-f247ab73fb42)
 * [A Beginner's Guide To Understanding Convolutional Neural Networks - Part I](https://adeshpande3.github.io/adeshpande3.github.io/A-Beginner's-Guide-To-Understanding-Convolutional-Neural-Networks/)
+* [The data that transformed AI research—and possibly the world](https://qz.com/1034972/the-data-that-changed-the-direction-of-ai-research-and-possibly-the-world/)
