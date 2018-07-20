@@ -65,3 +65,39 @@ public class SessionValidationInterceptorAdapter extends HandlerInterceptorAdapt
 
 }
 ```
+### Spring AOP and @AspectJ
+
+* [Spring AOP + @AspectJ Annotation Example with @Aspect, @Pointcut, @Before, @After, @Around, @AfterReturning, @AfterThrowing Advice](https://www.concretepage.com/spring/spring-aop-aspectj-annotation-example-with-aspect-pointcut-before-after-around-afterreturning-afterthrowing-advice)
+* [Aspect Oriented Programming with Spring](https://docs.spring.io/spring/docs/4.3.15.RELEASE/spring-framework-reference/html/aop.html)
+
+1. Define Aspect Config
+```
+@Configuration
+@EnableAspectJAutoProxy
+@ComponentScan(basePackages="com.concretepage")
+public class AspectConfig {
+}  
+```
+1. Define annotatoion
+```
+@Retention(RetentionPolicy.RUNTIME)
+@Target(ElementType.METHOD)
+public @interface Auditable {
+    AuditCode value();
+}
+```
+1. Define advice with point cut expression
+```
+@Before("com.xyz.lib.Pointcuts.anyPublicMethod() && @annotation(auditable)")
+public void audit(Auditable auditable) {
+    AuditCode code = auditable.value();
+    // ...
+}
+```
+Note that point cut can be defined separately from Advice - 
+```
+@Pointcut(" execution (* com.concretepage.bean.UserService.doTask(..))")
+public void pointcutDemo() {}
+@After("pointcutDemo())")
+public void logdvice(){ } 
+```
