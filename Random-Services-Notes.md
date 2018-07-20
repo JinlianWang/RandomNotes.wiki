@@ -71,6 +71,7 @@ public class SessionValidationInterceptorAdapter extends HandlerInterceptorAdapt
 * [Aspect Oriented Programming with Spring](https://docs.spring.io/spring/docs/4.3.15.RELEASE/spring-framework-reference/html/aop.html)
 
 1. Define Aspect Config
+
 ```
 @Configuration
 @EnableAspectJAutoProxy
@@ -78,7 +79,9 @@ public class SessionValidationInterceptorAdapter extends HandlerInterceptorAdapt
 public class AspectConfig {
 }  
 ```
-1. Define annotatoion
+
+2. Define annotation
+
 ```
 @Retention(RetentionPolicy.RUNTIME)
 @Target(ElementType.METHOD)
@@ -86,7 +89,9 @@ public @interface Auditable {
     AuditCode value();
 }
 ```
-1. Define advice with point cut expression
+
+3. Define advice with point cut expression
+
 ```
 @Before("com.xyz.lib.Pointcuts.anyPublicMethod() && @annotation(auditable)")
 public void audit(Auditable auditable) {
@@ -94,10 +99,15 @@ public void audit(Auditable auditable) {
     // ...
 }
 ```
+
 Note that point cut can be defined separately from Advice - 
 ```
-@Pointcut(" execution (* com.concretepage.bean.UserService.doTask(..))")
+@Pointcut("com.xyz.lib.Pointcuts.anyPublicMethod() && @annotation(auditable)")
 public void pointcutDemo() {}
-@After("pointcutDemo())")
-public void logdvice(){ } 
+
+@Before("pointcutDemo())")
+public void audit(Auditable auditable) {
+    AuditCode code = auditable.value();
+    // ...
+}
 ```
