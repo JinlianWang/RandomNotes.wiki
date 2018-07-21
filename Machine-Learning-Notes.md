@@ -31,3 +31,4 @@
 * [A Beginner's Guide To Understanding Convolutional Neural Networks - Part I](https://adeshpande3.github.io/adeshpande3.github.io/A-Beginner's-Guide-To-Understanding-Convolutional-Neural-Networks/)
 * [The data that transformed AI research—and possibly the world](https://qz.com/1034972/the-data-that-changed-the-direction-of-ai-research-and-possibly-the-world/)
 * [OpenCV Tutorial: A Guide to Learn OpenCV](https://www.pyimagesearch.com/2018/07/19/opencv-tutorial-a-guide-to-learn-opencv/)
+* [Gentle guide on how YOLO Object Localization works with Keras (Part 1)](https://www.dlology.com/blog/gentle-guide-on-how-yolo-object-localization-works-with-keras/)
