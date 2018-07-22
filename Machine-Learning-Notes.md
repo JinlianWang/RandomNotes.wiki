@@ -37,3 +37,4 @@
 * [Neural Networks : A 30,000 Feet View for Beginners](https://www.learnopencv.com/neural-networks-a-30000-feet-view-for-beginners/)
 * [Conda Managing environments](https://conda.io/docs/user-guide/tasks/manage-environments.html#creating-an-environment-with-commands)
 * [Deep Learning for Object Detection: A Comprehensive Review](Deep Learning for Object Detection: A Comprehensive Review)
+* [USING TENSORFLOW TO RECOGNIZE YOUR OWN OBJECTS](https://github.com/EdjeElectronics/TensorFlow-Object-Detection-API-Tutorial-Train-Multiple-Objects-Windows-10)
