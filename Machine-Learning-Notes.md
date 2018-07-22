@@ -41,3 +41,4 @@
 * [Credit Card Fraud Detection using Autoencoders in Keras — TensorFlow for Hackers (Part VII)](https://medium.com/@curiousily/credit-card-fraud-detection-using-autoencoders-in-keras-tensorflow-for-hackers-part-vii-20e0c85301bd)
 * [Generating a dataset of playing cards to train a neural net](https://github.com/geaxgx/playing-card-detection)
 * [Yolo-v3 and Yolo-v2 for Windows and Linux](https://github.com/AlexeyAB/darknet)
+* [Describable Textures Dataset (DTD)](http://www.robots.ox.ac.uk/~vgg/data/dtd/)
