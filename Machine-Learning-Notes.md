@@ -36,5 +36,5 @@
 * [Data Augmentation Techniques in CNN using Tensorflow](https://medium.com/ymedialabs-innovation/data-augmentation-techniques-in-cnn-using-tensorflow-371ae43d5be9)
 * [Neural Networks : A 30,000 Feet View for Beginners](https://www.learnopencv.com/neural-networks-a-30000-feet-view-for-beginners/)
 * [Conda Managing environments](https://conda.io/docs/user-guide/tasks/manage-environments.html#creating-an-environment-with-commands)
-* [Deep Learning for Object Detection: A Comprehensive Review](Deep Learning for Object Detection: A Comprehensive Review)
+* [Deep Learning for Object Detection: A Comprehensive Review](https://towardsdatascience.com/deep-learning-for-object-detection-a-comprehensive-review-73930816d8d9)
 * [USING TENSORFLOW TO RECOGNIZE YOUR OWN OBJECTS](https://github.com/EdjeElectronics/TensorFlow-Object-Detection-API-Tutorial-Train-Multiple-Objects-Windows-10)
