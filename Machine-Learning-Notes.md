@@ -35,3 +35,4 @@
 * [Implementing Object Detection in Machine Learning for Flag Cards with MXNet](https://medium.com/ymedialabs-innovation/implementing-object-detection-in-machine-learning-for-flag-cards-with-mxnet-6bc276bb0b14)
 * [Data Augmentation Techniques in CNN using Tensorflow](https://medium.com/ymedialabs-innovation/data-augmentation-techniques-in-cnn-using-tensorflow-371ae43d5be9)
 * [Neural Networks : A 30,000 Feet View for Beginners](https://www.learnopencv.com/neural-networks-a-30000-feet-view-for-beginners/)
+* [Conda Managing environments](https://conda.io/docs/user-guide/tasks/manage-environments.html#creating-an-environment-with-commands)
