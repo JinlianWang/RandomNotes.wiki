@@ -41,3 +41,4 @@
 * [Generating a dataset of playing cards to train a neural net](https://github.com/geaxgx/playing-card-detection)
 * [Yolo-v3 and Yolo-v2 for Windows and Linux](https://github.com/AlexeyAB/darknet)
 * [Describable Textures Dataset (DTD)](http://www.robots.ox.ac.uk/~vgg/data/dtd/)
+* [Object detection with neural networks — a simple tutorial using keras](https://towardsdatascience.com/object-detection-with-neural-networks-a4e2c46b4491)
