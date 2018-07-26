@@ -42,3 +42,4 @@
 * [Yolo-v3 and Yolo-v2 for Windows and Linux](https://github.com/AlexeyAB/darknet)
 * [Describable Textures Dataset (DTD)](http://www.robots.ox.ac.uk/~vgg/data/dtd/)
 * [Object detection with neural networks — a simple tutorial using keras](https://towardsdatascience.com/object-detection-with-neural-networks-a4e2c46b4491)
+* [Activation Functions: Neural Networks: Sigmoid, tanh, Softmax, ReLU, Leaky ReLU EXPLAINED !!!](https://towardsdatascience.com/activation-functions-neural-networks-1cbd9f8d91d6)
