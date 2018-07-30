@@ -1,3 +1,12 @@
+## Machine Learning/Keras - General
+* [Conda Managing environments](https://conda.io/docs/user-guide/tasks/manage-environments.html#creating-an-environment-with-commands)
+* [Activation Functions: Neural Networks: Sigmoid, tanh, Softmax, ReLU, Leaky ReLU EXPLAINED !!!](https://towardsdatascience.com/activation-functions-neural-networks-1cbd9f8d91d6)
+* [Pete Warden's blog on Machine Learning](https://petewarden.com)
+* [Neural Networks : A 30,000 Feet View for Beginners](https://www.learnopencv.com/neural-networks-a-30000-feet-view-for-beginners/)
+
+
+## Computer Vision and OCR
+
 * [Keras Tutorial: The Ultimate Beginner’s Guide to Deep Learning in Python](https://elitedatascience.com/keras-tutorial-deep-learning-in-python)
 * [Stanford Course: CS229 - Machine Learning](https://see.stanford.edu/course/cs229)
 * [Stanford Course: CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu/)
@@ -9,7 +18,6 @@
 * [Codelabs for ML Kit for Firebase: Android](https://github.com/googlecodelabs/mlkit-android)
 * [Deep Learning: Keras Short Tutorial](https://www.youtube.com/watch?v=Tp3SaRbql4k)
 * [Why you need to improve your training data, and how to do it](https://petewarden.com/2018/05/28/why-you-need-to-improve-your-training-data-and-how-to-do-it/)
-* [Pete Warden's blog on Machine Learning](https://petewarden.com)
 * [Learn How to Code and Deploy Machine Learning Models on Spark Structured Streaming](https://towardsdatascience.com/learn-how-to-code-and-deploy-machine-learning-models-on-structured-streaming-868b4081d242?gi=699fb9c87b79)
 * [General code to convert a trained keras model into an inference tensorflow model](https://github.com/amir-abdi/keras_to_tensorflow)
 * [Intro to Machine Learning on Android — How to convert a custom model to TensorFlow Lite](https://heartbeat.fritz.ai/intro-to-machine-learning-on-android-how-to-convert-a-custom-model-to-tensorflow-lite-e07d2d9d50e3)
@@ -33,14 +41,13 @@
 * [Gentle guide on how YOLO Object Localization works with Keras (Part 1)](https://www.dlology.com/blog/gentle-guide-on-how-yolo-object-localization-works-with-keras/)
 * [Implementing Object Detection in Machine Learning for Flag Cards with MXNet](https://medium.com/ymedialabs-innovation/implementing-object-detection-in-machine-learning-for-flag-cards-with-mxnet-6bc276bb0b14)
 * [Data Augmentation Techniques in CNN using Tensorflow](https://medium.com/ymedialabs-innovation/data-augmentation-techniques-in-cnn-using-tensorflow-371ae43d5be9)
-* [Neural Networks : A 30,000 Feet View for Beginners](https://www.learnopencv.com/neural-networks-a-30000-feet-view-for-beginners/)
-* [Conda Managing environments](https://conda.io/docs/user-guide/tasks/manage-environments.html#creating-an-environment-with-commands)
 * [Deep Learning for Object Detection: A Comprehensive Review](https://towardsdatascience.com/deep-learning-for-object-detection-a-comprehensive-review-73930816d8d9)
 * [USING TENSORFLOW TO RECOGNIZE YOUR OWN OBJECTS](https://github.com/EdjeElectronics/TensorFlow-Object-Detection-API-Tutorial-Train-Multiple-Objects-Windows-10)
-* [Credit Card Fraud Detection using Autoencoders in Keras — TensorFlow for Hackers (Part VII)](https://medium.com/@curiousily/credit-card-fraud-detection-using-autoencoders-in-keras-tensorflow-for-hackers-part-vii-20e0c85301bd)
 * [Generating a dataset of playing cards to train a neural net](https://github.com/geaxgx/playing-card-detection)
 * [Yolo-v3 and Yolo-v2 for Windows and Linux](https://github.com/AlexeyAB/darknet)
 * [Describable Textures Dataset (DTD)](http://www.robots.ox.ac.uk/~vgg/data/dtd/)
 * [Object detection with neural networks — a simple tutorial using keras](https://towardsdatascience.com/object-detection-with-neural-networks-a4e2c46b4491)
-* [Activation Functions: Neural Networks: Sigmoid, tanh, Softmax, ReLU, Leaky ReLU EXPLAINED !!!](https://towardsdatascience.com/activation-functions-neural-networks-1cbd9f8d91d6)
 * [Splash of Color: Instance Segmentation with Mask R-CNN and TensorFlow](https://engineering.matterport.com/splash-of-color-instance-segmentation-with-mask-r-cnn-and-tensorflow-7c761e238b46)
+
+## Card Fraud Detection
+* [Credit Card Fraud Detection using Autoencoders in Keras — TensorFlow for Hackers (Part VII)](https://medium.com/@curiousily/credit-card-fraud-detection-using-autoencoders-in-keras-tensorflow-for-hackers-part-vii-20e0c85301bd)
