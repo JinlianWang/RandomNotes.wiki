@@ -49,6 +49,7 @@
 * [Object detection with neural networks — a simple tutorial using keras](https://towardsdatascience.com/object-detection-with-neural-networks-a4e2c46b4491)
 * [Splash of Color: Instance Segmentation with Mask R-CNN and TensorFlow](https://engineering.matterport.com/splash-of-color-instance-segmentation-with-mask-r-cnn-and-tensorflow-7c761e238b46)
 * [Using Apple's Machine Learning for License Plate Recognition](https://dzone.com/articles/using-apples-machine-learning-for-license-plate-re)
+* [Mask R-CNN by Facebook Research](https://github.com/facebookresearch/Detectron)
 
 ## Card Fraud Detection
 * [Credit Card Fraud Detection using Autoencoders in Keras — TensorFlow for Hackers (Part VII)](https://medium.com/@curiousily/credit-card-fraud-detection-using-autoencoders-in-keras-tensorflow-for-hackers-part-vii-20e0c85301bd)
