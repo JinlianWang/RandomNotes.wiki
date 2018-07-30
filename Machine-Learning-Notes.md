@@ -52,3 +52,7 @@
 
 ## Card Fraud Detection
 * [Credit Card Fraud Detection using Autoencoders in Keras — TensorFlow for Hackers (Part VII)](https://medium.com/@curiousily/credit-card-fraud-detection-using-autoencoders-in-keras-tensorflow-for-hackers-part-vii-20e0c85301bd)
+
+## Voice Recognition
+
+*[https://blog.athelas.com/paper-1-baidus-deep-voice-675a323705df](https://blog.athelas.com/paper-1-baidus-deep-voice-675a323705df)
