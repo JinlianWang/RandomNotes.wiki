@@ -56,4 +56,4 @@
 
 ## Voice Recognition
 
-*[https://blog.athelas.com/paper-1-baidus-deep-voice-675a323705df](https://blog.athelas.com/paper-1-baidus-deep-voice-675a323705df)
+* [https://blog.athelas.com/paper-1-baidus-deep-voice-675a323705df](https://blog.athelas.com/paper-1-baidus-deep-voice-675a323705df)
