@@ -3,6 +3,8 @@
 * [Activation Functions: Neural Networks: Sigmoid, tanh, Softmax, ReLU, Leaky ReLU EXPLAINED !!!](https://towardsdatascience.com/activation-functions-neural-networks-1cbd9f8d91d6)
 * [Pete Warden's blog on Machine Learning](https://petewarden.com)
 * [Neural Networks : A 30,000 Feet View for Beginners](https://www.learnopencv.com/neural-networks-a-30000-feet-view-for-beginners/)
+* [Deploying Keras Deep Learning Models with Flask](https://towardsdatascience.com/deploying-keras-deep-learning-models-with-flask-5da4181436a2)
+* [How to deploy a Serverless Machine Learning Microservice with AWS Lambda, AWS API Gateway and scikit-learn](https://medium.com/@patrickmichelberger/how-to-deploy-a-serverless-machine-learning-microservice-with-aws-lambda-aws-api-gateway-and-d5b8cbead846)
 
 
 ## Computer Vision and OCR
