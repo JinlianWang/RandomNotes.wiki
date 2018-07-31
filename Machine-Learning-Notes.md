@@ -5,6 +5,7 @@
 * [Neural Networks : A 30,000 Feet View for Beginners](https://www.learnopencv.com/neural-networks-a-30000-feet-view-for-beginners/)
 * [Deploying Keras Deep Learning Models with Flask](https://towardsdatascience.com/deploying-keras-deep-learning-models-with-flask-5da4181436a2)
 * [How to deploy a Serverless Machine Learning Microservice with AWS Lambda, AWS API Gateway and scikit-learn](https://medium.com/@patrickmichelberger/how-to-deploy-a-serverless-machine-learning-microservice-with-aws-lambda-aws-api-gateway-and-d5b8cbead846)
+* [Creating and Scaling a Keras Model in ApacheSpark using DL4J](https://www.coursera.org/lecture/ai/creating-and-scaling-a-keras-model-in-apachespark-using-dl4j-EHglg)
 
 
 ## Computer Vision and OCR
