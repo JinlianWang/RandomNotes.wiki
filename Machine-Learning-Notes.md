@@ -9,6 +9,7 @@
 * [An Easy Guide to build new TensorFlow Datasets and Estimator with Keras Model](https://www.dlology.com/blog/an-easy-guide-to-build-new-tensorflow-datasets-and-estimator-with-keras-model/)
 * [How to leverage TensorFlow's TFRecord to train Keras model](https://www.dlology.com/blog/how-to-leverage-tensorflows-tfrecord-to-train-keras-model/)
 * [A complete tutorial on using own dataset to train a CNN from scratch in Keras](https://github.com/anujshah1003/own_data_cnn_implementation_keras)
+* [deep-learning-with-python-notebooks/5.3-using-a-pretrained-convnet.ipynb](https://github.com/fchollet/deep-learning-with-python-notebooks/blob/master/5.3-using-a-pretrained-convnet.ipynb)
 
 
 ## Computer Vision and OCR
