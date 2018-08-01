@@ -8,6 +8,7 @@
 * [Creating and Scaling a Keras Model in ApacheSpark using DL4J](https://www.coursera.org/lecture/ai/creating-and-scaling-a-keras-model-in-apachespark-using-dl4j-EHglg)
 * [An Easy Guide to build new TensorFlow Datasets and Estimator with Keras Model](https://www.dlology.com/blog/an-easy-guide-to-build-new-tensorflow-datasets-and-estimator-with-keras-model/)
 * [How to leverage TensorFlow's TFRecord to train Keras model](https://www.dlology.com/blog/how-to-leverage-tensorflows-tfrecord-to-train-keras-model/)
+* [A complete tutorial on using own dataset to train a CNN from scratch in Keras](https://github.com/anujshah1003/own_data_cnn_implementation_keras)
 
 
 ## Computer Vision and OCR
