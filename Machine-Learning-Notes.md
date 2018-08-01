@@ -6,6 +6,8 @@
 * [Deploying Keras Deep Learning Models with Flask](https://towardsdatascience.com/deploying-keras-deep-learning-models-with-flask-5da4181436a2)
 * [How to deploy a Serverless Machine Learning Microservice with AWS Lambda, AWS API Gateway and scikit-learn](https://medium.com/@patrickmichelberger/how-to-deploy-a-serverless-machine-learning-microservice-with-aws-lambda-aws-api-gateway-and-d5b8cbead846)
 * [Creating and Scaling a Keras Model in ApacheSpark using DL4J](https://www.coursera.org/lecture/ai/creating-and-scaling-a-keras-model-in-apachespark-using-dl4j-EHglg)
+* [An Easy Guide to build new TensorFlow Datasets and Estimator with Keras Model](https://www.dlology.com/blog/an-easy-guide-to-build-new-tensorflow-datasets-and-estimator-with-keras-model/)
+* [How to leverage TensorFlow's TFRecord to train Keras model](https://www.dlology.com/blog/how-to-leverage-tensorflows-tfrecord-to-train-keras-model/)
 
 
 ## Computer Vision and OCR
