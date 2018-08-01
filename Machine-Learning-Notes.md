@@ -67,4 +67,4 @@
 * [Baidu Deep Voice explained: Part 1 — the Inference Pipeline](https://blog.athelas.com/paper-1-baidus-deep-voice-675a323705df)
 
 ## Other Applications
-* [Regression Tutorial with the Keras Deep Learning Library in Python](https://machinelearningmastery.com/regression-tutorial-keras-deep-learning-library-python/)
+* [Regression Tutorial with the Keras Deep Learning Library in Python - Housing Price](https://machinelearningmastery.com/regression-tutorial-keras-deep-learning-library-python/)
