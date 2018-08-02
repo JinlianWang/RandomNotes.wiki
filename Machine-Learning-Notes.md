@@ -10,6 +10,7 @@
 * [How to leverage TensorFlow's TFRecord to train Keras model](https://www.dlology.com/blog/how-to-leverage-tensorflows-tfrecord-to-train-keras-model/)
 * [A complete tutorial on using own dataset to train a CNN from scratch in Keras](https://github.com/anujshah1003/own_data_cnn_implementation_keras)
 * [Jupyter notebooks for the code samples of the book "Deep Learning with Python"](https://github.com/fchollet/deep-learning-with-python-notebooks)
+* [A detailed example of how to use data generators with Keras](https://stanford.edu/~shervine/blog/keras-how-to-generate-data-on-the-fly.html)
 
 
 ## Computer Vision and OCR
