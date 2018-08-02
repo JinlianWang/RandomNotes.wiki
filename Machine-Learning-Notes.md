@@ -59,6 +59,7 @@
 * [Mask R-CNN by Facebook Research](https://github.com/facebookresearch/Detectron)
 * [Numerical Coordinate Regression with Convolutional Neural Networks](https://arxiv.org/pdf/1801.07372)
 * [Reading the VGG Network Paper and Implementing It From Scratch with Keras](https://hackernoon.com/learning-keras-by-implementing-vgg16-from-scratch-d036733f2d5)
+* [An Analysis of Deep Neural Network Models for Practical Applications](https://arxiv.org/pdf/1605.07678.pdf)
 
 ## Card Fraud Detection
 * [Credit Card Fraud Detection using Autoencoders in Keras — TensorFlow for Hackers (Part VII)](https://medium.com/@curiousily/credit-card-fraud-detection-using-autoencoders-in-keras-tensorflow-for-hackers-part-vii-20e0c85301bd)
