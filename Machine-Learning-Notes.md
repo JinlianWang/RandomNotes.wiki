@@ -13,6 +13,7 @@
 * [A detailed example of how to use data generators with Keras](https://stanford.edu/~shervine/blog/keras-how-to-generate-data-on-the-fly.html)
 * [Fun with CoreML - how to convert Cafe to ML Model](https://techburst.io/fun-with-coreml-partie-un-part-1-c1bf950defa9)
 * [Running Keras models on iOS with CoreML](https://www.pyimagesearch.com/2018/04/23/running-keras-models-on-ios-with-coreml/)
+* [Handwritten digit recognition with MNIST on iOS with Keras](https://towardsdatascience.com/handwritten-digit-recognition-with-mnist-on-ios-with-keras-e85e194f9fa5)
 
 
 ## Computer Vision and OCR
