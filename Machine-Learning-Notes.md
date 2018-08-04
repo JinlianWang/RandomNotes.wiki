@@ -65,6 +65,7 @@
 * [Using convolutional neural nets to detect facial keypoints tutorial](http://danielnouri.org/notes/2014/12/17/using-convolutional-neural-nets-to-detect-facial-keypoints-tutorial/)
 * [Achieving Top 23% in Kaggle's Facial Keypoints Detection with Keras + Tensorflow](https://fairyonice.github.io/achieving-top-23-in-kaggles-facial-keypoints-detection-with-keras-tensorflow.html)
 * [Detecting facial features using Deep Learning](https://towardsdatascience.com/detecting-facial-features-using-deep-learning-2e23c8660a7a)
+* [Beyond Bounding Boxes: Precise Localization of Objects in Images](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2015/EECS-2015-193.pdf)
 
 ## Card Fraud Detection
 * [Credit Card Fraud Detection using Autoencoders in Keras — TensorFlow for Hackers (Part VII)](https://medium.com/@curiousily/credit-card-fraud-detection-using-autoencoders-in-keras-tensorflow-for-hackers-part-vii-20e0c85301bd)
