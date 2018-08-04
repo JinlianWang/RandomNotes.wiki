@@ -12,6 +12,7 @@
 * [Jupyter notebooks for the code samples of the book "Deep Learning with Python"](https://github.com/fchollet/deep-learning-with-python-notebooks)
 * [A detailed example of how to use data generators with Keras](https://stanford.edu/~shervine/blog/keras-how-to-generate-data-on-the-fly.html)
 * [Fun with CoreML - how to convert Cafe to ML Model](https://techburst.io/fun-with-coreml-partie-un-part-1-c1bf950defa9)
+* [Running Keras models on iOS with CoreML](https://www.pyimagesearch.com/2018/04/23/running-keras-models-on-ios-with-coreml/)
 
 
 ## Computer Vision and OCR
