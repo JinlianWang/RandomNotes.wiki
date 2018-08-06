@@ -77,5 +77,8 @@
 
 * [Baidu Deep Voice explained: Part 1 — the Inference Pipeline](https://blog.athelas.com/paper-1-baidus-deep-voice-675a323705df)
 
+## Model Deployment
+* [Codelabs for ML Kit for Firebase](https://github.com/googlecodelabs/mlkit-android/)
+
 ## Other Applications
 * [Regression Tutorial with the Keras Deep Learning Library in Python - Housing Price](https://machinelearningmastery.com/regression-tutorial-keras-deep-learning-library-python/)
