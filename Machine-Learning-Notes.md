@@ -73,6 +73,8 @@
 ## Card Fraud Detection
 * [Credit Card Fraud Detection using Autoencoders in Keras — TensorFlow for Hackers (Part VII)](https://medium.com/@curiousily/credit-card-fraud-detection-using-autoencoders-in-keras-tensorflow-for-hackers-part-vii-20e0c85301bd)
 * [How Machine Learning Facilitate Fraud Detection?](https://www.marutitech.com/machine-learning-fraud-detection/)
+* [Credit Card Fraud Detection - an Insight into Machine Learning and Data Science](https://www.3pillarglobal.com/insights/credit-card-fraud-detection)
+* [Credit Card Fraud Detection - Dataset](https://www.kaggle.com/mlg-ulb/creditcardfraud/home)
 
 ## Voice Recognition
 
