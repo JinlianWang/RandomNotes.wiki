@@ -80,6 +80,8 @@
 ## Model Deployment
 * [Codelabs for ML Kit for Firebase](https://github.com/googlecodelabs/mlkit-android/)
 * [Run Keras Models in Parallel on Apache Spark using Apache SystemML](https://www.coursera.org/lecture/ai/run-keras-models-in-parallel-on-apache-spark-using-apache-systemml-uqAKN)
+* [Deep Learning With Apache Spark — Part 1](https://towardsdatascience.com/deep-learning-with-apache-spark-part-1-6d397c16abd)
+* [Deep Learning With Apache Spark — Part 2](https://towardsdatascience.com/deep-learning-with-apache-spark-part-2-2a2938a36d35)
 
 ## Other Applications
 * [Regression Tutorial with the Keras Deep Learning Library in Python - Housing Price](https://machinelearningmastery.com/regression-tutorial-keras-deep-learning-library-python/)
