@@ -88,3 +88,7 @@
 
 ## Other Applications
 * [Regression Tutorial with the Keras Deep Learning Library in Python - Housing Price](https://machinelearningmastery.com/regression-tutorial-keras-deep-learning-library-python/)
+
+## Others
+
+* [flow_from_directory() class-labels](https://github.com/keras-team/keras/issues/9534)
