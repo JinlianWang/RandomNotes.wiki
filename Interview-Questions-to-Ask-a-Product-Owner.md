@@ -19,3 +19,5 @@
 * What make he decide to leave a position that he only joined half year ago? 
 * Who are you stakeholders? When was the last time you said “No” to a stakeholder? How did you approach the situation? What was your reason for saying “No”?
 * How much backlog a team shall maintain? What can we do if it is too low? 
+* How would you characterize your role as a Product Owner? Are you a facilitator, a coach, a manager, a visionary, a tactician, a coordinator, or a driver?
+* Would it bother you if your Scrum Master suggests a course of action concerning product development?
