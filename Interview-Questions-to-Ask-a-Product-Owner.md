@@ -21,3 +21,7 @@
 * How much backlog a team shall maintain? What can we do if it is too low? 
 * How would you characterize your role as a Product Owner? Are you a facilitator, a coach, a manager, a visionary, a tactician, a coordinator, or a driver?
 * Would it bother you if your Scrum Master suggests a course of action concerning product development?
+
+### Others
+* [5 Kinds of Questions Every Product Manager Candidate Should Ask During an Interview](https://www.productplan.com/questions-product-manager-ask-interview/)
+
