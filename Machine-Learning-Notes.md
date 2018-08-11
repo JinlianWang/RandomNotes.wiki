@@ -94,5 +94,5 @@
 
 * [flow_from_directory() class-labels](https://github.com/keras-team/keras/issues/9534)
 * [Playing with Loss Functions in Deep Learning](https://medium.com/randomai/playing-with-loss-functions-in-deep-learning-26faf29c85f)
-* [https://blog.manash.me/multi-task-learning-in-keras-implementation-of-multi-task-classification-loss-f1d42da5c3f6](https://blog.manash.me/multi-task-learning-in-keras-implementation-of-multi-task-classification-loss-f1d42da5c3f6)
+* [Multi-task Learning in Keras | Implementation of Multi-task Classification Los](https://blog.manash.me/multi-task-learning-in-keras-implementation-of-multi-task-classification-loss-f1d42da5c3f6)
 * [Make a custom loss function in keras](https://stackoverflow.com/questions/45961428/make-a-custom-loss-function-in-keras)
