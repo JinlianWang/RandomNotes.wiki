@@ -93,3 +93,4 @@
 ## Others
 
 * [flow_from_directory() class-labels](https://github.com/keras-team/keras/issues/9534)
+* [Make a custom loss function in keras](https://stackoverflow.com/questions/45961428/make-a-custom-loss-function-in-keras)
