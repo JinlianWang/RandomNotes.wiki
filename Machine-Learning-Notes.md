@@ -96,3 +96,4 @@
 * [Playing with Loss Functions in Deep Learning](https://medium.com/randomai/playing-with-loss-functions-in-deep-learning-26faf29c85f)
 * [Multi-task Learning in Keras | Implementation of Multi-task Classification Los](https://blog.manash.me/multi-task-learning-in-keras-implementation-of-multi-task-classification-loss-f1d42da5c3f6)
 * [Make a custom loss function in keras](https://stackoverflow.com/questions/45961428/make-a-custom-loss-function-in-keras)
+* [4 Point OpenCV getPerspective Transform Example](https://www.pyimagesearch.com/2014/08/25/4-point-opencv-getperspective-transform-example/)
