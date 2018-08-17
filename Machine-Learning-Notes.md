@@ -90,6 +90,7 @@
 
 ## Other Applications
 * [Regression Tutorial with the Keras Deep Learning Library in Python - Housing Price](https://machinelearningmastery.com/regression-tutorial-keras-deep-learning-library-python/)
+* [Series: Machine Learning is Fun!](https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471)
 
 ## Others
 
