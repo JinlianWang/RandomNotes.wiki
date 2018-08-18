@@ -101,3 +101,5 @@
 * [4 Point OpenCV getPerspective Transform Example](https://www.pyimagesearch.com/2014/08/25/4-point-opencv-getperspective-transform-example/)
 * [How to Build a Kick-Ass Mobile Document Scanner in Just 5 Minutes](https://www.pyimagesearch.com/2014/09/01/build-kick-ass-mobile-document-scanner-just-5-minutes/)
 * [The Basics of NumPy Arrays](https://jakevdp.github.io/PythonDataScienceHandbook/02.02-the-basics-of-numpy-arrays.html)
+* [Cutoff- OpenCV warpperspective](https://stackoverflow.com/questions/6087241/opencv-warpperspective)
+* [Transform Rectangle to trapezoid for perspective](https://stackoverflow.com/questions/15141039/transform-rectangle-to-trapezoid-for-perspective)
