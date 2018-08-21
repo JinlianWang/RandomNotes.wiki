@@ -91,6 +91,8 @@
 ## Other Applications
 * [Regression Tutorial with the Keras Deep Learning Library in Python - Housing Price](https://machinelearningmastery.com/regression-tutorial-keras-deep-learning-library-python/)
 * [Series: Machine Learning is Fun!](https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471)
+* [Logo detection in Images using SSD](https://towardsdatascience.com/logo-detection-in-images-using-ssd-bcd3732e1776)
+* [Text Classification is Your New Secret Weapon](https://medium.com/@ageitgey/text-classification-is-your-new-secret-weapon-7ca4fad15788)
 
 ## Others
 
