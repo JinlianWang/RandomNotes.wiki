@@ -1,4 +1,5 @@
 ## Machine Learning/Keras - General
+* [Book: Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/)
 * [Conda Managing environments](https://conda.io/docs/user-guide/tasks/manage-environments.html#creating-an-environment-with-commands)
 * [Activation Functions: Neural Networks: Sigmoid, tanh, Softmax, ReLU, Leaky ReLU EXPLAINED !!!](https://towardsdatascience.com/activation-functions-neural-networks-1cbd9f8d91d6)
 * [Pete Warden's blog on Machine Learning](https://petewarden.com)
