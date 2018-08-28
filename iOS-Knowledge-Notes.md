@@ -32,4 +32,4 @@
 6)[kif-framework/AMYServer on GibHub](https://github.com/kif-framework/AMYServer)
 
 ### Other References
-* [Fastlane Primer: Set up Ruby and Cocoapods](https://allforios.wordpress.com/2018/08/06/fastlane-primer/)
+* [Fastlane Primer: Set up Ruby Envirments for Fastlane and Cocoapods](https://allforios.wordpress.com/2018/08/06/fastlane-primer/)
