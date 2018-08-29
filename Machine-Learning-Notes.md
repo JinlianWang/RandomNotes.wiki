@@ -106,3 +106,4 @@
 * [The Basics of NumPy Arrays](https://jakevdp.github.io/PythonDataScienceHandbook/02.02-the-basics-of-numpy-arrays.html)
 * [Cutoff- OpenCV warpperspective](https://stackoverflow.com/questions/6087241/opencv-warpperspective)
 * [Transform Rectangle to trapezoid for perspective](https://stackoverflow.com/questions/15141039/transform-rectangle-to-trapezoid-for-perspective)
+* [Keras Custom loss function to pass arguments other than y_true and y_pred](https://stackoverflow.com/questions/46858016/keras-custom-loss-function-to-pass-arguments-other-than-y-true-and-y-pred)
