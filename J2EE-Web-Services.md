@@ -69,3 +69,4 @@ Reference: [HOW TO CAPTURE HEAP DUMP?](https://blog.gceasy.io/2015/08/14/how-to-
 
 ### Other Useful Articles
 * [Disable Spring Boot Production Ready Services](https://dzone.com/articles/disable-spring-boot-production)
+* [Eureka at a glance](https://github.com/Netflix/eureka/wiki/Eureka-at-a-glance)
