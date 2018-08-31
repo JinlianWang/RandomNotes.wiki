@@ -108,3 +108,4 @@
 * [Transform Rectangle to trapezoid for perspective](https://stackoverflow.com/questions/15141039/transform-rectangle-to-trapezoid-for-perspective)
 * [Keras Custom loss function to pass arguments other than y_true and y_pred](https://stackoverflow.com/questions/46858016/keras-custom-loss-function-to-pass-arguments-other-than-y-true-and-y-pred)
 * [The 7 Steps of Machine Learning](https://youtu.be/nKW8Ndu7Mjw)
+* [10 questions machine learning engineers can expect in a job interview](https://www.techrepublic.com/google-amp/article/10-questions-machine-learning-engineers-can-expect-in-a-job-interview/)
