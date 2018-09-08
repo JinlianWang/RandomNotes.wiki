@@ -17,7 +17,7 @@
 * [Handwritten digit recognition with MNIST on iOS with Keras](https://towardsdatascience.com/handwritten-digit-recognition-with-mnist-on-ios-with-keras-e85e194f9fa5)
 * [Display Deep Learning Model Training History in Keras](https://machinelearningmastery.com/display-deep-learning-model-training-history-in-keras/)
 * [Intuit and Implement: Batch Normalization](https://towardsdatascience.com/intuit-and-implement-batch-normalization-c05480333c5b)
-
+* [When to Use MLP, CNN, and RNN Neural Networks](https://machinelearningmastery.com/when-to-use-mlp-cnn-and-rnn-neural-networks/)
 
 ## Computer Vision and OCR
 
@@ -72,6 +72,10 @@
 * [Achieving Top 23% in Kaggle's Facial Keypoints Detection with Keras + Tensorflow](https://fairyonice.github.io/achieving-top-23-in-kaggles-facial-keypoints-detection-with-keras-tensorflow.html)
 * [Detecting facial features using Deep Learning](https://towardsdatascience.com/detecting-facial-features-using-deep-learning-2e23c8660a7a)
 * [Beyond Bounding Boxes: Precise Localization of Objects in Images](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2015/EECS-2015-193.pdf)
+* [Guide To Multi-Class Multi-Label Classification With Neural Networks In Python](https://www.depends-on-the-definition.com/guide-to-multi-label-classification-with-neural-networks/)
+* [Multi-Class Classification Tutorial with the Keras Deep Learning Library](https://machinelearningmastery.com/multi-class-classification-tutorial-keras-deep-learning-library/)
+* [Up-sampling with Transposed Convolution](https://towardsdatascience.com/up-sampling-with-transposed-convolution-9ae4f2df52d0)
+
 
 ## Card Fraud Detection
 * [Credit Card Fraud Detection using Autoencoders in Keras — TensorFlow for Hackers (Part VII)](https://medium.com/@curiousily/credit-card-fraud-detection-using-autoencoders-in-keras-tensorflow-for-hackers-part-vii-20e0c85301bd)
