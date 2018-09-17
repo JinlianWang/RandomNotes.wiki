@@ -17,3 +17,5 @@
 * [Big Data Processing Using Apache Spark - Part 6: Graph Data Analytics with Spark GraphX](https://www.infoq.com/articles/apache-spark-graphx?utm_source=apachesparkseries&utm_medium=link&utm_campaign=internal)
 * [Introduction to Apache Spark by Paco Nathan](https://www.safaribooksonline.com/library/view/introduction-to-apache/9781491919729/video210627.html)
 *[Mastering Apache Spark 2 - online book](https://jaceklaskowski.gitbooks.io/mastering-apache-spark/spark-overview.html)
+* [Apache Kafka® vs. Enterprise Service Bus (ESB)—Friends, Enemies, or Frenemies?](https://www.confluent.io/blog/apache-kafka-vs-enterprise-service-bus-esb-friends-enemies-or-frenemies/)
+* [Using Apache Kafka as a Scalable, Event-Driven Backbone for Service Architectures](https://www.confluent.io/blog/apache-kafka-for-service-architectures/)
