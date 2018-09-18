@@ -1,0 +1,1 @@
+* [The Role of Leaders on a Self-Organizing Team](https://www.mountaingoatsoftware.com/blog/the-role-of-leaders-on-a-self-organizing-team)
