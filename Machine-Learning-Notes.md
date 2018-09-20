@@ -118,3 +118,4 @@
 * [How to show the whole image when using OpenCV warpPerspective](https://stackoverflow.com/questions/13063201/how-to-show-the-whole-image-when-using-opencv-warpperspective)
 * [AutoML 3 parts series by Fast.ai](http://www.fast.ai/2018/07/12/auto-ml-1/)
 * [Using TensorFlow Lite on Android](https://medium.com/tensorflow/using-tensorflow-lite-on-android-9bbc9cb7d69d)
+* [TensorFlow Lite by Firebase](https://www.tensorflow.org/lite/)
