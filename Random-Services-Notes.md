@@ -1,3 +1,8 @@
+### References 
+
+* [Spring Boot Profiles - Application Configuration made easy](http://www.springboottutorial.com/spring-boot-profiles)
+* [Quick Intro to Spring Cloud Configuration](https://www.baeldung.com/spring-cloud-configuration)
+
 ### Rule Engine 
 
 * [Drools Rule Engine Tutorial](https://examples.javacodegeeks.com/enterprise-java/jboss-drools/drools-rule-engine-tutorial/)
