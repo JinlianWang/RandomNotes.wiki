@@ -62,6 +62,24 @@ or Add the below JVM property for the container.
 
 Reference: [HOW TO CAPTURE HEAP DUMP?](https://blog.gceasy.io/2015/08/14/how-to-capture-heap-dump-jmap/)
 
+### JMS Message Receiving
+
+* [Receiving Messages Synchronously or Asynchronously](https://docs.solace.com/Solace-JMS-API/Receiving-Messages-Synch.htm)
+```
+public void receiveMessages() {
+	try {
+		Session session = this.con.createSession(false, Session.CLIENT_ACKNOWLEDGE);
+		Queue queue = session.createQueue(this.queueName);
+		MessageConsumer consumer = session.createConsumer(queue);
+		consumer.setMessageListener(new MQMessageListener(this));
+		this.con.start();
+	} catch (Exception ex) {
+		LOG.error("Error receiving messages: {}", ex);
+		reconnect(); //Trying to connect to MQ Again Once
+	}
+}
+```
+
 ### API Gateway
 
 * [Building Microservices: Using an API Gateway Part 2](https://dzone.com/articles/building-microservices-using-an-api-gateway-part-2)
