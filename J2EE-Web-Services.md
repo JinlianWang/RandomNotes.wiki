@@ -65,6 +65,19 @@ Reference: [HOW TO CAPTURE HEAP DUMP?](https://blog.gceasy.io/2015/08/14/how-to-
 ### JMS Message Receiving
 
 * [Receiving Messages Synchronously or Asynchronously](https://docs.solace.com/Solace-JMS-API/Receiving-Messages-Synch.htm)
+
+Create connection: 
+```
+this.factory = new MQConnectionFactory();
+this.factory.setHostName(this.hostName);
+this.factory.setTransportType(WMQConstants.WMQ_CM_CLIENT);
+this.factory.setPort(this.port);
+this.factory.setChannel(this.channelName);
+this.factory.setQueueManager(this.queueManagerName);
+this.con = this.factory.createConnection(this.userName, this.password);
+```
+
+Receiving messages: 
 ```
 public void receiveMessages() {
 	try {
