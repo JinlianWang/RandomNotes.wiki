@@ -65,6 +65,7 @@ Reference: [HOW TO CAPTURE HEAP DUMP?](https://blog.gceasy.io/2015/08/14/how-to-
 ### JMS Message Receiving
 
 * [Receiving Messages Synchronously or Asynchronously](https://docs.solace.com/Solace-JMS-API/Receiving-Messages-Synch.htm)
+* [JMS 2.0 delivery delay](https://www.ibm.com/support/knowledgecenter/en/SSFKSJ_8.0.0/com.ibm.mq.dev.doc/q119200_.htm)
 
 Create connection to IBM WebSphere MQ: 
 ```
