@@ -88,8 +88,30 @@ public void receiveMessages() {
 		this.con.start();
 	} catch (Exception ex) {
 		LOG.error("Error receiving messages: {}", ex);
-		reconnect(); //Trying to connect to MQ Again Once
+		restart(); //Trying to connect to MQ Again Once
 	}
+}
+```
+Message Receiver: 
+
+```
+public class MQMessageListener implements MessageListener, Serializable {
+    public MQMessageListener(Receiver receiver) {
+        this.receiver = receiver;
+    }
+
+    @Override
+    public void onMessage(Message message) {
+        TextMessage mqMessage = (TextMessage) message;
+        try {
+            String textMessage = mqMessage.getText();
+	    this.receiver.handleNewMessage(textMessage);
+            mqMessage.acknowledge();
+        } catch (Exception ex) {
+            LOGGER.error(" Error in receiving message from MQ:{}", ex);
+            receiver.restart();
+        }
+    }
 }
 ```
 
