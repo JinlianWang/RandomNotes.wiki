@@ -66,7 +66,7 @@ Reference: [HOW TO CAPTURE HEAP DUMP?](https://blog.gceasy.io/2015/08/14/how-to-
 
 * [Receiving Messages Synchronously or Asynchronously](https://docs.solace.com/Solace-JMS-API/Receiving-Messages-Synch.htm)
 
-Create connection: 
+Create connection to IBM WebSphere MQ: 
 ```
 this.factory = new MQConnectionFactory();
 this.factory.setHostName(this.hostName);
