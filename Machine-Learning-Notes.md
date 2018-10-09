@@ -100,6 +100,7 @@
 * [Series: Machine Learning is Fun!](https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471)
 * [Logo detection in Images using SSD](https://towardsdatascience.com/logo-detection-in-images-using-ssd-bcd3732e1776)
 * [Text Classification is Your New Secret Weapon](https://medium.com/@ageitgey/text-classification-is-your-new-secret-weapon-7ca4fad15788)
+* [A Comprehensive Guide to Understand and Implement Text Classification in Python](https://www.analyticsvidhya.com/blog/2018/04/a-comprehensive-guide-to-understand-and-implement-text-classification-in-python/)
 
 ## Others
 
@@ -119,3 +120,4 @@
 * [AutoML 3 parts series by Fast.ai](http://www.fast.ai/2018/07/12/auto-ml-1/)
 * [Using TensorFlow Lite on Android](https://medium.com/tensorflow/using-tensorflow-lite-on-android-9bbc9cb7d69d)
 * [TensorFlow Lite by Firebase](https://www.tensorflow.org/lite/)
+* [Train and host Scikit-Learn models in Amazon SageMaker by building a Scikit Docker container](https://aws.amazon.com/blogs/machine-learning/train-and-host-scikit-learn-models-in-amazon-sagemaker-by-building-a-scikit-docker-container/)
