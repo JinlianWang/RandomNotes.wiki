@@ -6,6 +6,7 @@
 * [Spring Tutorial - Installation and setup](https://www.youtube.com/watch?v=lw3fPT8whOc)
 * [Creating a Batch Service](https://spring.io/guides/gs/batch-processing/)
 * [Java Keystore Tutorial](https://www.javacodegeeks.com/2014/07/java-keystore-tutorial.html)
+* [Two-way SSL Java Example](https://www.snaplogic.com/glossary/two-way-ssl-java-example)
 
 ### To debug in Jetty from eclipse, 
 .bash_proifle: 
