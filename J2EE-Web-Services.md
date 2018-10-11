@@ -8,6 +8,7 @@
 * [Java Keystore Tutorial](https://www.javacodegeeks.com/2014/07/java-keystore-tutorial.html)
 * [Two-way SSL Java Example](https://www.snaplogic.com/glossary/two-way-ssl-java-example)
 * [Java HTTPS client certificate authentication](https://stackoverflow.com/questions/1666052/java-https-client-certificate-authentication)
+* [Client-authenticated TLS handshake](https://en.wikipedia.org/wiki/Transport_Layer_Security#Client-authenticated_TLS_handshake)
 
 ### To debug in Jetty from eclipse, 
 .bash_proifle: 
