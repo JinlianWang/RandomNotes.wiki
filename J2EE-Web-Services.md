@@ -5,6 +5,7 @@
 * [Create rich data-centric web applications using JAX-RS, JPA, and Dojo](http://www.ibm.com/developerworks/library/wa-datawebapp/)
 * [Spring Tutorial - Installation and setup](https://www.youtube.com/watch?v=lw3fPT8whOc)
 * [Creating a Batch Service](https://spring.io/guides/gs/batch-processing/)
+* [Java Keystore Tutorial](https://www.javacodegeeks.com/2014/07/java-keystore-tutorial.html)
 
 ### To debug in Jetty from eclipse, 
 .bash_proifle: 
