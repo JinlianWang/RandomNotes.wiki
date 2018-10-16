@@ -1,0 +1,2 @@
+* [Optimize and Improve PostgreSQL Performance with VACUUM, ANALYZE, and REINDEX](https://confluence.atlassian.com/kb/optimize-and-improve-postgresql-performance-with-vacuum-analyze-and-reindex-885239781.html)
+* [Slow PostgreSQL Performance? Don’t Forget to Vacuum your Database](https://lob.com/blog/supercharge-your-postgresql-performance)
