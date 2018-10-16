@@ -11,6 +11,7 @@
 * [Client-authenticated TLS handshake](https://en.wikipedia.org/wiki/Transport_Layer_Security#Client-authenticated_TLS_handshake)
 * [Introducing TLS with Client Authentication](https://blog.cloudflare.com/introducing-tls-client-auth/)
 * [Securing IoT devices and gateways](https://www.ibm.com/developerworks/library/iot-trs-secure-iot-solutions1/index.html)
+* [Mutual TLS](https://tyk.io/docs/security/tls-and-ssl/mutual-tls/)
 
 ### To debug in Jetty from eclipse, 
 .bash_proifle: 
