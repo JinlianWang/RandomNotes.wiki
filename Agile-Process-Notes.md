@@ -2,3 +2,4 @@
 * [12 Principles Behind the Agile Manifesto](https://www.agilealliance.org/agile101/12-principles-behind-the-agile-manifesto/)
 * [Communicate Business Value to Your Stakeholders](https://www.infoq.com/articles/communicate-business-value-stakeholders#.T1d9Q7M_TyE.twitter)
 * [Guide to Managing Human Resources](https://hr.berkeley.edu/hr-network/central-guide-managing-hr/managing-hr)
+* [Your Work Is the Only Thing That Matters - Forget about everything else](https://medium.com/s/story/your-work-is-the-only-thing-that-matters-26a47ccf778c)
