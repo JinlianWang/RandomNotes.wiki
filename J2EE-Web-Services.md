@@ -10,6 +10,7 @@
 * [Java HTTPS client certificate authentication](https://stackoverflow.com/questions/1666052/java-https-client-certificate-authentication)
 * [Client-authenticated TLS handshake](https://en.wikipedia.org/wiki/Transport_Layer_Security#Client-authenticated_TLS_handshake)
 * [Introducing TLS with Client Authentication](https://blog.cloudflare.com/introducing-tls-client-auth/)
+* [Securing IoT devices and gateways](https://www.ibm.com/developerworks/library/iot-trs-secure-iot-solutions1/index.html)
 
 ### To debug in Jetty from eclipse, 
 .bash_proifle: 
