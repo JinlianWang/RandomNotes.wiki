@@ -1,2 +1,3 @@
 * [Optimize and Improve PostgreSQL Performance with VACUUM, ANALYZE, and REINDEX](https://confluence.atlassian.com/kb/optimize-and-improve-postgresql-performance-with-vacuum-analyze-and-reindex-885239781.html)
 * [Slow PostgreSQL Performance? Don’t Forget to Vacuum your Database](https://lob.com/blog/supercharge-your-postgresql-performance)
+* [How to archive SQL Server data with scale in mind](https://www.sqlshack.com/archive-sql-server-data-scale/)
