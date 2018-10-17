@@ -3,3 +3,4 @@
 * [Communicate Business Value to Your Stakeholders](https://www.infoq.com/articles/communicate-business-value-stakeholders#.T1d9Q7M_TyE.twitter)
 * [Guide to Managing Human Resources](https://hr.berkeley.edu/hr-network/central-guide-managing-hr/managing-hr)
 * [Your Work Is the Only Thing That Matters - Forget about everything else](https://medium.com/s/story/your-work-is-the-only-thing-that-matters-26a47ccf778c)
+* [How might we questions...](http://crowdresearch.stanford.edu/w/img_auth.php/f/ff/How_might_we.pdf)
