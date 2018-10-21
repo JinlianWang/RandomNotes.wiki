@@ -20,3 +20,4 @@
 * [Apache Kafka® vs. Enterprise Service Bus (ESB)—Friends, Enemies, or Frenemies?](https://www.confluent.io/blog/apache-kafka-vs-enterprise-service-bus-esb-friends-enemies-or-frenemies/)
 * [Using Apache Kafka as a Scalable, Event-Driven Backbone for Service Architectures](https://www.confluent.io/blog/apache-kafka-for-service-architectures/)
 * [Kafka in a Nutshell](https://sookocheff.com/post/kafka/kafka-in-a-nutshell/)
+* [Spark Streaming Checkpoint in Apache Spark](https://data-flair.training/blogs/apache-spark-streaming-checkpoint/)
