@@ -21,3 +21,4 @@
 * [Using Apache Kafka as a Scalable, Event-Driven Backbone for Service Architectures](https://www.confluent.io/blog/apache-kafka-for-service-architectures/)
 * [Kafka in a Nutshell](https://sookocheff.com/post/kafka/kafka-in-a-nutshell/)
 * [Spark Streaming Checkpoint in Apache Spark](https://data-flair.training/blogs/apache-spark-streaming-checkpoint/)
+* [Apache Spark RDD vs DataFrame vs DataSet](https://data-flair.training/blogs/apache-spark-rdd-vs-dataframe-vs-dataset/)
