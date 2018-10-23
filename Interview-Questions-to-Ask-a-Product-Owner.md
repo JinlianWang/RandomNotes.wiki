@@ -21,7 +21,12 @@
 * How much backlog a team shall maintain? What can we do if it is too low? 
 * How would you characterize your role as a Product Owner? Are you a facilitator, a coach, a manager, a visionary, a tactician, a coordinator, or a driver?
 * Would it bother you if your Scrum Master suggests a course of action concerning product development?
+* What are the differences between a native mobile apps and a web app, and a hybrid apps? Pros and cons of each? 
+* What are the development environment of iOS apps and Android apps? Have you ever released an app to app store? What it takes to build a mobile app? 
+* Have you used any web analytics tool? What it takes to integrate one? 
+* How do you decide whether a design is a good design for mobile? iOS vs Android? Shall we have the same design for both platforms? Or different design? Pros and cons? 
 
 ### Others
 * [5 Kinds of Questions Every Product Manager Candidate Should Ask During an Interview](https://www.productplan.com/questions-product-manager-ask-interview/)
+
 
