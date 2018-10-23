@@ -102,6 +102,10 @@
 * [Text Classification is Your New Secret Weapon](https://medium.com/@ageitgey/text-classification-is-your-new-secret-weapon-7ca4fad15788)
 * [A Comprehensive Guide to Understand and Implement Text Classification in Python](https://www.analyticsvidhya.com/blog/2018/04/a-comprehensive-guide-to-understand-and-implement-text-classification-in-python/)
 
+## Products
+* [Hands-on with Dialogflow & Google Assistant: Writing your first Conversation Agent](https://rominirani.com/hands-on-with-api-ai-google-assistant-writing-your-first-conversation-agent-a6a7dcdaba27)
+
+
 ## Others
 
 * [flow_from_directory() class-labels](https://github.com/keras-team/keras/issues/9534)
@@ -121,3 +125,4 @@
 * [Using TensorFlow Lite on Android](https://medium.com/tensorflow/using-tensorflow-lite-on-android-9bbc9cb7d69d)
 * [TensorFlow Lite by Firebase](https://www.tensorflow.org/lite/)
 * [Train and host Scikit-Learn models in Amazon SageMaker by building a Scikit Docker container](https://aws.amazon.com/blogs/machine-learning/train-and-host-scikit-learn-models-in-amazon-sagemaker-by-building-a-scikit-docker-container/)
+
