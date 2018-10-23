@@ -22,3 +22,4 @@
 * [Kafka in a Nutshell](https://sookocheff.com/post/kafka/kafka-in-a-nutshell/)
 * [Spark Streaming Checkpoint in Apache Spark](https://data-flair.training/blogs/apache-spark-streaming-checkpoint/)
 * [Apache Spark RDD vs DataFrame vs DataSet](https://data-flair.training/blogs/apache-spark-rdd-vs-dataframe-vs-dataset/)
+* [Apache Spark™ Tutorial: Getting Started with Apache Spark on Databricks](https://databricks.com/spark/getting-started-with-apache-spark)
