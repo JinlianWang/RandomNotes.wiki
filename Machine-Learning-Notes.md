@@ -101,6 +101,7 @@
 * [Logo detection in Images using SSD](https://towardsdatascience.com/logo-detection-in-images-using-ssd-bcd3732e1776)
 * [Text Classification is Your New Secret Weapon](https://medium.com/@ageitgey/text-classification-is-your-new-secret-weapon-7ca4fad15788)
 * [A Comprehensive Guide to Understand and Implement Text Classification in Python](https://www.analyticsvidhya.com/blog/2018/04/a-comprehensive-guide-to-understand-and-implement-text-classification-in-python/)
+* [Practical Text Classification With Python and Keras](https://realpython.com/python-keras-text-classification/)
 
 ## Products
 * [Hands-on with Dialogflow & Google Assistant: Writing your first Conversation Agent](https://rominirani.com/hands-on-with-api-ai-google-assistant-writing-your-first-conversation-agent-a6a7dcdaba27)
