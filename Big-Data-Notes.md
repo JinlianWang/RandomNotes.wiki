@@ -25,3 +25,4 @@
 * [Apache Spark™ Tutorial: Getting Started with Apache Spark on Databricks](https://databricks.com/spark/getting-started-with-apache-spark)
 * [End-to-end Distributed ML using AWS EMR, Apache Spark (Pyspark) and MongoDB Tutorial with MillionSongs Data](https://towardsdatascience.com/end-to-end-distributed-ml-using-aws-emr-apache-spark-pyspark-and-mongodb-tutorial-with-4d1077f68381)
 * [Run a Spark job within Amazon EMR in 15 minutes](https://medium.com/big-data-on-amazon-elastic-mapreduce/run-a-spark-job-within-amazon-emr-in-15-minutes-68b02af1ae16)
+* [Spark SQL, DataFrames and Datasets Guide](https://spark.apache.org/docs/latest/sql-programming-guide.html)
