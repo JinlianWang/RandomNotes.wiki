@@ -27,3 +27,4 @@
 * [Run a Spark job within Amazon EMR in 15 minutes](https://medium.com/big-data-on-amazon-elastic-mapreduce/run-a-spark-job-within-amazon-emr-in-15-minutes-68b02af1ae16)
 * [Spark SQL, DataFrames and Datasets Guide](https://spark.apache.org/docs/latest/sql-programming-guide.html)
 * [Kafka Streams](https://kafka.apache.org/documentation/streams/)
+* [A Tale of Three Apache Spark APIs: RDDs, DataFrames, and Datasets: When to use them and why](https://databricks.com/blog/2016/07/14/a-tale-of-three-apache-spark-apis-rdds-dataframes-and-datasets.html)
