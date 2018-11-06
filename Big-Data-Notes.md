@@ -28,3 +28,4 @@
 * [Spark SQL, DataFrames and Datasets Guide](https://spark.apache.org/docs/latest/sql-programming-guide.html)
 * [Kafka Streams](https://kafka.apache.org/documentation/streams/)
 * [A Tale of Three Apache Spark APIs: RDDs, DataFrames, and Datasets: When to use them and why](https://databricks.com/blog/2016/07/14/a-tale-of-three-apache-spark-apis-rdds-dataframes-and-datasets.html)
+* [Getting Started with Amazon EMR](https://aws.amazon.com/emr/getting-started/)
