@@ -32,3 +32,4 @@
 * [Is Batch ETL Dead, and is Apache Kafka the Future of Data Processing?](https://www.infoq.com/presentations/etl-streams)
 * [Migrating Batch ETL to Stream Processing: A Netflix Case Study with Kafka and Flink](https://www.infoq.com/articles/netflix-migrating-stream-processing)
 * [Confluent Kafka Documentation](https://docs.confluent.io/3.2.0/platform.html)
+* [Apache Kafka Homepage](https://kafka.apache.org/)
