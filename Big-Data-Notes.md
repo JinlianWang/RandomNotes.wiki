@@ -33,3 +33,4 @@
 * [Migrating Batch ETL to Stream Processing: A Netflix Case Study with Kafka and Flink](https://www.infoq.com/articles/netflix-migrating-stream-processing)
 * [Confluent Kafka Documentation](https://docs.confluent.io/3.2.0/platform.html)
 * [Apache Kafka Homepage](https://kafka.apache.org/)
+* [Spark Streaming + Kafka Integration Guide - Storing offsets](https://spark.apache.org/docs/2.1.0/streaming-kafka-0-10-integration.html#storing-offsets)
