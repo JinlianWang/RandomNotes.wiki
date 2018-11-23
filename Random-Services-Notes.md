@@ -2,6 +2,7 @@
 
 * [Spring Boot Profiles - Application Configuration made easy](http://www.springboottutorial.com/spring-boot-profiles)
 * [Quick Intro to Spring Cloud Configuration](https://www.baeldung.com/spring-cloud-configuration)
+* [Testing in Production — Building Observable Distributed System](https://sookocheff.com/post/architecture/testing-in-production/)
 
 ### Rule Engine 
 
