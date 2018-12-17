@@ -92,7 +92,7 @@ public interface AccountRepository extends JpaRepository<Account, Long> {
 1. Use the UserType in Entity definition;
 
 ### References
-* [A beginner’s guide to Hibernate flush operation order](https://vladmihalcea.com/the-best-way-to-map-a-onetomany-association-with-jpa-and-hibernate/): A great article about how to create bidirectional ManyToOne relationship without generating unnecessary SQLs. 
+* [AThe best way to map a @OneToMany relationship with JPA and Hibernate](https://vladmihalcea.com/the-best-way-to-map-a-onetomany-association-with-jpa-and-hibernate/): A great article about how to create bidirectional ManyToOne relationship without generating unnecessary SQLs. 
 * [JPA 2.1 Entity Graph – Part 1: Named entity graphs](https://www.thoughts-on-java.org/jpa-21-entity-graph-part-1-named-entity/)
 * [JPA 2.1 Entity Graph – Part 2: Define lazy/eager loading at runtime](https://www.thoughts-on-java.org/jpa-21-entity-graph-part-2-define/)
 * [How to implement a JPA Attribute Converter](https://www.thoughts-on-java.org/jpa-21-how-to-implement-type-converter/)
