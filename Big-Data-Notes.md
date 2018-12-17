@@ -35,3 +35,4 @@
 * [Apache Kafka Homepage](https://kafka.apache.org/)
 * [Spark Streaming + Kafka Integration Guide - Storing offsets](https://spark.apache.org/docs/2.1.0/streaming-kafka-0-10-integration.html#storing-offsets)
 * [Spark Streaming | Kafka Direct Stream | Performance Tuning | Memory leaks & Overheads](https://ashishtutejabigdatafundamentalsinvestopedia.wordpress.com/2017/05/01/spark-streaming-kafka-direct-stream-performance-tuning-memory-leaks-overheads-2/)
+* [Spark & Kafka - Achieving zero data-loss](http://aseigneurin.github.io/2016/05/07/spark-kafka-achieving-zero-data-loss.html)
