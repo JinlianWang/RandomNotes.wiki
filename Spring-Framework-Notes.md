@@ -1,1 +1,2 @@
 * [Exception Handling in Spring REST Web Service](https://dzone.com/articles/exception-handling-spring-rest) Best practices over how to handle exceptions in web services using spring framework. 
+* [Creating Asynchronous Methods](https://spring.io/guides/gs/async-method/) How to call multiple services through RestTemplate in parallel and continue once all of the calls come back. 
