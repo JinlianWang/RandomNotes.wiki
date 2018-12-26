@@ -1,3 +1,4 @@
 * [Exception Handling in Spring REST Web Service](https://dzone.com/articles/exception-handling-spring-rest) Best practices over how to handle exceptions in web services using spring framework. 
 * [Creating Asynchronous Methods](https://spring.io/guides/gs/async-method/) How to call multiple services through RestTemplate in parallel and continue once all of the calls come back. 
+* [Guide To CompletableFuture](https://www.baeldung.com/java-completablefuture) Details on how to use CompletableFuture and related enhancements in Java8 and Java 9. 
 * [Uploading files to AWS S3 Bucket using Spring Boot](https://medium.com/oril/uploading-files-to-aws-s3-bucket-using-spring-boot-483fcb6f8646) End to end of how to create a AWS IAM user and S3 bucket and then how to upload a file to S3 bucket with source code. 
