@@ -33,3 +33,4 @@
 
 ### Other References
 * [Fastlane Primer: Set up Ruby Envirments for Fastlane and Cocoapods](https://allforios.wordpress.com/2018/08/06/fastlane-primer/)
+* [Adding settings to your iOS app](https://medium.com/@abhimuralidharan/adding-settings-to-your-ios-app-cecef8c5497) How to add app settings to your app and monitor and handle value changes. 
