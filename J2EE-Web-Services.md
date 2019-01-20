@@ -135,3 +135,4 @@ public class MQMessageListener implements MessageListener, Serializable {
 ### Other Useful Articles
 * [Disable Spring Boot Production Ready Services](https://dzone.com/articles/disable-spring-boot-production)
 * [Eureka at a glance](https://github.com/Netflix/eureka/wiki/Eureka-at-a-glance)
+* [Spring REST API + OAuth2 + AngularJS](https://www.baeldung.com/rest-api-spring-oauth2-angularjs)
