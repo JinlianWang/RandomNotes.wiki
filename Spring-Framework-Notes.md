@@ -3,3 +3,4 @@
 * [Guide To CompletableFuture](https://www.baeldung.com/java-completablefuture) Details on how to use CompletableFuture and related enhancements in Java8 and Java 9. 
 * [Uploading files to AWS S3 Bucket using Spring Boot](https://medium.com/oril/uploading-files-to-aws-s3-bucket-using-spring-boot-483fcb6f8646) End to end of how to create a AWS IAM user and S3 bucket and then how to upload a file to S3 bucket with source code. 
 * [Disabling SSL Certificate Validation in Spring RestTemplate](https://stackoverflow.com/questions/4072585/disabling-ssl-certificate-validation-in-spring-resttemplate)
+* [Validation in Spring Boot](https://www.baeldung.com/spring-boot-bean-validation) how to do validation using Spring validator framework by JSR 380, and it also shows how to do integration test for the validation. 
