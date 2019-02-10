@@ -4,4 +4,4 @@
 * [Uploading files to AWS S3 Bucket using Spring Boot](https://medium.com/oril/uploading-files-to-aws-s3-bucket-using-spring-boot-483fcb6f8646) End to end of how to create a AWS IAM user and S3 bucket and then how to upload a file to S3 bucket with source code. 
 * [Disabling SSL Certificate Validation in Spring RestTemplate](https://stackoverflow.com/questions/4072585/disabling-ssl-certificate-validation-in-spring-resttemplate)
 * [Validation in Spring Boot](https://www.baeldung.com/spring-boot-bean-validation) how to do validation using Spring validator framework by JSR 380, and it also shows how to do integration test for the validation. 
-* [Testing the Web Layer](http://spring.io/guides/gs/testing-web/) How to run integration test powered by spring boot test, use `surefire-report:report site -DgenerateReports=false`. 
+* [Testing the Web Layer](http://spring.io/guides/gs/testing-web/) How to run integration test powered by spring boot test, use `mvn surefire-report:report site -DgenerateReports=false`. 
