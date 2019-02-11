@@ -5,3 +5,4 @@
 * [Disabling SSL Certificate Validation in Spring RestTemplate](https://stackoverflow.com/questions/4072585/disabling-ssl-certificate-validation-in-spring-resttemplate)
 * [Validation in Spring Boot](https://www.baeldung.com/spring-boot-bean-validation) how to do validation using Spring validator framework by JSR 380, and it also shows how to do integration test for the validation. 
 * [Testing the Web Layer](http://spring.io/guides/gs/testing-web/) How to run integration test powered by spring boot test, use `mvn surefire-report:report site -DgenerateReports=false`. 
+* [Mockito Tutorial](https://www.tutorialspoint.com/mockito/index.htm) Teach us how to use Mockito for mocking for testing, in particular, it has a section over how to integrate it with [JUnit](https://www.tutorialspoint.com/mockito/mockito_junit_integration.htm). 
