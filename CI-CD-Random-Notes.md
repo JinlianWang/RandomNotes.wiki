@@ -1,2 +1,3 @@
 ## References
 * [Using AWS Application Load Balancer and Network Load Balancer with EC2 Container Service](https://medium.com/containers-on-aws/using-aws-application-load-balancer-and-network-load-balancer-with-ec2-container-service-d0cb0b1d5ae5) How ALB works differently from classic load balancer by integrating closely with ECS and Docker containerization technology, in particular, how dynamic port support is configured and deployed in ECS. 
+* [Docker on AWS: from containerization to orchestration](https://mherman.org/blog/docker-on-aws-from-containerization-to-orchestration/)
