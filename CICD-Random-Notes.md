@@ -5,3 +5,4 @@
 * [Jenkins on AWS](https://docs.aws.amazon.com/aws-technical-content/latest/jenkins-on-aws/jenkins-on-aws.html) Great resource on how to set up Jenkins on AWS (it has some AMI designed for it), and couple reference architecture to use Jenkins to perform CICD for ECS/Docker-based microservices and AWS lambda functions. 
 * [Update your ECS container instances with no downtime](https://blog.osones.com/en/update-your-ecs-container-instances-with-no-downtime.html)
 * [Project Moonshot - Our Path to Continuous Delivery](https://medium.com/social-tables-tech/project-moonshot-our-path-to-continuous-delivery-d892af9b4141) What it takes to go to continuous delivery - branching, testing, definition of done, and canary release. 
+* [Deploying Angular/React Apps in AWS](https://codeburst.io/deploying-angular-react-apps-in-aws-ec55a4fb7446)
