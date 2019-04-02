@@ -6,3 +6,4 @@
 * [Update your ECS container instances with no downtime](https://blog.osones.com/en/update-your-ecs-container-instances-with-no-downtime.html)
 * [Project Moonshot - Our Path to Continuous Delivery](https://medium.com/social-tables-tech/project-moonshot-our-path-to-continuous-delivery-d892af9b4141) What it takes to go to continuous delivery - branching, testing, definition of done, and canary release. 
 * [Deploying Angular/React Apps in AWS](https://codeburst.io/deploying-angular-react-apps-in-aws-ec55a4fb7446)
+* [EC2 or S3 to host AngularJS app?](https://stackoverflow.com/questions/48186666/ec2-or-s3-to-host-angularjs-app)
