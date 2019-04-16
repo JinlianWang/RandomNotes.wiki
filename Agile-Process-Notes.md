@@ -5,3 +5,4 @@
 * [Your Work Is the Only Thing That Matters - Forget about everything else](https://medium.com/s/story/your-work-is-the-only-thing-that-matters-26a47ccf778c)
 * [How might we questions...](http://crowdresearch.stanford.edu/w/img_auth.php/f/ff/How_might_we.pdf)
 * [Innovation Isn’t About Ideas](https://medium.com/s/story/4-things-nobody-ever-tells-you-about-innovation-5a9168b89968)
+* [Why Technical Leadership Skills are Critical in High-Tech companies?](https://sites.psu.edu/leadership/2013/09/25/why-technical-leadership-skills-are-critical-in-high-tech-companies/)
