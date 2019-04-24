@@ -12,7 +12,9 @@
 * [Introducing TLS with Client Authentication](https://blog.cloudflare.com/introducing-tls-client-auth/)
 * [Securing IoT devices and gateways](https://www.ibm.com/developerworks/library/iot-trs-secure-iot-solutions1/index.html)
 * [Mutual TLS](https://tyk.io/docs/security/tls-and-ssl/mutual-tls/)
+* [Intro to Jedis – the Java Redis Client Library](https://www.baeldung.com/jedis-java-redis-client-library)
 * [Using Amazon ElastiCache for Redis To Optimize Your Spring Boot Application](https://keyholesoftware.com/2018/08/28/using-amazon-elasticache-for-redis-to-optimize-your-spring-boot-application/)
+
 
 ### To debug in Jetty from eclipse, 
 .bash_proifle: 
