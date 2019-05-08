@@ -8,4 +8,5 @@
 * [The Basics of Web Application Security](https://martinfowler.com/articles/web-security-basics.html)
 * [Java Cryptography](http://tutorials.jenkov.com/java-cryptography/index.html) We can use AWS KMS to hold a master key which encrypt an AES key to encrypt other sensitive information, for example to generate an auth token on the server side before passing it to the client. 
 * [Using the Android Keystore system to store and retrieve sensitive information](https://medium.com/@josiassena/using-the-android-keystore-system-to-store-sensitive-information-3a56175a454b) Android M and above provides native key store to store sensitive information like auth token; we shall encrypt the token and then save it to SharePref, see also [Android: Is it a good idea to store Authentication Token in Shared Preferences?](https://stackoverflow.com/questions/19669560/android-is-it-a-good-idea-to-store-authentication-token-in-shared-preferences)
+* [Security Code Warrior](https://portal.securecodewarrior.com) Contains code practices for security matters. 
 
