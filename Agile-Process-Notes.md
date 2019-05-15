@@ -12,3 +12,4 @@
 * [How Enterprise Architects Close the Gap between Technology and Business](https://www.altexsoft.com/blog/business/how-enterprise-architects-close-the-gap-between-technology-and-business/)
 * [All You Need to Know About UML Diagrams: Types and 5+ Examples](https://tallyfy.com/uml-diagram/)
 * [ATAM Architecture Trade-off Analysis Method with case study - LORE](http://lore.ua.ac.be/Teaching/CapitaMaster/ATAMmethod.pdf)
+* [Domain Driven Design and Development In Practice](https://www.infoq.com/articles/ddd-in-practice)
