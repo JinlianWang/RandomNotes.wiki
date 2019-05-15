@@ -7,3 +7,5 @@
 * [Innovation Isn’t About Ideas](https://medium.com/s/story/4-things-nobody-ever-tells-you-about-innovation-5a9168b89968)
 * [Why Technical Leadership Skills are Critical in High-Tech companies?](https://sites.psu.edu/leadership/2013/09/25/why-technical-leadership-skills-are-critical-in-high-tech-companies/)
 * [Can You Be a Great Leader Without Technical Expertise?](https://hbr.org/2017/11/can-you-be-a-great-leader-without-technical-expertise)
+* [What makes a damn good solution architect?](https://www.equinox.co.nz/blog/what-makes-a-damn-good-solution-architect)
+* [Who is Solution Architect](https://www.altexsoft.com/blog/engineering/solution-architect-role/)
