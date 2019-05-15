@@ -8,4 +8,5 @@
 * [Why Technical Leadership Skills are Critical in High-Tech companies?](https://sites.psu.edu/leadership/2013/09/25/why-technical-leadership-skills-are-critical-in-high-tech-companies/)
 * [Can You Be a Great Leader Without Technical Expertise?](https://hbr.org/2017/11/can-you-be-a-great-leader-without-technical-expertise)
 * [What makes a damn good solution architect?](https://www.equinox.co.nz/blog/what-makes-a-damn-good-solution-architect)
-* [Who is Solution Architect](https://www.altexsoft.com/blog/engineering/solution-architect-role/)
+* [Who is Solution Architect: Processes, Role Description, Responsibilities, and Outcomes](https://www.altexsoft.com/blog/engineering/solution-architect-role/)
+* [How Enterprise Architects Close the Gap between Technology and Business](https://www.altexsoft.com/blog/business/how-enterprise-architects-close-the-gap-between-technology-and-business/)
