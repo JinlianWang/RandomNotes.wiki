@@ -1,0 +1,1 @@
+* [CQRS: Command Query Responsibility Segregation](https://martinfowler.com/bliki/CQRS.html)
