@@ -12,4 +12,6 @@
 * [Defending Against CSRF Attacks, XSRF, or Sea-Surf](https://www.acunetix.com/websitesecurity/csrf-attacks/) It talks about cross site request forgery and how to defend against it, in particular, how does Anti-CSRF Tokens work. 
 * [Build Secure Microservices in Your Spring REST API](https://dzone.com/articles/build-secure-microservices-in-your-spring-rest-api)
 * [Simple Token Authentication for Java Apps](https://developer.okta.com/blog/2018/10/16/token-auth-for-java#add-a-custom-scope)
+* [OAuth2.0: Complete Guide](https://www.oauth.com/)
+* [What the Heck is OAuth?](https://developer.okta.com/blog/2017/06/21/what-the-heck-is-oauth)
 
