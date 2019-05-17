@@ -10,4 +10,5 @@
 * [Using the Android Keystore system to store and retrieve sensitive information](https://medium.com/@josiassena/using-the-android-keystore-system-to-store-sensitive-information-3a56175a454b) Android M and above provides native key store to store sensitive information like auth token; we shall encrypt the token and then save it to SharePref, see also [Android: Is it a good idea to store Authentication Token in Shared Preferences?](https://stackoverflow.com/questions/19669560/android-is-it-a-good-idea-to-store-authentication-token-in-shared-preferences)
 * [Security Code Warrior](https://portal.securecodewarrior.com) Contains code practices for security matters. 
 * [Defending Against CSRF Attacks, XSRF, or Sea-Surf](https://www.acunetix.com/websitesecurity/csrf-attacks/) It talks about cross site request forgery and how to defend against it, in particular, how does Anti-CSRF Tokens work. 
+* [Build Secure Microservices in Your Spring REST API](https://dzone.com/articles/build-secure-microservices-in-your-spring-rest-api)
 
