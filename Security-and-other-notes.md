@@ -14,4 +14,5 @@
 * [Simple Token Authentication for Java Apps](https://developer.okta.com/blog/2018/10/16/token-auth-for-java#add-a-custom-scope)
 * [OAuth2.0: Complete Guide](https://www.oauth.com/)
 * [What the Heck is OAuth?](https://developer.okta.com/blog/2017/06/21/what-the-heck-is-oauth)
+* [Simple Guide to SAML vs OIDC](https://medium.com/@awskarthik82/simple-guide-to-saml-vs-oidc-33a3349189c6)
 
