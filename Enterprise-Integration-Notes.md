@@ -1,1 +1,1 @@
-* [Application Integration Styles](https://www.enterpriseintegrationpatterns.com/patterns/messaging/IntegrationStylesIntro.html)
+* [Application Integration Styles](https://www.enterpriseintegrationpatterns.com/patterns/messaging/IntegrationStylesIntro.html) Talk about 4 different styles of integrating different systems together: file transfer/batch, shared database, remote procedure invocation/realtime, streaming/messaging with simple but intuitive diagrams. 
