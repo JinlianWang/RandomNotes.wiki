@@ -1,0 +1,1 @@
+* [Application Integration Styles](https://www.enterpriseintegrationpatterns.com/patterns/messaging/IntegrationStylesIntro.html)
