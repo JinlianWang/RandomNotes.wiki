@@ -15,4 +15,5 @@
 * [OAuth2.0: Complete Guide](https://www.oauth.com/)
 * [What the Heck is OAuth?](https://developer.okta.com/blog/2017/06/21/what-the-heck-is-oauth)
 * [Simple Guide to SAML vs OIDC](https://medium.com/@awskarthik82/simple-guide-to-saml-vs-oidc-33a3349189c6)
+* [SAML Introduction: Okta](https://www.okta.com/integrate/documentation/saml/)
 
