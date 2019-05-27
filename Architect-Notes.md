@@ -5,3 +5,5 @@
 * [ATAM Architecture Trade-off Analysis Method with case study - LORE](http://lore.ua.ac.be/Teaching/CapitaMaster/ATAMmethod.pdf)
 * [Domain Driven Design and Development In Practice](https://www.infoq.com/articles/ddd-in-practice)
 * [CQRS: Command Query Responsibility Segregation](https://martinfowler.com/bliki/CQRS.html)
+* [Enterprise Integration Patterns](https://www.enterpriseintegrationpatterns.com/)
+* [Microservice Architecture](https://microservices.io/index.html)
