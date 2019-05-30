@@ -9,3 +9,4 @@
 * [Microservice Architecture](https://microservices.io/index.html)
 * [Data as a microservice: Distributed data-focused integration](https://developers.redhat.com/blog/2019/05/23/data-as-a-microservice-distributed-data-focused-integration/)
 * [Understanding Micro Frontends](https://hackernoon.com/understanding-micro-frontends-b1c11585a297)
+* [Micro frontends—a microservice approach to front-end web development](https://medium.com/@tomsoderlund/micro-frontends-a-microservice-approach-to-front-end-web-development-f325ebdadc16)
