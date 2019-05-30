@@ -8,3 +8,4 @@
 * [Enterprise Integration Patterns](https://www.enterpriseintegrationpatterns.com/)
 * [Microservice Architecture](https://microservices.io/index.html)
 * [Data as a microservice: Distributed data-focused integration](https://developers.redhat.com/blog/2019/05/23/data-as-a-microservice-distributed-data-focused-integration/)
+* [Understanding Micro Frontends](https://hackernoon.com/understanding-micro-frontends-b1c11585a297)
