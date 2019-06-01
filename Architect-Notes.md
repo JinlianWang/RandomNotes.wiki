@@ -11,3 +11,4 @@
 * [Understanding Micro Frontends](https://hackernoon.com/understanding-micro-frontends-b1c11585a297)
 * [Micro frontends—a microservice approach to front-end web development](https://medium.com/@tomsoderlund/micro-frontends-a-microservice-approach-to-front-end-web-development-f325ebdadc16)
 * [Domain Driven Design - Video](https://www.youtube.com/watch?v=RNUn2R7TptM)
+* [Making Architecture Matter - Martin Fowler Keynote](https://www.youtube.com/watch?v=DngAZyWMGR0)
