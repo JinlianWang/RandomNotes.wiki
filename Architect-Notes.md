@@ -14,3 +14,4 @@
 * [Making Architecture Matter - Martin Fowler Keynote](https://www.youtube.com/watch?v=DngAZyWMGR0)
 * [GOTO 2017 • The Many Meanings of Event-Driven Architecture • Martin Fowler](https://www.youtube.com/watch?v=STKCRSUsyP0)
 * [An introduction to event storming: The easy way to achieve domain-driven design](https://techbeacon.com/devops/introduction-event-storming-easy-way-achieve-domain-driven-design)
+* [Unified Modeling Language - Wiki](https://en.wikipedia.org/wiki/Unified_Modeling_Language#Diagrams) 
