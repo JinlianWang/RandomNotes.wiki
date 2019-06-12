@@ -6,6 +6,7 @@
 * [How do I run a spring boot executable jar in a Production environment?](https://stackoverflow.com/questions/22886083/how-do-i-run-a-spring-boot-executable-jar-in-a-production-environment) Especially the second answer talks about how to create a docker image using Dockerfile, and run the image. When the docker image runs, it automatically starts the spring boot app through "java -jar". 
 * [Jenkins on AWS](https://docs.aws.amazon.com/aws-technical-content/latest/jenkins-on-aws/jenkins-on-aws.html) Great resource on how to set up Jenkins on AWS (it has some AMI designed for it), and couple reference architecture to use Jenkins to perform CICD for ECS/Docker-based microservices and AWS lambda functions. 
 * [Update your ECS container instances with no downtime](https://blog.osones.com/en/update-your-ecs-container-instances-with-no-downtime.html)
+* [Getting Started — Docker on Mac Os X](https://medium.com/allenhwkim/getting-started-docker-on-mac-os-x-72c64670464a)
 * [Project Moonshot - Our Path to Continuous Delivery](https://medium.com/social-tables-tech/project-moonshot-our-path-to-continuous-delivery-d892af9b4141) What it takes to go to continuous delivery - branching, testing, definition of done, and canary release. 
 * [Deploying Angular/React Apps in AWS](https://codeburst.io/deploying-angular-react-apps-in-aws-ec55a4fb7446)
 * [EC2 or S3 to host AngularJS app?](https://stackoverflow.com/questions/48186666/ec2-or-s3-to-host-angularjs-app)
