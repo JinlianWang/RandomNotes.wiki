@@ -25,3 +25,4 @@
 * Use `mvn dependency:tree | grep "icce-core"` to find out the dependency version.
 
 * Use `scp -i icce.pem "/Users/oqc540/Downloads/orchestrator-icce-edge-$edgeversion.jar" ec2-user@10.203.145.30:/home/ec2-user` to copy file remotely. 
+* Use `cat > index.js [content] Ctrl-D` to create a simple text file, see [Stackoverflow](https://unix.stackexchange.com/questions/159672/how-to-create-a-simple-txt-text-file-using-terminal) for details. 
