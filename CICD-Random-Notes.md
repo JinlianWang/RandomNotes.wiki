@@ -10,3 +10,5 @@
 * [Project Moonshot - Our Path to Continuous Delivery](https://medium.com/social-tables-tech/project-moonshot-our-path-to-continuous-delivery-d892af9b4141) What it takes to go to continuous delivery - branching, testing, definition of done, and canary release. 
 * [Deploying Angular/React Apps in AWS](https://codeburst.io/deploying-angular-react-apps-in-aws-ec55a4fb7446)
 * [EC2 or S3 to host AngularJS app?](https://stackoverflow.com/questions/48186666/ec2-or-s3-to-host-angularjs-app)
+* [Docker Compose](https://docs.docker.com/compose/) Running multiple containers simultaneously. 
+* [Docker on macOS: Getting Started](https://www.raywenderlich.com/9159-docker-on-macos-getting-started)
