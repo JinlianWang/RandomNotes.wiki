@@ -29,5 +29,4 @@ Notes:
 * Set appropriate permissions (if not already set) for $HOME, $HOME/.ssh and the authorized_keys file on the target server
 *  
 * Connect to the target server from the source machine using ssh and offering the private key with the “-i <Priv key file>” option
-*  
-* ssh -i <Path to private key file> <system account name>@<Target Server>
+`ssh -i <Path to private key file> <system account name>@<Target Server>`
