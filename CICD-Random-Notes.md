@@ -13,3 +13,4 @@
 * [Docker Compose](https://docs.docker.com/compose/) Running multiple containers simultaneously. 
 * [Docker on macOS: Getting Started by raywenderlich.com](https://www.raywenderlich.com/9159-docker-on-macos-getting-started)
 * [A Comprehensive Guide to Terraform](https://blog.gruntwork.io/a-comprehensive-guide-to-terraform-b3d32832baca)
+* [Intro to deployment strategies: blue-green, canary, and more](https://dev.to/mostlyjason/intro-to-deployment-strategies-blue-green-canary-and-more-3a3)
