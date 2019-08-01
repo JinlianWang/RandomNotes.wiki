@@ -16,6 +16,7 @@
 * [What the Heck is OAuth?](https://developer.okta.com/blog/2017/06/21/what-the-heck-is-oauth)
 * [Simple Guide to SAML vs OIDC](https://medium.com/@awskarthik82/simple-guide-to-saml-vs-oidc-33a3349189c6)
 * [SAML Introduction: Okta](https://www.okta.com/integrate/documentation/saml/)
+* [Base64 encoding and decoding in Java 8](https://www.javaworld.com/article/3240006/base64-encoding-and-decoding-in-java-8.html)
 
 Notes: 
 
