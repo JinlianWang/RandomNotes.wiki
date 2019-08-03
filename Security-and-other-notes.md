@@ -17,6 +17,8 @@
 * [Simple Guide to SAML vs OIDC](https://medium.com/@awskarthik82/simple-guide-to-saml-vs-oidc-33a3349189c6)
 * [SAML Introduction: Okta](https://www.okta.com/integrate/documentation/saml/)
 * [Base64 encoding and decoding in Java 8](https://www.javaworld.com/article/3240006/base64-encoding-and-decoding-in-java-8.html)
+* [Public Keys, Private Keys, and Certificates, Certificates Chain](https://docs.oracle.com/cd/E19509-01/820-3503/ggbgc/index.html) A great article explains these concepts in plain english. 
+
 
 Notes: 
 
