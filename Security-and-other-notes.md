@@ -20,6 +20,7 @@
 * [Public Keys, Private Keys, and Certificates, Certificates Chain](https://docs.oracle.com/cd/E19509-01/820-3503/ggbgc/index.html) A great article explains these concepts in plain english. 
 * [The Most Common Java Keytool Keystore Commands](https://www.sslshopper.com/article-most-common-java-keytool-keystore-commands.html)
 * [Difference between trustStore vs keyStore in Java SSL](https://www.java67.com/2012/12/difference-between-truststore-vs.html)
+* [Creating Java TrustStores and KeyStores from Environment Variables](https://jkutner.github.io/2016/05/12/java-truststore-keystore-from-env-vars.html)
 
 
 Notes: 
