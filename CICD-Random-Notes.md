@@ -13,5 +13,7 @@
 * [Docker Compose](https://docs.docker.com/compose/) Running multiple containers simultaneously. 
 * [Docker on macOS: Getting Started by raywenderlich.com](https://www.raywenderlich.com/9159-docker-on-macos-getting-started)
 * [A Comprehensive Guide to Terraform](https://blog.gruntwork.io/a-comprehensive-guide-to-terraform-b3d32832baca)
+* [Setup a Container Cluster on AWS with Terraform Part 1-Provision a VPC](http://blog.shippable.com/create-a-container-cluster-using-terraform-with-aws-part-1)
+* [Setup a Container Cluster on AWS with Terraform Part 2-Provision a CLUSTER](http://blog.shippable.com/setup-a-container-cluster-on-aws-with-terraform-part-2-provision-a-cluster)
 * [Intro to deployment strategies: blue-green, canary, and more](https://dev.to/mostlyjason/intro-to-deployment-strategies-blue-green-canary-and-more-3a3)
 * [Jenkins User Documentation Home](https://jenkins.io/doc/)
