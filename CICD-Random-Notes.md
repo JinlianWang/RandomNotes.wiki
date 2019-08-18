@@ -15,5 +15,6 @@
 * [A Comprehensive Guide to Terraform](https://blog.gruntwork.io/a-comprehensive-guide-to-terraform-b3d32832baca)
 * [Setup a Container Cluster on AWS with Terraform Part 1-Provision a VPC](http://blog.shippable.com/create-a-container-cluster-using-terraform-with-aws-part-1)
 * [Setup a Container Cluster on AWS with Terraform Part 2-Provision a CLUSTER](http://blog.shippable.com/setup-a-container-cluster-on-aws-with-terraform-part-2-provision-a-cluster)
+* [Infrastructure as code: running microservices on AWS using Docker, Terraform, and ECS](https://www.ybrikman.com/writing/2016/03/31/infrastructure-as-code-microservices-aws-docker-terraform-ecs/)
 * [Intro to deployment strategies: blue-green, canary, and more](https://dev.to/mostlyjason/intro-to-deployment-strategies-blue-green-canary-and-more-3a3)
 * [Jenkins User Documentation Home](https://jenkins.io/doc/)
