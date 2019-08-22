@@ -19,3 +19,4 @@
 * [Intro to deployment strategies: blue-green, canary, and more](https://dev.to/mostlyjason/intro-to-deployment-strategies-blue-green-canary-and-more-3a3)
 * [Jenkins User Documentation Home](https://jenkins.io/doc/)
 * [CI/CD Pipeline with Jenkins on AWS](https://medium.com/faun/ci-cd-pipeline-with-jenkins-and-aws-s3-c08a3656d381)
+* [jenkinsci/pipeline-aws-plugin](https://github.com/jenkinsci/pipeline-aws-plugin)
