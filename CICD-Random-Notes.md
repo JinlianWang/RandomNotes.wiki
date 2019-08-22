@@ -20,3 +20,4 @@
 * [Jenkins User Documentation Home](https://jenkins.io/doc/)
 * [CI/CD Pipeline with Jenkins on AWS](https://medium.com/faun/ci-cd-pipeline-with-jenkins-and-aws-s3-c08a3656d381)
 * [jenkinsci/pipeline-aws-plugin](https://github.com/jenkinsci/pipeline-aws-plugin)
+* [CloudBees Core on modern cloud platforms administration guide](https://go.cloudbees.com/docs/cloudbees-core/cloud-admin-guide/reference/aws-cli/#aws-using-the-cli-in-workflow)
