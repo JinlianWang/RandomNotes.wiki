@@ -4,3 +4,4 @@
 * [Cloud Custodian Cleans Up Your Cloud Clutter](https://stelligent.com/2017/05/15/cloud-custodian-cleans-up-your-cloud-clutter/)
 * [User Authentication For Web And iOS Apps With AWS Cognito (Part 1)](https://www.smashingmagazine.com/2017/08/user-authentication-web-ios-apps-aws-cognito-part-1/)
 * [User Authentication For Web And iOS Apps With AWS Cognito (Part 2)](https://www.smashingmagazine.com/2017/09/user-authentication-web-ios-apps-aws-cognito-part-2/)
+* [Introduction to AWS CloudWatch](https://medium.com/tensult/introduction-to-aws-cloudwatch-1231733fa9f5)
