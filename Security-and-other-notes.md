@@ -1,4 +1,4 @@
-### Cert Pinning 
+### References
 * [Certificate and Public Key Pinning](https://www.owasp.org/index.php/Certificate_and_Public_Key_Pinning)
 * [Security with HTTPS and SSL](https://developer.android.com/training/articles/security-ssl.html#Pinning) 
 * [TrustKit-Android Git Repo](https://github.com/datatheorem/TrustKit-Android)
@@ -21,6 +21,7 @@
 * [The Most Common Java Keytool Keystore Commands](https://www.sslshopper.com/article-most-common-java-keytool-keystore-commands.html)
 * [Difference between trustStore vs keyStore in Java SSL](https://www.java67.com/2012/12/difference-between-truststore-vs.html)
 * [Creating Java TrustStores and KeyStores from Environment Variables](https://jkutner.github.io/2016/05/12/java-truststore-keystore-from-env-vars.html)
+* [Brute Forcing HS256 is Possible: The Importance of Using Strong Keys in Signing JWTs](https://auth0.com/blog/brute-forcing-hs256-is-possible-the-importance-of-using-strong-keys-to-sign-jwts/) A good article talking about what JWT is and how different ways of signing/encrypting messages between parties. 
 
 
 Notes: 
