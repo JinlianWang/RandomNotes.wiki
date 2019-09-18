@@ -23,3 +23,4 @@
 * [CloudBees Core on modern cloud platforms administration guide](https://go.cloudbees.com/docs/cloudbees-core/cloud-admin-guide/reference/aws-cli/#aws-using-the-cli-in-workflow)
 * [How-to guide to writing a javaagent](https://jrebel.com/rebellabs/how-to-inspect-classes-in-your-jvm/)
 * [Building a Multi-region Serverless Application with Amazon API Gateway and AWS Lambda](https://aws.amazon.com/blogs/compute/building-a-multi-region-serverless-application-with-amazon-api-gateway-and-aws-lambda/)
+* [Simple canary releases in AWS: how and why?](https://engineering.klarna.com/simple-canary-releases-in-aws-how-and-why-bf051a47fb3f) A great article on how to perform canary release using default AWS cloud formation and another proposed way using dual ASG which seems to be very insightful - containing many other references that are insightful. 
