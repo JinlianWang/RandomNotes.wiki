@@ -27,3 +27,4 @@
 * [Six Strategies for Application Deployment](https://thenewstack.io/deployment-strategies/) Best article so far on how different deployment strategies and how they compare to each other with graphs. 
 * [Upgrades Without Tears Part 2: A Step By Step Blue/Green Deployment on AWS](https://aws.amazon.com/blogs/startups/upgrades-without-tears-part-2-bluegreen-deployment-step-by-step-on-aws/) Traditional way of Blue/Green deployment or Canary deployment through Route 53 weighted routing and blue/green ELBs (one blue and one green). 
 * [Blue/Green Deployments with Amazon Elastic Container Service](https://aws.amazon.com/blogs/compute/bluegreen-deployments-with-amazon-ecs/) Blue/green deployment through ALB and two different target groups. 
+* [Amazon ECS Deployment Types by AWS Documentation](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/deployment-types.html) See how to do rolling update and blue/green deployment(through CodeDeploy) for ECS. 
