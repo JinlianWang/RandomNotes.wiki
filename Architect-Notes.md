@@ -17,3 +17,4 @@
 * [Unified Modeling Language - Wiki](https://en.wikipedia.org/wiki/Unified_Modeling_Language#Diagrams) 
 * [Reactive in practice, Unit 1: Event storming the stock trader domain](https://developer.ibm.com/tutorials/reactive-in-practice-1/) A concrete example of different concepts in Event Storming. 
 * [What Is A Reverse Proxy? | Proxy Servers Explained](https://www.cloudflare.com/learning/cdn/glossary/reverse-proxy/)
+* [What AWS service to avoid CORS issues with S3 static content and aws backends](https://serverfault.com/questions/833360/what-aws-service-to-avoid-cors-issues-with-s3-static-content-and-aws-backends) Use CloudFront as reverse proxy by putting services on ALB/EC2/ECS and static contents on S3. 
