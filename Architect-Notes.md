@@ -16,3 +16,4 @@
 * [An introduction to event storming: The easy way to achieve domain-driven design](https://techbeacon.com/devops/introduction-event-storming-easy-way-achieve-domain-driven-design)
 * [Unified Modeling Language - Wiki](https://en.wikipedia.org/wiki/Unified_Modeling_Language#Diagrams) 
 * [Reactive in practice, Unit 1: Event storming the stock trader domain](https://developer.ibm.com/tutorials/reactive-in-practice-1/) A concrete example of different concepts in Event Storming. 
+* [What Is A Reverse Proxy? | Proxy Servers Explained](https://www.cloudflare.com/learning/cdn/glossary/reverse-proxy/)
