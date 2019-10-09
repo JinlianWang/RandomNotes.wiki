@@ -30,3 +30,5 @@
 * [Amazon ECS Deployment Types by AWS Documentation](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/deployment-types.html) See how to do rolling update and blue/green deployment(through CodeDeploy) for ECS. 
 * [Linux Terminal Tutorial](https://ryanstutorials.net/linuxtutorial/)
 * [10 Useful Chaining Operators in Linux with Practical Examples](https://www.tecmint.com/chaining-operators-in-linux-with-practical-examples/)
+* [Splunk Alerts Manual](https://docs.splunk.com/Documentation/SplunkCloud/7.2.7/Alert/Aboutalerts)
+* [Search commands > stats, chart, and timechart](https://www.splunk.com/blog/2018/12/10/search-commands-stats-chart-and-timechart.html)
