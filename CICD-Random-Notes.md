@@ -32,3 +32,4 @@
 * [10 Useful Chaining Operators in Linux with Practical Examples](https://www.tecmint.com/chaining-operators-in-linux-with-practical-examples/)
 * [Splunk Alerts Manual](https://docs.splunk.com/Documentation/SplunkCloud/7.2.7/Alert/Aboutalerts)
 * [Search commands > stats, chart, and timechart](https://www.splunk.com/blog/2018/12/10/search-commands-stats-chart-and-timechart.html)
+* [Splunk Search Manual](https://docs.splunk.com/Documentation/Splunk/7.3.2/Search/GetstartedwithSearch)
