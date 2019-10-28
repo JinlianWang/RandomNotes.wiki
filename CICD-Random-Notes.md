@@ -37,3 +37,4 @@
 * [How to use rex command to extract fields in Splunk?](http://karunsubramanian.com/splunk/how-to-use-rex-command-to-extract-fields-in-splunk/)
 * [Manage Your Docker Builds with JFROG CLI in 5 Easy Steps!](https://jfrog.com/blog/manage-your-docker-builds-with-jfrog-cli-in-5-easy-steps/)
 * [Limitations of Credentials Masking](https://jenkins.io/blog/2019/02/21/credentials-masking/)
+* [Git Tip of the Week: Tags](http://alblue.bandlem.com/2011/04/git-tip-of-week-tags.html)
