@@ -38,3 +38,4 @@
 * [Manage Your Docker Builds with JFROG CLI in 5 Easy Steps!](https://jfrog.com/blog/manage-your-docker-builds-with-jfrog-cli-in-5-easy-steps/)
 * [Limitations of Credentials Masking](https://jenkins.io/blog/2019/02/21/credentials-masking/)
 * [Git Tip of the Week: Tags](http://alblue.bandlem.com/2011/04/git-tip-of-week-tags.html)
+* [How To Remove Docker Images, Containers, and Volumes](https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes)
