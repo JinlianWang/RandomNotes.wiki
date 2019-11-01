@@ -2,3 +2,27 @@
 ](https://stackoverflow.com/questions/2619598/differences-between-dependencymanagement-and-dependencies-in-maven)
 * [Maven – Parent and Child POM Example](https://howtodoinjava.com/maven/maven-parent-child-pom-example/)
 
+
+
+
+
+* Local Development Setup
+
+```
+Run: 
+
+DEBUG_JAVA_OPTS=-agentlib:jdwp=transport=dt_socket,address=50505,suspend=n,server=y -agentpath:/libjrebel64.so -Drebel.remoting_plugin=true
+exec java -Dspring.profiles.active=$springprofile -DLOG_LEVEL=$loglevel $JAVA_DEBUG_OPTS $JAVA_OPTS -jar /opt/orx/app.jar
+
+
+docker-run.sh:
+
+while inotifywait -r -e modify -e move -e create -e delete --excludei _tmp_ "./src"
+do
+    stop || true
+    build || true
+    run &
+done
+
+
+```
