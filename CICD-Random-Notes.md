@@ -40,7 +40,7 @@
 * [Git Tip of the Week: Tags](http://alblue.bandlem.com/2011/04/git-tip-of-week-tags.html)
 * [How To Remove Docker Images, Containers, and Volumes](https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes)
 * [Top ELB health and performance metrics](https://www.datadoghq.com/blog/top-elb-health-and-performance-metrics/)
-
+Great articles (series of 3 articles) explaining each metrics for ELB and how to set up AWS and Datadog integration. 
 
 
 * Git Tagging
