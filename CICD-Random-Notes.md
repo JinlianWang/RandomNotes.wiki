@@ -42,6 +42,7 @@
 * [Top ELB health and performance metrics](https://www.datadoghq.com/blog/top-elb-health-and-performance-metrics/)
 Great articles (series of 3 articles) explaining each metrics for ELB and how to set up AWS and Datadog integration. 
 * [DataDog/AWS integration](https://docs.datadoghq.com/integrations/amazon_web_services/?tab=allpermissions)
+* [Deploy and Secure an Internet Facing Application with the Barracuda Web Application Firewall in Amazon Web Services](https://campus.barracuda.com/product/webapplicationfirewall/doc/70586316/deploy-and-secure-an-internet-facing-application-with-the-barracuda-web-application-firewall-in-amazon-web-services/)
 
 * Git Tagging
 
