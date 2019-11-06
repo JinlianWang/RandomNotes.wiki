@@ -45,6 +45,8 @@ Great articles (series of 3 articles) explaining each metrics for ELB and how to
 * [Deploy and Secure an Internet Facing Application with the Barracuda Web Application Firewall in Amazon Web Services](https://campus.barracuda.com/product/webapplicationfirewall/doc/70586316/deploy-and-secure-an-internet-facing-application-with-the-barracuda-web-application-firewall-in-amazon-web-services/)
 * [Increment versions with the Maven Build Helper and the Versions Plugin](https://blog.codecentric.de/en/2015/04/increment-versions-maven-build-helper-versions-plugin/) Great and simple way to increase the version. 
 * [Understanding Maven Version Numbers](https://docs.oracle.com/middleware/1212/core/MAVEN/maven_version.htm)
+* [Jenkins.io: Using a Jenkinsfile](https://jenkins.io/doc/book/pipeline/jenkinsfile/)
+
 
 * Git Tagging
 
