@@ -46,6 +46,7 @@ Great articles (series of 3 articles) explaining each metrics for ELB and how to
 * [Increment versions with the Maven Build Helper and the Versions Plugin](https://blog.codecentric.de/en/2015/04/increment-versions-maven-build-helper-versions-plugin/) Great and simple way to increase the version. 
 * [Understanding Maven Version Numbers](https://docs.oracle.com/middleware/1212/core/MAVEN/maven_version.htm)
 * [Jenkins.io: Using a Jenkinsfile](https://jenkins.io/doc/book/pipeline/jenkinsfile/)
+* [Accessing and dumping Jenkins credentials](https://codurance.com/2019/05/30/accessing-and-dumping-jenkins-credentials/)
 
 
 * Git Tagging
