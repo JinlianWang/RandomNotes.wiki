@@ -1,0 +1,1 @@
+* [Future-Proofing Considered Harmful](https://hackernoon.com/future-proofing-considered-harmful-f9bac99a4b71)
