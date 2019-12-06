@@ -12,7 +12,8 @@
 * [EC2 or S3 to host AngularJS app?](https://stackoverflow.com/questions/48186666/ec2-or-s3-to-host-angularjs-app)
 * [Docker Compose](https://docs.docker.com/compose/) Running multiple containers simultaneously. 
 * [Docker on macOS: Getting Started by raywenderlich.com](https://www.raywenderlich.com/9159-docker-on-macos-getting-started)
-* [A Comprehensive Guide to Terraform](https://blog.gruntwork.io/a-comprehensive-guide-to-terraform-b3d32832baca)
+* [A Comprehensive Guide to Terraform](https://blog.gruntwork.io/a-comprehensive-guide-to-terraform-b3d32832baca) A series of articles on Terraform and its Input/Output/Modules features. Its first article [Why we use Terraform and not Chef, Puppet, Ansible, SaltStack, or CloudFormation)(https://blog.gruntwork.io/why-we-use-terraform-and-not-chef-puppet-ansible-saltstack-or-cloudformation-7989dad2865c) shares why Docker + a provisioning tool like Terraform shall replace Ansible/Chef/Puppet to create an immutable infrastructure. 
+
 * [Setup a Container Cluster on AWS with Terraform Part 1-Provision a VPC](http://blog.shippable.com/create-a-container-cluster-using-terraform-with-aws-part-1)
 * [Setup a Container Cluster on AWS with Terraform Part 2-Provision a CLUSTER](http://blog.shippable.com/setup-a-container-cluster-on-aws-with-terraform-part-2-provision-a-cluster)
 * [Infrastructure as code: running microservices on AWS using Docker, Terraform, and ECS](https://www.ybrikman.com/writing/2016/03/31/infrastructure-as-code-microservices-aws-docker-terraform-ecs/)
