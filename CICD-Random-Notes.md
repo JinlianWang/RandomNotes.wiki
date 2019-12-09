@@ -48,6 +48,7 @@ Great articles (series of 3 articles) explaining each metrics for ELB and how to
 * [Understanding Maven Version Numbers](https://docs.oracle.com/middleware/1212/core/MAVEN/maven_version.htm)
 * [Jenkins.io: Using a Jenkinsfile](https://jenkins.io/doc/book/pipeline/jenkinsfile/)
 * [Accessing and dumping Jenkins credentials](https://codurance.com/2019/05/30/accessing-and-dumping-jenkins-credentials/)
+* [Introducing Application Load Balancer – Unlocking and Optimizing Architectures](https://aws.amazon.com/blogs/devops/introducing-application-load-balancer-unlocking-and-optimizing-architectures/)
 
 
 * Git Tagging
