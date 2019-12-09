@@ -49,6 +49,7 @@ Great articles (series of 3 articles) explaining each metrics for ELB and how to
 * [Jenkins.io: Using a Jenkinsfile](https://jenkins.io/doc/book/pipeline/jenkinsfile/)
 * [Accessing and dumping Jenkins credentials](https://codurance.com/2019/05/30/accessing-and-dumping-jenkins-credentials/)
 * [Introducing Application Load Balancer – Unlocking and Optimizing Architectures](https://aws.amazon.com/blogs/devops/introducing-application-load-balancer-unlocking-and-optimizing-architectures/)
+* [Continuous Integration / Continuous Delivery on AWS](https://blog.symphonia.io/continuous-integration-continuous-delivery-on-aws-9b0d9cfe2f76)
 
 
 * Git Tagging
