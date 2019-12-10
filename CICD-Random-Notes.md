@@ -50,6 +50,7 @@ Great articles (series of 3 articles) explaining each metrics for ELB and how to
 * [Accessing and dumping Jenkins credentials](https://codurance.com/2019/05/30/accessing-and-dumping-jenkins-credentials/)
 * [Introducing Application Load Balancer – Unlocking and Optimizing Architectures](https://aws.amazon.com/blogs/devops/introducing-application-load-balancer-unlocking-and-optimizing-architectures/)
 * [Continuous Integration / Continuous Delivery on AWS](https://blog.symphonia.io/continuous-integration-continuous-delivery-on-aws-9b0d9cfe2f76)
+* [How do I trigger rolling updates when there are no changes to the launch configuration in AWS CloudFormation?](https://aws.amazon.com/premiumsupport/knowledge-center/cloudformation-rolling-updates-launch/) This article talks about how to trigger rolling update using traditional ELB+EC2+ASG. 
 
 
 * Git Tagging
