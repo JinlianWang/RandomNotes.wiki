@@ -51,6 +51,7 @@ Great articles (series of 3 articles) explaining each metrics for ELB and how to
 * [Introducing Application Load Balancer – Unlocking and Optimizing Architectures](https://aws.amazon.com/blogs/devops/introducing-application-load-balancer-unlocking-and-optimizing-architectures/)
 * [Continuous Integration / Continuous Delivery on AWS](https://blog.symphonia.io/continuous-integration-continuous-delivery-on-aws-9b0d9cfe2f76)
 * [How do I trigger rolling updates when there are no changes to the launch configuration in AWS CloudFormation?](https://aws.amazon.com/premiumsupport/knowledge-center/cloudformation-rolling-updates-launch/) This article talks about how to trigger rolling update using traditional ELB+EC2+ASG. 
+*[AWS CloudFormation: AutoScalingGroup immutable style deployments](https://bigm-and-pie.com/blog/autoscalinggroup-autoscalingreplacingupdate-vs-autoscalingrollingupdate/) Talked about the difference between AutoScalingRollingUpdate(replacing the older version by rolling out newer version using the same ASG though with a newer version of launch configuration) and AutoScalingReplacingUpdate(replacing the older version through a new ASG attached to the same load balancer). 
 
 
 * Git Tagging
