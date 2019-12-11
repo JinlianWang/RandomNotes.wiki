@@ -6,3 +6,4 @@
 * [Two-way Data Binding in Angular](https://blog.thoughtram.io/angular/2016/10/13/two-way-data-binding-in-angular-2.html)
 * [Angular Service - Top of Heros example](https://angular.io/tutorial/toh-pt4)
 * [Angular Performances Part 4 - Change detection strategies](https://blog.ninja-squad.com/2018/09/27/angular-performances-part-4/)
+* [ng-select/ng-select](https://github.com/ng-select/ng-select)
