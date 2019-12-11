@@ -4,3 +4,4 @@
 * [Angular 5 Data Binding – Interpolation and Property Binding](https://www.dotnetcurry.com/angularjs/1424/angular-interpolation-property-data-binding)
 * [Two-way Data Binding in Angular](https://blog.thoughtram.io/angular/2016/10/13/two-way-data-binding-in-angular-2.html)
 * [Angular Service - Top of Heros example](https://angular.io/tutorial/toh-pt4)
+* [Angular Performances Part 4 - Change detection strategies](https://blog.ninja-squad.com/2018/09/27/angular-performances-part-4/)
