@@ -8,3 +8,4 @@
 * [Angular Performances Part 4 - Change detection strategies](https://blog.ninja-squad.com/2018/09/27/angular-performances-part-4/)
 * [ng-select/ng-select](https://github.com/ng-select/ng-select)
 * [Configure and build Angular application for different environments](https://medium.com/@balramchavan/configure-and-build-angular-application-for-different-environments-7e94a3c0af23)
+* [Understanding Angular modules and their scope](https://link.medium.com/hNgNzVior2)
