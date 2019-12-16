@@ -9,5 +9,5 @@
 * [ng-select/ng-select](https://github.com/ng-select/ng-select)
 * [Configure and build Angular application for different environments](https://medium.com/@balramchavan/configure-and-build-angular-application-for-different-environments-7e94a3c0af23)
 * [Understanding Angular modules and their scope](https://link.medium.com/hNgNzVior2) Great article talking about how Modules are used in Angular to organize the code and structure of the project, in particular, the components of modules, like declaration, imports, exports, providers, and bootstrap. 
-* [Architecture in Angular projects](https://link.medium.com/5LYzlJtsr2) Great article talking about how to organize the project code in Core/Global Services, UI, Pages (and its services), and Components, providing a blueprint structure.  
+* [Architecture in Angular projects](https://link.medium.com/5LYzlJtsr2) Great article talking about how to organize the project code in Core/Global Services, UI, FeatureSet/Pages (and its services), and Components, providing a blueprint structure.  
 * [Angular 8 | Nested Routing with Multiple RouterOutlet](https://www.freakyjolly.com/angular-nested-routing-with-multiple-routeroutlet-using-loadchildren-having-own-router-modules-example-application/)
