@@ -12,5 +12,11 @@
 * [Architecture in Angular projects](https://link.medium.com/5LYzlJtsr2) Great article talking about how to organize the project code in Core/Global Services, UI, FeatureSet/Pages (and its services), and Components, providing a blueprint structure.  
 * [Angular 8 | Nested Routing with Multiple RouterOutlet](https://www.freakyjolly.com/angular-nested-routing-with-multiple-routeroutlet-using-loadchildren-having-own-router-modules-example-application/)
 * [JavaScript Libraries In A TypeScript Application, Revisited](https://www.thepolyglotdeveloper.com/2017/03/javascript-libraries-in-a-typescript-application-revisited/)
+
+
+## CSS
+
 * [Angular ngClass and ngStyle: The Complete Guide](https://blog.angular-university.io/angular-ngclass-ngstyle/)
 * [Angular :host, :host-context, ::ng-deep - Angular View Encapsulation](https://blog.angular-university.io/angular-host-context/)
+* [CSS Selector Reference](https://www.w3schools.com/cssref/css_selectors.asp)
+* [Css/Training/Priority level of selector](https://www.w3.org/wiki/Css/Training/Priority_level_of_selector)
