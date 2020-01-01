@@ -1,6 +1,15 @@
+## Angular.io/Typescript
 * [Typescript Documentation](https://www.typescriptlang.org/docs/home.html)
+* [https://angular.io/](https://angular.io/)
+* [https://material.angular.io/](https://material.angular.io/)
+
+## Tutorial/Angular
+
 * [Angular: Getting Started by Deborah Kurata](https://www.pluralsight.com/courses/angular-2-getting-started-update)
 * [Angular-Getting Started - github repo](https://github.com/DeborahK/Angular-GettingStarted)
+
+## Javascript/Angular
+
 * [Angular: Understanding Modules and Services](https://medium.com/@michelestieven/organizing-angular-applications-f0510761d65a)
 * [Angular 5 Data Binding – Interpolation and Property Binding](https://www.dotnetcurry.com/angularjs/1424/angular-interpolation-property-data-binding)
 * [Two-way Data Binding in Angular](https://blog.thoughtram.io/angular/2016/10/13/two-way-data-binding-in-angular-2.html)
@@ -13,11 +22,7 @@
 * [Angular 8 | Nested Routing with Multiple RouterOutlet](https://www.freakyjolly.com/angular-nested-routing-with-multiple-routeroutlet-using-loadchildren-having-own-router-modules-example-application/)
 * [JavaScript Libraries In A TypeScript Application, Revisited](https://www.thepolyglotdeveloper.com/2017/03/javascript-libraries-in-a-typescript-application-revisited/)
 
-## Angular.io
-* [https://angular.io/](https://angular.io/)
-* [https://material.angular.io/](https://material.angular.io/)
-
-## CSS
+## CSS/Angular
 
 * [Angular ngClass and ngStyle: The Complete Guide](https://blog.angular-university.io/angular-ngclass-ngstyle/)
 * [Angular :host, :host-context, ::ng-deep - Angular View Encapsulation](https://blog.angular-university.io/angular-host-context/)
