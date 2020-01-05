@@ -1,5 +1,6 @@
 ## Angular.io/Typescript
 * [Typescript Documentation](https://www.typescriptlang.org/docs/home.html)
+* [TypeScript Deep Dive](https://basarat.gitbook.io/typescript/)
 * [https://angular.io/](https://angular.io/)
 * [https://material.angular.io/](https://material.angular.io/)
 
