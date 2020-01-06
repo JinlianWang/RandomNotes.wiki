@@ -30,3 +30,4 @@
 * [Angular :host, :host-context, ::ng-deep - Angular View Encapsulation](https://blog.angular-university.io/angular-host-context/)
 * [CSS Selector Reference](https://www.w3schools.com/cssref/css_selectors.asp)
 * [Css/Training/Priority level of selector](https://www.w3.org/wiki/Css/Training/Priority_level_of_selector)
+* [Creating a Custom Loading Screen in Angular without Javascript](https://alligator.io/angular/custom-loading-screen/)
