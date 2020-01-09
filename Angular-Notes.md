@@ -32,3 +32,7 @@
 * [Css/Training/Priority level of selector](https://www.w3.org/wiki/Css/Training/Priority_level_of_selector)
 * [Creating a Custom Loading Screen in Angular without Javascript](https://alligator.io/angular/custom-loading-screen/)
 * [How is specificity calculated?](https://developer.mozilla.org/en-US/docs/Web/CSS/Specificity)
+* [Angular Component Style](https://angular.io/guide/component-styles)
+* [Customizing Angular Material component styles](https://material.angular.io/guide/customizing-component-styles)
+* [The State of CSS in Angular](https://blog.angular.io/the-state-of-css-in-angular-4a52d4bd2700)
+* 
