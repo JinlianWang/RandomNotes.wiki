@@ -35,4 +35,4 @@
 * [Angular Component Style](https://angular.io/guide/component-styles)
 * [Customizing Angular Material component styles](https://material.angular.io/guide/customizing-component-styles)
 * [The State of CSS in Angular](https://blog.angular.io/the-state-of-css-in-angular-4a52d4bd2700)
-* 
+* [Mat-Icon List : 900+ Angular Material Icons](https://www.angularjswiki.com/angular/angular-material-icons-list-mat-icon-list/)
