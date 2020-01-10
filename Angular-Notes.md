@@ -3,7 +3,7 @@
 * [TypeScript Deep Dive](https://basarat.gitbook.io/typescript/)
 * [https://angular.io/](https://angular.io/)
 * [https://material.angular.io/](https://material.angular.io/)
-* [Angular Wiki](https://www.angularjswiki.com/)
+* [Angular Wiki: www.angularjswiki.com](https://www.angularjswiki.com/)
 * [https://caniuse.com](https://caniuse.com/#home)
 
 ## Tutorial/Angular
