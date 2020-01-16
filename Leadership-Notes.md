@@ -2,4 +2,4 @@
 * [How to be a Leader in the Software Industry](https://hackernoon.com/how-to-be-a-leader-in-the-software-industry-b7e31bc9bc4)
 * [Software Engineering Leadership](https://ericbrooke.blog/2018/09/16/software-engineering-leadership/)
 * [OKR GUIDELINES: HOW TO SET AND REACH YOUR GOALS](https://luis-goncalves.com/okr-guidelines/)
-* [Successful Change Management — Kotter’s 8-Step Change Model](https://www.leadershipthoughts.com/kotters-8-step-change-model/)
+* [Successful Change Management — Kotter’s 8-Step Change Model](https://www.kotterinc.com/8-steps-process-for-leading-change/)
