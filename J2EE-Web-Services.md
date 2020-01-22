@@ -15,6 +15,7 @@
 * [Intro to Jedis – the Java Redis Client Library](https://www.baeldung.com/jedis-java-redis-client-library)
 * [Using Amazon ElastiCache for Redis To Optimize Your Spring Boot Application](https://keyholesoftware.com/2018/08/28/using-amazon-elasticache-for-redis-to-optimize-your-spring-boot-application/)
 * [How to design a REST API](https://restfulapi.net/rest-api-design-tutorial-with-example/)
+* [HTTP request methods](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods)
 
 
 ### To debug in Jetty from eclipse, 
