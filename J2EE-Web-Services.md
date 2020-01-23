@@ -19,6 +19,7 @@
 * [Resource Modeling in REST APIs](https://thenewtechnicalwriter.wordpress.com/2015/07/03/resource-modeling-in-rest-apis/)
 
 
+
 ### To debug in Jetty from eclipse, 
 .bash_proifle: 
 
