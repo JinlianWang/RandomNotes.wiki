@@ -16,6 +16,7 @@
 * [Using Amazon ElastiCache for Redis To Optimize Your Spring Boot Application](https://keyholesoftware.com/2018/08/28/using-amazon-elasticache-for-redis-to-optimize-your-spring-boot-application/)
 * [How to design a REST API](https://restfulapi.net/rest-api-design-tutorial-with-example/)
 * [HTTP request methods](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods)
+* [Resource Modeling in REST APIs](https://thenewtechnicalwriter.wordpress.com/2015/07/03/resource-modeling-in-rest-apis/)
 
 
 ### To debug in Jetty from eclipse, 
