@@ -1,4 +1,5 @@
 ## References
+* [Distributing your Application as an executable JAR file](https://introcs.cs.princeton.edu/java/85application/jar/jar.html)
 * [Apache Maven Tutorial](https://www.baeldung.com/maven) Talk about how maven manages dependencies, build phases for java projects; it also talks about how multiple module projects works with dependencies centrally managed at the parent project. 
 * [Use the Latest Version of a Dependency in Maven](https://www.baeldung.com/maven-dependency-latest-version) Talk about couple maven goals provided by versions-maven-plugin to update its dependencies to later versions. 
 * [Using AWS Application Load Balancer and Network Load Balancer with EC2 Container Service](https://medium.com/containers-on-aws/using-aws-application-load-balancer-and-network-load-balancer-with-ec2-container-service-d0cb0b1d5ae5) How ALB works differently from classic load balancer by integrating closely with ECS and Docker containerization technology, in particular, how dynamic port support is configured and deployed in ECS. 
