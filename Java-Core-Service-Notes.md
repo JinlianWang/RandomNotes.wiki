@@ -26,3 +26,10 @@ done
 
 
 ```
+
+* Run jar from command line
+
+```
+java -cp myapp-1.0-SNAPSHOT.jar org.example.basicapp.App
+```
+
