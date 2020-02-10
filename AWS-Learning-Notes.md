@@ -6,3 +6,9 @@
 * [User Authentication For Web And iOS Apps With AWS Cognito (Part 2)](https://www.smashingmagazine.com/2017/09/user-authentication-web-ios-apps-aws-cognito-part-2/)
 * [Introduction to AWS CloudWatch](https://medium.com/tensult/introduction-to-aws-cloudwatch-1231733fa9f5)
 * [Set up an Edge-Optimized API Using the AWS SDK for Node.js](https://docs.aws.amazon.com/apigateway/latest/developerguide/create-api-using-awssdk.html) Go through creating a Rest API through API gateway step by step using Node.js and AWS JS SDK. Great example to understand AWS js sdk in general as well. 
+
+
+
+## Security
+
+* [Video: Security groups: Deep dive](https://www.linkedin.com/learning/amazon-ec2-deep-dive/security-groups-deep-dive)
