@@ -2,7 +2,8 @@
 ](https://stackoverflow.com/questions/2619598/differences-between-dependencymanagement-and-dependencies-in-maven)
 * [Maven – Parent and Child POM Example](https://howtodoinjava.com/maven/maven-parent-child-pom-example/)
 * [Read Environment Variables in Java](https://www.technicalkeeda.com/java-tutorials/read-environment-variables-in-java)
- * [Java System Properties](https://howtodoinjava.com/java/basics/java-system-properties/)
+* [Java System Properties](https://howtodoinjava.com/java/basics/java-system-properties/)
+* [Sprintboot Externalized Configuration](https://docs.spring.io/spring-boot/docs/1.0.1.RELEASE/reference/html/boot-features-external-config.html)
 
 
 
