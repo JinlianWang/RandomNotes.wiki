@@ -12,3 +12,8 @@
 ## Security
 
 * [Video: Security groups: Deep dive](https://www.linkedin.com/learning/amazon-ec2-deep-dive/security-groups-deep-dive)
+
+
+## Lambda 
+
+* [Handling Redirects@Edge Part 1](https://aws.amazon.com/blogs/networking-and-content-delivery/handling-redirectsedge-part1/)
