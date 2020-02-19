@@ -33,3 +33,4 @@
 * [Strategies for implementing user authentication in serverless applications](https://serverless.com/blog/strategies-implementing-user-authentication-serverless-applications/)
 * [AWS Lambda Execution context in Java demystified](https://blog.ippon.tech/lambda-execution-context-demystified/)
 * [Understanding Container Reuse in AWS Lambda](https://aws.amazon.com/blogs/compute/container-reuse-in-lambda/)
+* [Java AWS Lambda using Spring Cloud Function](https://www.javacodemonk.com/java-aws-lambda-using-spring-cloud-function-7fa84cf6)
