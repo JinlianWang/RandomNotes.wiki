@@ -35,3 +35,4 @@
 * [Understanding Container Reuse in AWS Lambda](https://aws.amazon.com/blogs/compute/container-reuse-in-lambda/)
 * [Java AWS Lambda using Spring Cloud Function](https://www.javacodemonk.com/java-aws-lambda-using-spring-cloud-function-7fa84cf6)
 * [How to build HTTP REST APIs with AWS + Serverless Framework](https://coreviewsystems.com/how-to-build-http-rest-apis-with-aws-serverless-framework/)
+* [Serverless Java container](https://github.com/awslabs/aws-serverless-java-container) The aws-serverless-java-container makes it easy to run Java applications written with frameworks such as Spring, Spring Boot, Apache Struts, Jersey, or Spark in AWS Lambda.
