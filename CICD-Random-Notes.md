@@ -38,7 +38,7 @@
 * [Splunk regex tutorial | field extraction using regex](https://www.learnsplunk.com/splunk-regex-tutorial.html)
 * [How to use rex command to extract fields in Splunk?](http://karunsubramanian.com/splunk/how-to-use-rex-command-to-extract-fields-in-splunk/)
 * [Manage Your Docker Builds with JFROG CLI in 5 Easy Steps!](https://jfrog.com/blog/manage-your-docker-builds-with-jfrog-cli-in-5-easy-steps/)
-* [Limitations of Credentials Masking](https://jenkins.io/blog/2019/02/21/credentials-masking/)
+* [Limitations of Credentials Masking](https://jenkins.io/blog/2019/02/21/credentials-masking/) How to workaround masking and how to avoid that. 
 * [Git Tip of the Week: Tags](http://alblue.bandlem.com/2011/04/git-tip-of-week-tags.html)
 * [How To Remove Docker Images, Containers, and Volumes](https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes)
 * [Top ELB health and performance metrics](https://www.datadoghq.com/blog/top-elb-health-and-performance-metrics/)
