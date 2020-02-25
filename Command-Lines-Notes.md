@@ -1,1 +1,2 @@
 * [JSON on the command line with jq](https://shapeshed.com/jq-json/)
+* [THREAD & HEAP DUMPS FROM A DOCKER CONTAINER](https://dkbalachandar.wordpress.com/2016/07/05/thread-dump-from-a-docker-container/)
