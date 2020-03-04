@@ -12,6 +12,7 @@
 * [Angular-Getting Started - github repo](https://github.com/DeborahK/Angular-GettingStarted)
 * [Angular Pass Data to Route: Dynamic/Static](https://www.tektutorialshub.com/angular/angular-pass-data-to-route/)
 * [Angular : Passing Optional (Query) Parameters to a route](https://www.tektutorialshub.com/angular/angular-passing-optional-query-parameters-to-route/#using-snapshotqueryparammap-property)
+* [Angular Route Parameters: Passing Parameters to Route](https://www.tektutorialshub.com/angular/angular-passing-parameters-to-route/)
 
 ## Javascript/Angular
 
