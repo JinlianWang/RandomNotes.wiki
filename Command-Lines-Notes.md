@@ -5,3 +5,5 @@
 * [What’s the Difference Between Single and Double Quotes in the Bash Shell?](https://www.howtogeek.com/howto/29980/whats-the-difference-between-single-and-double-quotes-in-the-bash-shell/)
 * [If / Else Statements (Shell Scripting)](http://codewiki.wikidot.com/shell-script:if-else) Various conditions like "-f" and "-n". 
 * [Flow Control - Part 3](http://linuxcommand.org/lc3_wss0130.php)
+* [Leaning the Shell](http://linuxcommand.org/lc3_learning_the_shell.php)
+* [Wring Shell Script](http://linuxcommand.org/lc3_writing_shell_scripts.php)
