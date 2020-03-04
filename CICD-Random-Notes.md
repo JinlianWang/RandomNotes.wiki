@@ -30,8 +30,6 @@
 * [Upgrades Without Tears Part 2: A Step By Step Blue/Green Deployment on AWS](https://aws.amazon.com/blogs/startups/upgrades-without-tears-part-2-bluegreen-deployment-step-by-step-on-aws/) Traditional way of Blue/Green deployment or Canary deployment through Route 53 weighted routing and blue/green ELBs (one blue and one green). 
 * [Blue/Green Deployments with Amazon Elastic Container Service](https://aws.amazon.com/blogs/compute/bluegreen-deployments-with-amazon-ecs/) Blue/green deployment through ALB and two different target groups. It is a great demo example of how to do Blue/Green deployment using ALB + ECS stack, though CodeBuild and CodePipeline. It also contains a Lambda function to flip the Blue/Green once it is tested. 
 * [Amazon ECS Deployment Types by AWS Documentation](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/deployment-types.html) See how to do rolling update and blue/green deployment(through CodeDeploy) for ECS. 
-* [Linux Terminal Tutorial](https://ryanstutorials.net/linuxtutorial/)
-* [10 Useful Chaining Operators in Linux with Practical Examples](https://www.tecmint.com/chaining-operators-in-linux-with-practical-examples/)
 * [Splunk Alerts Manual](https://docs.splunk.com/Documentation/SplunkCloud/7.2.7/Alert/Aboutalerts)
 * [Search commands > stats, chart, and timechart](https://www.splunk.com/blog/2018/12/10/search-commands-stats-chart-and-timechart.html)
 * [Splunk Search Manual](https://docs.splunk.com/Documentation/Splunk/7.3.2/Search/GetstartedwithSearch)
