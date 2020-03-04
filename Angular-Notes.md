@@ -11,6 +11,7 @@
 * [Angular: Getting Started by Deborah Kurata](https://www.pluralsight.com/courses/angular-2-getting-started-update)
 * [Angular-Getting Started - github repo](https://github.com/DeborahK/Angular-GettingStarted)
 * [Angular Pass Data to Route: Dynamic/Static](https://www.tektutorialshub.com/angular/angular-pass-data-to-route/)
+* [Passing Optional Parameters to a Route](https://angular-2-training-book.rangle.io/routing/query_params)
 
 ## Javascript/Angular
 
