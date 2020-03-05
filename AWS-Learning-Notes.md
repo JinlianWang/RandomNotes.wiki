@@ -22,8 +22,15 @@
 * [AWS Policy Generator](https://awspolicygen.s3.amazonaws.com/policygen.html)
 
 
+## AWS SDK
+
+* [AWS SDK for Java 2.0 Developer Guide](https://docs.aws.amazon.com/sdk-for-java/v2/developer-guide/welcome.html)
 
 
+## RDS
+
+* [Synchronous Client: AmazonRDSClient](https://docs.aws.amazon.com/AWSJavaSDK/latest/javadoc/com/amazonaws/services/rds/AmazonRDSClient.html)
+* [Asynchronous Client: AmazonRDSAsyncClient](https://docs.aws.amazon.com/AWSJavaSDK/latest/javadoc/com/amazonaws/services/rds/AmazonRDSAsyncClient.html)
 
 
 ## Lambda 
