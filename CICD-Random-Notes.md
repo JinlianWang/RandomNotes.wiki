@@ -58,7 +58,10 @@ Great articles (series of 3 articles) explaining each metrics for ELB and how to
 * [Automatically update instances in an Amazon ECS cluster using the AMI ID parameter](https://aws.amazon.com/blogs/compute/automatically-update-instances-in-an-amazon-ecs-cluster-using-the-ami-id-parameter/)
 
 ## Containerization
-[What is AWS Fargate? Amazon EC2 vs. Amazon Fargate](https://www.janbasktraining.com/blog/what-is-aws-fargate/)
+* [What is AWS Fargate? Amazon EC2 vs. Amazon Fargate](https://www.janbasktraining.com/blog/what-is-aws-fargate/)
+* [Is Serverless The End Of Kubernetes?](https://towardsdatascience.com/kubernetes-serverless-differences-84699f370609)
+* [What exactly is Kubernetes?](https://towardsdatascience.com/what-exactly-is-kubernetes-52c9f1c4990b)
+
 
 ## Others
 
