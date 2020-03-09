@@ -57,7 +57,8 @@ Great articles (series of 3 articles) explaining each metrics for ELB and how to
 
 * [Automatically update instances in an Amazon ECS cluster using the AMI ID parameter](https://aws.amazon.com/blogs/compute/automatically-update-instances-in-an-amazon-ecs-cluster-using-the-ami-id-parameter/)
 
-
+## Containerization
+[What is AWS Fargate? Amazon EC2 vs. Amazon Fargate](https://www.janbasktraining.com/blog/what-is-aws-fargate/)
 
 ## Others
 
