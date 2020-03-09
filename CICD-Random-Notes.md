@@ -53,6 +53,11 @@ Great articles (series of 3 articles) explaining each metrics for ELB and how to
 *[AWS CloudFormation: AutoScalingGroup immutable style deployments](https://bigm-and-pie.com/blog/autoscalinggroup-autoscalingreplacingupdate-vs-autoscalingrollingupdate/) Talked about the difference between AutoScalingRollingUpdate(replacing the older version by rolling out newer version using the same ASG though with a newer version of launch configuration) and AutoScalingReplacingUpdate(replacing the older version through a new ASG attached to the same load balancer). 
 
 
+## AMI Refresh
+
+* [Automatically update instances in an Amazon ECS cluster using the AMI ID parameter](https://aws.amazon.com/blogs/compute/automatically-update-instances-in-an-amazon-ecs-cluster-using-the-ami-id-parameter/)
+
+
 * Git Tagging
 
 #Create tag
