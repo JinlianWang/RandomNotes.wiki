@@ -22,3 +22,4 @@
 * [Build a Serverless Architecture to Analyze Amazon CloudFront Access Logs Using AWS Lambda, Amazon Athena, and Amazon Kinesis Analytics](https://aws.amazon.com/blogs/big-data/build-a-serverless-architecture-to-analyze-amazon-cloudfront-access-logs-using-aws-lambda-amazon-athena-and-amazon-kinesis-analytics/) More complicated version of blocking misbehaving IPs using a streaming data platform. 
 * [Amazon S3 Log Ingestion](https://www.loggly.com/docs/s3-ingestion-auto/) Like the idea of how to moving files through the help of SQS for more robustness. 
 * [Splunk App for AWS](https://splunkbase.splunk.com/app/1274/#/details) How to use Splunk pre-built dashboards to analyze your AWS services and infrastructures. 
+* [Best Architecture for an MVP: Monolith, SOA, Microservices, or Serverless?](https://rubygarage.org/blog/monolith-soa-microservices-serverless)
