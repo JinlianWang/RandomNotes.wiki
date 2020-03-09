@@ -44,4 +44,5 @@
 * [How to build HTTP REST APIs with AWS + Serverless Framework](https://coreviewsystems.com/how-to-build-http-rest-apis-with-aws-serverless-framework/)
 * [Serverless Java container](https://github.com/awslabs/aws-serverless-java-container) The aws-serverless-java-container makes it easy to run Java applications written with frameworks such as Spring, Spring Boot, Apache Struts, Jersey, or Spark in AWS Lambda.
 * [Spring Boot Rest API on AWS Lambda](https://medium.com/@anupam.ncsu/spring-boot-rest-api-on-aws-lambda-ca840e579d69)
-* [Serverless Pitfalls: Issues With Running a Startup on AWS Lambda](https://medium.com/@emaildelivery/serverless-pitfalls-issues-you-may-encounter-running-a-start-up-on-aws-lambda-f242b404f41c)
+* [Serverless Pitfalls: Issues With Running a Startup on AWS Lambda](https://medium.com/@emaildelivery/serverless-pitfalls-issues-you-may-encounter-running-a-start-up-on-aws-lambda-f242b404f41c)]
+* [Automatically update instances in an Amazon ECS cluster using the AMI ID parameter](https://aws.amazon.com/blogs/compute/automatically-update-instances-in-an-amazon-ecs-cluster-using-the-ami-id-parameter/)
