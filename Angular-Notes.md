@@ -5,6 +5,7 @@
 * [https://material.angular.io/](https://material.angular.io/)
 * [Angular Wiki: www.angularjswiki.com](https://www.angularjswiki.com/)
 * [https://caniuse.com](https://caniuse.com/#home)
+* [Why TypeScript is the best way to write Front-end in 2019](https://medium.com/@jtomaszewski/why-typescript-is-the-best-way-to-write-front-end-in-2019-feb855f9b164)
 
 ## Tutorial/Angular
 
