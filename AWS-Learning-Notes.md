@@ -25,6 +25,7 @@
 ## AWS SDK
 
 * [AWS SDK for Java 2.0 Developer Guide](https://docs.aws.amazon.com/sdk-for-java/v2/developer-guide/welcome.html)
+* [AWS SDK for JavaScript Developer Guide](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/welcome.html)
 
 
 ## RDS
