@@ -7,3 +7,4 @@
 * [Flow Control - Part 3](http://linuxcommand.org/lc3_wss0130.php)
 * [Leaning the Shell](http://linuxcommand.org/lc3_learning_the_shell.php)
 * [Wring Shell Script](http://linuxcommand.org/lc3_writing_shell_scripts.php)
+* [View and Follow the End of Text Files with tai](https://www.linode.com/docs/tools-reference/tools/view-and-follow-the-end-of-text-files-with-tail/)
