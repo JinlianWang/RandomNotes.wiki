@@ -18,6 +18,7 @@
 * [AWS IAM Deep Dive. Chapter 3: Credential evaluation, Principals, Conditions, Policy variables](https://medium.com/@thomas.storm/aws-iam-deep-dive-chapter-3-credential-evaluation-principals-conditions-policy-variables-89b2026918e8)
 
 * [AWS IAM Deep Dive. Chapter 4: Policy Evaluation Logic, Permission Boundaries, Identity Federation](https://medium.com/@thomas.storm/aws-iam-deep-dive-chapter-4-policy-evaluation-logic-permission-boundaries-identity-federation-5bbdcf726d74)
+* [AWS IAM Policies in a Nutshell](https://start.jcolemorrison.com/aws-iam-policies-in-a-nutshell/)
 
 * [AWS Policy Generator](https://awspolicygen.s3.amazonaws.com/policygen.html)
 
