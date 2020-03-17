@@ -28,6 +28,8 @@
 * [Architecture in Angular projects](https://link.medium.com/5LYzlJtsr2) Great article talking about how to organize the project code in Core/Global Services, UI, FeatureSet/Pages (and its services), and Components, providing a blueprint structure.  
 * [Angular 8 | Nested Routing with Multiple RouterOutlet](https://www.freakyjolly.com/angular-nested-routing-with-multiple-routeroutlet-using-loadchildren-having-own-router-modules-example-application/)
 * [JavaScript Libraries In A TypeScript Application, Revisited](https://www.thepolyglotdeveloper.com/2017/03/javascript-libraries-in-a-typescript-application-revisited/)
+* [ReactiveJS: operators](https://rxjs-dev.firebaseapp.com/api/operators) A great source of learning rxjs operators by firebase - with concrete examples which is very easy to understand. 
+* [JavaScript Promises vs. RxJS Observables](https://itnext.io/javascript-promises-vs-rxjs-observables-de5309583ca2) A great article looking into different ways of asynchronous calls in Javascript - really like how it explain async/wait and how it is a syntax sugur on top of promise. 
 
 ## CSS/Angular
 
