@@ -51,9 +51,10 @@
 * [AWS LAMBDA USE CASES: 10 REASONS DEVS SHOULD USE LAMDAS](https://www.scalyr.com/blog/aws-lambda-use-cases/)
 
 
-##DynamoDB
+## DynamoDB
 
 * [WHY THE DYNAMODB ACCELERATOR (DAX) IS A BETTER CACHE](https://www1.amazonian.io/post/dynamodb-accelerator-dax-cache/) Contains good sequence diagrams over write-through of DAX and the other option for DynamoDB. 
 * [Comparing DynamoDB and MongoDB](https://www.mongodb.com/compare/mongodb-dynamodb)
 * [DynamoDB Developer Guide](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide)
 * [Amazon DynamoDB Accelerator (DAX): A Read-Through/Write-Through Cache for DynamoDB](https://aws.amazon.com/blogs/database/amazon-dynamodb-accelerator-dax-a-read-throughwrite-through-cache-for-dynamodb/)
+* [Data modeling with DynamoDB](https://brewing.codes/posts/dynamo-data-modeling/)
