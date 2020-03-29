@@ -49,3 +49,4 @@
 * [Serverless Pitfalls: Issues With Running a Startup on AWS Lambda](https://medium.com/@emaildelivery/serverless-pitfalls-issues-you-may-encounter-running-a-start-up-on-aws-lambda-f242b404f41c)]
 * [Automatically update instances in an Amazon ECS cluster using the AMI ID parameter](https://aws.amazon.com/blogs/compute/automatically-update-instances-in-an-amazon-ecs-cluster-using-the-ami-id-parameter/)
 * [AWS LAMBDA USE CASES: 10 REASONS DEVS SHOULD USE LAMDAS](https://www.scalyr.com/blog/aws-lambda-use-cases/)
+* [WHY THE DYNAMODB ACCELERATOR (DAX) IS A BETTER CACHE](https://www1.amazonian.io/post/dynamodb-accelerator-dax-cache/) Contains good sequence diagrams over write-through of DAX and the other option for DynamoDB. 
