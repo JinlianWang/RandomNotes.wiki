@@ -64,8 +64,11 @@ Great articles (series of 3 articles) explaining each metrics for ELB and how to
 
 ## High Availability
 
+## Deployment
 
-
+* [CRE life lessons: What is a dark launch, and what does it do for me?](https://cloud.google.com/blog/products/gcp/cre-life-lessons-what-is-a-dark-launch-and-what-does-it-do-for-me)
+* [Traffic Shadowing](https://www.getambassador.io/reference/shadowing/)
+* [Deploying Machine Learning Models in Shadow Mode](https://christophergs.com/machine%20learning/2019/03/30/deploying-machine-learning-applications-in-shadow-mode/)
 ## Others
 
 * Git Tagging
