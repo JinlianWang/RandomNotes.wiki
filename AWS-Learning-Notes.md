@@ -60,3 +60,8 @@
 * [DynamoDB Developer Guide](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide)
 * [Amazon DynamoDB Accelerator (DAX): A Read-Through/Write-Through Cache for DynamoDB](https://aws.amazon.com/blogs/database/amazon-dynamodb-accelerator-dax-a-read-throughwrite-through-cache-for-dynamodb/)
 * [Data modeling with DynamoDB](https://brewing.codes/posts/dynamo-data-modeling/)
+
+
+## Kinesis
+
+* [Load CDC data from relational databases to Amazon Kinesis using Database Migration Service](https://aws.amazon.com/blogs/database/load-cdc-data-from-relational-databases-to-amazon-kinesis-using-database-migration-service/)
