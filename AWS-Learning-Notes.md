@@ -50,6 +50,7 @@
 * [Serverless Pitfalls: Issues With Running a Startup on AWS Lambda](https://medium.com/@emaildelivery/serverless-pitfalls-issues-you-may-encounter-running-a-start-up-on-aws-lambda-f242b404f41c)]
 * [Automatically update instances in an Amazon ECS cluster using the AMI ID parameter](https://aws.amazon.com/blogs/compute/automatically-update-instances-in-an-amazon-ecs-cluster-using-the-ami-id-parameter/)
 * [AWS LAMBDA USE CASES: 10 REASONS DEVS SHOULD USE LAMDAS](https://www.scalyr.com/blog/aws-lambda-use-cases/)
+* [How to Use MongoDB Connection Pooling on AWS Lambda](https://scalegrid.io/blog/how-to-use-mongodb-connection-pooling-on-aws-lambda/) Even it is a connection pooling for MongoDB, the solution is applicable to other connection like API Gateway. And it is great to see a graph showing the improvement with some real data. 
 
 
 ## DynamoDB
