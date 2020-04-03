@@ -23,3 +23,4 @@
 * [Amazon S3 Log Ingestion](https://www.loggly.com/docs/s3-ingestion-auto/) Like the idea of how to moving files through the help of SQS for more robustness. 
 * [Splunk App for AWS](https://splunkbase.splunk.com/app/1274/#/details) How to use Splunk pre-built dashboards to analyze your AWS services and infrastructures. 
 * [Best Architecture for an MVP: Monolith, SOA, Microservices, or Serverless?](https://rubygarage.org/blog/monolith-soa-microservices-serverless)
+* [The Complete Guide to Becoming a Software Architect](https://www.udemy.com/course/the-complete-guide-to-becoming-a-software-architect/)
