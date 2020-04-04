@@ -65,3 +65,4 @@
 ## Kinesis
 
 * [Load CDC data from relational databases to Amazon Kinesis using Database Migration Service](https://aws.amazon.com/blogs/database/load-cdc-data-from-relational-databases-to-amazon-kinesis-using-database-migration-service/)
+* [A deep-dive into lessons learned using Amazon Kinesis Streams at scale](https://read.acloud.guru/deep-dive-into-aws-kinesis-at-scale-2e131ffcfa08)
