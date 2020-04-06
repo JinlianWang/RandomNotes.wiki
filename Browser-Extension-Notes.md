@@ -1,0 +1,1 @@
+* [Developing a Google Chrome Extension using Angular 4](https://www.red-gate.com/simple-talk/dotnet/software-tools/developing-google-chrome-extension-using-angular-4/) Talked about the anatomy of a Chrome browser extension and how to create one using Angular 4. [Source Code](https://github.com/jakubkaczmarek/ng-chrome-extension)
