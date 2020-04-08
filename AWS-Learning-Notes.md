@@ -52,6 +52,7 @@
 * [AWS LAMBDA USE CASES: 10 REASONS DEVS SHOULD USE LAMDAS](https://www.scalyr.com/blog/aws-lambda-use-cases/)
 * [How to Use MongoDB Connection Pooling on AWS Lambda](https://scalegrid.io/blog/how-to-use-mongodb-connection-pooling-on-aws-lambda/) Even it is a connection pooling for MongoDB, the solution is applicable to other connection like API Gateway. And it is great to see a graph showing the improvement with some real data. 
 * [AWS Sample: Processing a Kinesis Stream with Database Resources in a VPC](https://github.com/awsdocs/aws-lambda-developer-guide/tree/master/sample-apps/list-manager)
+* [AWS Lambda: Features, Limitations and A Few Practical Examples](https://www.stratoscale.com/blog/cloud/aws-lambda-features-limitations-practical-examples/)
 
 ## DynamoDB
 
