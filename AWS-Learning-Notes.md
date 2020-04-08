@@ -54,6 +54,7 @@
 * [AWS Sample: Processing a Kinesis Stream with Database Resources in a VPC](https://github.com/awsdocs/aws-lambda-developer-guide/tree/master/sample-apps/list-manager)
 * [AWS Lambda: Features, Limitations and A Few Practical Examples](https://www.stratoscale.com/blog/cloud/aws-lambda-features-limitations-practical-examples/)
 * [AWS Lambda’s Major Limitations](https://iamondemand.com/blog/aws-lambdas-major-limitations/)
+* [Change to AWS Lambda Networking Reduces Cold Start Time for VPC Customers](https://www.infoq.com/news/2019/09/aws-lambda-vpc/)
 
 ## DynamoDB
 
