@@ -55,6 +55,7 @@
 * [AWS Lambda: Features, Limitations and A Few Practical Examples](https://www.stratoscale.com/blog/cloud/aws-lambda-features-limitations-practical-examples/)
 * [AWS Lambda’s Major Limitations](https://iamondemand.com/blog/aws-lambdas-major-limitations/)
 * [Change to AWS Lambda Networking Reduces Cold Start Time for VPC Customers](https://www.infoq.com/news/2019/09/aws-lambda-vpc/)
+* [Production Ready Serverless](https://homeschool.dev/class/production-ready-serverless/?source=monkblog)
 
 ## DynamoDB
 
