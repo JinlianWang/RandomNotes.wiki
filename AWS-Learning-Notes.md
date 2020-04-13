@@ -71,5 +71,6 @@
 * [Load CDC data from relational databases to Amazon Kinesis using Database Migration Service](https://aws.amazon.com/blogs/database/load-cdc-data-from-relational-databases-to-amazon-kinesis-using-database-migration-service/)
 * [A deep-dive into lessons learned using Amazon Kinesis Streams at scale](https://read.acloud.guru/deep-dive-into-aws-kinesis-at-scale-2e131ffcfa08)
 
-## CloudWatch
+## CloudWatch/X-Ray
 * [Capturing Custom, High-Resolution Metrics from Containers Using AWS Step Functions and AWS Lambda](https://aws.amazon.com/blogs/compute/capturing-custom-high-resolution-metrics-from-containers-using-aws-step-functions-and-aws-lambda/) How to use a serverless architecture (Step + Lambda) to publish multiple cloudwatch custom metric every 5 second. 
+* [aws x-ray and lambda : the good, the bad and the ugly](https://theburningmonk.com/2017/06/aws-x-ray-and-lambda-the-good-the-bad-and-the-ugly/)
