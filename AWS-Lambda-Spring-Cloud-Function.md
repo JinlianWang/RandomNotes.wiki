@@ -1,0 +1,2 @@
+* [Java AWS Lambda using Spring Cloud Function](https://www.javacodemonk.com/java-aws-lambda-using-spring-cloud-function-7fa84cf6)
+* [Serverless Functions with Spring Cloud Function](https://www.baeldung.com/spring-cloud-function)
