@@ -1,2 +1,3 @@
 * [Java AWS Lambda using Spring Cloud Function](https://www.javacodemonk.com/java-aws-lambda-using-spring-cloud-function-7fa84cf6) A great initial start on Lambda for Spring Cloud Function - to follow to deploy to AWS. Refer to [Serverless Functions with Spring Cloud Function](https://www.baeldung.com/spring-cloud-function) for local curl command to test it out locally. 
 * [Documentation: Spring Cloud Function](https://cloud.spring.io/spring-cloud-static/spring-cloud-function/1.0.0.RELEASE/single/spring-cloud-function.html) Formal documentation on spring cloud function. 
+* [Deploying a Spring Cloud Function on AWS Lambda Platform using Serverless Framework](https://www.linkedin.com/pulse/deploying-spring-cloud-function-aws-lambda-platform-madhu-babu/)
