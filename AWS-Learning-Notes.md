@@ -67,6 +67,7 @@
 
 ## Elasticache
 * [Caching Strategy with DynamoDB Streams, AWS Lambda and ElastiCache](https://medium.com/fernando-pereiro/caching-strategy-with-dynamodb-streams-aws-lambda-and-elasticache-2b309333cff9)
+* [Introduction to Spring Data Redis](https://www.baeldung.com/spring-data-redis-tutorial)
 
 ## Kinesis
 
