@@ -71,6 +71,10 @@ Great articles (series of 3 articles) explaining each metrics for ELB and how to
 * [Deploying Machine Learning Models in Shadow Mode](https://christophergs.com/machine%20learning/2019/03/30/deploying-machine-learning-applications-in-shadow-mode/)
 ## Others
 
+## Git
+
+* [Removing sensitive data from a repository](https://help.github.com/en/enterprise/2.19/user/github/authenticating-to-github/removing-sensitive-data-from-a-repository)
+
 * Git Tagging
 
 #Create tag
