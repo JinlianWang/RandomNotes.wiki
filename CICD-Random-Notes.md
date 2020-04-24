@@ -5,7 +5,6 @@
 * [Using AWS Application Load Balancer and Network Load Balancer with EC2 Container Service](https://medium.com/containers-on-aws/using-aws-application-load-balancer-and-network-load-balancer-with-ec2-container-service-d0cb0b1d5ae5) How ALB works differently from classic load balancer by integrating closely with ECS and Docker containerization technology, in particular, how dynamic port support is configured and deployed in ECS. 
 * [Docker on AWS: from containerization to orchestration](https://mherman.org/blog/docker-on-aws-from-containerization-to-orchestration/) How to set up ALB + ECS + Docker with a sample web application. 
 * [How do I run a spring boot executable jar in a Production environment?](https://stackoverflow.com/questions/22886083/how-do-i-run-a-spring-boot-executable-jar-in-a-production-environment) Especially the second answer talks about how to create a docker image using Dockerfile, and run the image. When the docker image runs, it automatically starts the spring boot app through "java -jar". 
-* [Jenkins on AWS](https://docs.aws.amazon.com/aws-technical-content/latest/jenkins-on-aws/jenkins-on-aws.html) Great resource on how to set up Jenkins on AWS (it has some AMI designed for it), and couple reference architecture to use Jenkins to perform CICD for ECS/Docker-based microservices and AWS lambda functions. 
 * [Update your ECS container instances with no downtime](https://blog.osones.com/en/update-your-ecs-container-instances-with-no-downtime.html)
 * [Getting Started — Docker on Mac Os X](https://medium.com/allenhwkim/getting-started-docker-on-mac-os-x-72c64670464a)
 * [Project Moonshot - Our Path to Continuous Delivery](https://medium.com/social-tables-tech/project-moonshot-our-path-to-continuous-delivery-d892af9b4141) What it takes to go to continuous delivery - branching, testing, definition of done, and canary release. 
@@ -19,9 +18,6 @@
 * [Setup a Container Cluster on AWS with Terraform Part 2-Provision a CLUSTER](http://blog.shippable.com/setup-a-container-cluster-on-aws-with-terraform-part-2-provision-a-cluster)
 * [Infrastructure as code: running microservices on AWS using Docker, Terraform, and ECS](https://www.ybrikman.com/writing/2016/03/31/infrastructure-as-code-microservices-aws-docker-terraform-ecs/)
 * [Intro to deployment strategies: blue-green, canary, and more](https://dev.to/mostlyjason/intro-to-deployment-strategies-blue-green-canary-and-more-3a3)
-* [Jenkins User Documentation Home](https://jenkins.io/doc/)
-* [CI/CD Pipeline with Jenkins on AWS](https://medium.com/faun/ci-cd-pipeline-with-jenkins-and-aws-s3-c08a3656d381)
-* [jenkinsci/pipeline-aws-plugin](https://github.com/jenkinsci/pipeline-aws-plugin)
 * [CloudBees Core on modern cloud platforms administration guide](https://go.cloudbees.com/docs/cloudbees-core/cloud-admin-guide/reference/aws-cli/#aws-using-the-cli-in-workflow)
 * [How-to guide to writing a javaagent](https://jrebel.com/rebellabs/how-to-inspect-classes-in-your-jvm/)
 * [Building a Multi-region Serverless Application with Amazon API Gateway and AWS Lambda](https://aws.amazon.com/blogs/compute/building-a-multi-region-serverless-application-with-amazon-api-gateway-and-aws-lambda/)
@@ -36,7 +32,6 @@
 * [Splunk regex tutorial | field extraction using regex](https://www.learnsplunk.com/splunk-regex-tutorial.html)
 * [How to use rex command to extract fields in Splunk?](http://karunsubramanian.com/splunk/how-to-use-rex-command-to-extract-fields-in-splunk/)
 * [Manage Your Docker Builds with JFROG CLI in 5 Easy Steps!](https://jfrog.com/blog/manage-your-docker-builds-with-jfrog-cli-in-5-easy-steps/)
-* [Limitations of Credentials Masking](https://jenkins.io/blog/2019/02/21/credentials-masking/) How to workaround masking and how to avoid that. 
 * [Git Tip of the Week: Tags](http://alblue.bandlem.com/2011/04/git-tip-of-week-tags.html)
 * [How To Remove Docker Images, Containers, and Volumes](https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes)
 * [Top ELB health and performance metrics](https://www.datadoghq.com/blog/top-elb-health-and-performance-metrics/)
@@ -45,14 +40,19 @@ Great articles (series of 3 articles) explaining each metrics for ELB and how to
 * [Deploy and Secure an Internet Facing Application with the Barracuda Web Application Firewall in Amazon Web Services](https://campus.barracuda.com/product/webapplicationfirewall/doc/70586316/deploy-and-secure-an-internet-facing-application-with-the-barracuda-web-application-firewall-in-amazon-web-services/)
 * [Increment versions with the Maven Build Helper and the Versions Plugin](https://blog.codecentric.de/en/2015/04/increment-versions-maven-build-helper-versions-plugin/) Great and simple way to increase the version. 
 * [Understanding Maven Version Numbers](https://docs.oracle.com/middleware/1212/core/MAVEN/maven_version.htm)
-* [Jenkins.io: Using a Jenkinsfile](https://jenkins.io/doc/book/pipeline/jenkinsfile/)
-* [Accessing and dumping Jenkins credentials](https://codurance.com/2019/05/30/accessing-and-dumping-jenkins-credentials/)
 * [Introducing Application Load Balancer – Unlocking and Optimizing Architectures](https://aws.amazon.com/blogs/devops/introducing-application-load-balancer-unlocking-and-optimizing-architectures/)
 * [Continuous Integration / Continuous Delivery on AWS](https://blog.symphonia.io/continuous-integration-continuous-delivery-on-aws-9b0d9cfe2f76)
 * [How do I trigger rolling updates when there are no changes to the launch configuration in AWS CloudFormation?](https://aws.amazon.com/premiumsupport/knowledge-center/cloudformation-rolling-updates-launch/) This article talks about how to trigger rolling update using traditional ELB+EC2+ASG. 
 *[AWS CloudFormation: AutoScalingGroup immutable style deployments](https://bigm-and-pie.com/blog/autoscalinggroup-autoscalingreplacingupdate-vs-autoscalingrollingupdate/) Talked about the difference between AutoScalingRollingUpdate(replacing the older version by rolling out newer version using the same ASG though with a newer version of launch configuration) and AutoScalingReplacingUpdate(replacing the older version through a new ASG attached to the same load balancer). 
 
 ## Jenkins
+* [Jenkins on AWS](https://docs.aws.amazon.com/aws-technical-content/latest/jenkins-on-aws/jenkins-on-aws.html) Great resource on how to set up Jenkins on AWS (it has some AMI designed for it), and couple reference architecture to use Jenkins to perform CICD for ECS/Docker-based microservices and AWS lambda functions. 
+* [Jenkins.io: Using a Jenkinsfile](https://jenkins.io/doc/book/pipeline/jenkinsfile/)
+* [Accessing and dumping Jenkins credentials](https://codurance.com/2019/05/30/accessing-and-dumping-jenkins-credentials/)
+* [Jenkins User Documentation Home](https://jenkins.io/doc/)
+* [CI/CD Pipeline with Jenkins on AWS](https://medium.com/faun/ci-cd-pipeline-with-jenkins-and-aws-s3-c08a3656d381)
+* [jenkinsci/pipeline-aws-plugin](https://github.com/jenkinsci/pipeline-aws-plugin)
+* [Limitations of Credentials Masking](https://jenkins.io/blog/2019/02/21/credentials-masking/) How to workaround masking and how to avoid that. 
 * [Jenkins workflow environment variables causing a failure](https://stackoverflow.com/questions/34013854/jenkins-workflow-environment-variables-causing-a-failure)
 
 ## AMI Refresh
