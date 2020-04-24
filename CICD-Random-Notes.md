@@ -52,6 +52,8 @@ Great articles (series of 3 articles) explaining each metrics for ELB and how to
 * [How do I trigger rolling updates when there are no changes to the launch configuration in AWS CloudFormation?](https://aws.amazon.com/premiumsupport/knowledge-center/cloudformation-rolling-updates-launch/) This article talks about how to trigger rolling update using traditional ELB+EC2+ASG. 
 *[AWS CloudFormation: AutoScalingGroup immutable style deployments](https://bigm-and-pie.com/blog/autoscalinggroup-autoscalingreplacingupdate-vs-autoscalingrollingupdate/) Talked about the difference between AutoScalingRollingUpdate(replacing the older version by rolling out newer version using the same ASG though with a newer version of launch configuration) and AutoScalingReplacingUpdate(replacing the older version through a new ASG attached to the same load balancer). 
 
+## Jenkins
+* [Jenkins workflow environment variables causing a failure](https://stackoverflow.com/questions/34013854/jenkins-workflow-environment-variables-causing-a-failure)
 
 ## AMI Refresh
 
