@@ -77,6 +77,9 @@
 ## Cloudfront
 * [How to Accelerate Your WordPress Site with Amazon CloudFront](https://aws.amazon.com/blogs/startups/how-to-accelerate-your-wordpress-site-with-amazon-cloudfront/)
 
+## Load Balancer
+* [Clients cannot connect to an Internet-facing load balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-troubleshooting.html#client-cannot-connect)
+
 ## CloudWatch/X-Ray
 * [Capturing Custom, High-Resolution Metrics from Containers Using AWS Step Functions and AWS Lambda](https://aws.amazon.com/blogs/compute/capturing-custom-high-resolution-metrics-from-containers-using-aws-step-functions-and-aws-lambda/) How to use a serverless architecture (Step + Lambda) to publish multiple cloudwatch custom metric every 5 second. 
 * [aws x-ray and lambda : the good, the bad and the ugly](https://theburningmonk.com/2017/06/aws-x-ray-and-lambda-the-good-the-bad-and-the-ugly/)
