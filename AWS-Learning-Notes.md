@@ -56,6 +56,7 @@
 * [AWS Lambda’s Major Limitations](https://iamondemand.com/blog/aws-lambdas-major-limitations/)
 * [Change to AWS Lambda Networking Reduces Cold Start Time for VPC Customers](https://www.infoq.com/news/2019/09/aws-lambda-vpc/)
 * [Production Ready Serverless](https://homeschool.dev/class/production-ready-serverless/?source=monkblog)
+* [AWS Toolkit for IntelliJ – Now generally available](https://aws.amazon.com/blogs/developer/aws-toolkit-for-intellij-now-generally-available/)
 
 ## DynamoDB
 
