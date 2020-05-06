@@ -67,10 +67,12 @@
 * [DynamoDB Developer Guide](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide)
 * [Amazon DynamoDB Accelerator (DAX): A Read-Through/Write-Through Cache for DynamoDB](https://aws.amazon.com/blogs/database/amazon-dynamodb-accelerator-dax-a-read-throughwrite-through-cache-for-dynamodb/)
 * [Data modeling with DynamoDB](https://brewing.codes/posts/dynamo-data-modeling/)
+* [How to Set Up a Local DynamoDB in a Docker Container](https://medium.com/better-programming/how-to-set-up-a-local-dynamodb-in-a-docker-container-and-perform-the-basic-putitem-getitem-38958237b968)
 
 ## Elasticache
 * [Caching Strategy with DynamoDB Streams, AWS Lambda and ElastiCache](https://medium.com/fernando-pereiro/caching-strategy-with-dynamodb-streams-aws-lambda-and-elasticache-2b309333cff9)
 * [Introduction to Spring Data Redis](https://www.baeldung.com/spring-data-redis-tutorial)
+* [Configure and Run a Docker Container for Redis and Use it for Python](https://medium.com/better-programming/dockerizing-and-pythonizing-redis-41b1340979de)
 
 ## Kinesis
 
@@ -80,6 +82,7 @@
 ## Cloudfront
 * [How to Accelerate Your WordPress Site with Amazon CloudFront](https://aws.amazon.com/blogs/startups/how-to-accelerate-your-wordpress-site-with-amazon-cloudfront/)
 * [HTTP Caching](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/http-caching)
+
 
 ## Load Balancer
 * [Clients cannot connect to an Internet-facing load balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-troubleshooting.html#client-cannot-connect)
