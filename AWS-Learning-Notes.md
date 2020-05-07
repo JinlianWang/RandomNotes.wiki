@@ -88,6 +88,7 @@
 * [Clients cannot connect to an Internet-facing load balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-troubleshooting.html#client-cannot-connect)
 * [How do I connect a public-facing load balancer to EC2 instances that have private IP addresses?](https://aws.amazon.com/premiumsupport/knowledge-center/public-load-balancer-private-ec2/)
 
-## CloudWatch/X-Ray
+## CloudWatch/EventBridge/X-Ray
 * [Capturing Custom, High-Resolution Metrics from Containers Using AWS Step Functions and AWS Lambda](https://aws.amazon.com/blogs/compute/capturing-custom-high-resolution-metrics-from-containers-using-aws-step-functions-and-aws-lambda/) How to use a serverless architecture (Step + Lambda) to publish multiple cloudwatch custom metric every 5 second. 
 * [aws x-ray and lambda : the good, the bad and the ugly](https://theburningmonk.com/2017/06/aws-x-ray-and-lambda-the-good-the-bad-and-the-ugly/)
+* [EVENTBRIDGE VS CLOUDWATCH EVENTS, KINESIS AND SNS](https://lumigo.io/blog/eventbridge-vs-cloudwatch-events-kinesis-and-sns/)
