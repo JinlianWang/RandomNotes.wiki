@@ -25,3 +25,4 @@
 * [Best Architecture for an MVP: Monolith, SOA, Microservices, or Serverless?](https://rubygarage.org/blog/monolith-soa-microservices-serverless)
 * [Udemy: The Complete Guide to Becoming a Software Architect](https://www.udemy.com/course/the-complete-guide-to-becoming-a-software-architect/)
 * [Object Oriented Programming vs. Functional Programming](https://www.codenewbie.org/blogs/object-oriented-programming-vs-functional-programming)
+* [List of AWS Icons](https://www.edrawsoft.com/symbols/aws-icons.html)
