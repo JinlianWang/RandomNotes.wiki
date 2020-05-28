@@ -1,6 +1,7 @@
 ### References
 * [MASTERCLASS: SECURE YOUR WEBSITE WITH SSL ENCRYPTION](https://www.linuxvoice.com/masterclass-secure-your-website-with-ssl-encryption/)
 * [SSL in Dot NET – Volume 1 – Hypothesis](https://resources.infosecinstitute.com/ssl-dot-net-volume-1-hypothesis/)
+* [SSL Checker: knows your cert](https://www.sslshopper.com/ssl-checker.html)
 * [Certificate and Public Key Pinning](https://www.owasp.org/index.php/Certificate_and_Public_Key_Pinning)
 * [Security with HTTPS and SSL](https://developer.android.com/training/articles/security-ssl.html#Pinning) 
 * [TrustKit-Android Git Repo](https://github.com/datatheorem/TrustKit-Android)
