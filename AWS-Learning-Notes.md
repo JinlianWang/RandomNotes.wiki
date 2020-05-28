@@ -62,6 +62,7 @@
 * [PROVISIONED CONCURRENCY - THE END OF COLD STARTS](https://lumigo.io/blog/provisioned-concurrency-the-end-of-cold-starts/)
 * [New for AWS Lambda – Predictable start-up times with Provisioned Concurrency](https://aws.amazon.com/blogs/compute/new-for-aws-lambda-predictable-start-up-times-with-provisioned-concurrency/)
 * [10 AWS Lambda Use Cases to Start Your Serverless Journey](https://www.simform.com/serverless-examples-aws-lambda-use-cases/)
+* [aws-serverless-workshops](https://github.com/aws-samples/aws-serverless-workshops) Code and walkthrough labs to set up serverless applications for Wild Rydes workshops http://wildrydes.com
 
 ## DynamoDB
 
