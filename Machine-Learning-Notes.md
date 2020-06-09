@@ -4,7 +4,7 @@
 
 ## Natural Language Processing
 
-* [Text Summarization using NLTK: TF-IDF Algorithm](https://towardsdatascience.com/text-summarization-using-tf-idf-e64a0644ace3#:~:text=Term%20frequency%20is%20how%20common,or%20rare%20a%20word%20is.&text=Example%2C,5%20%2F%20100)%20%3D%200.05.)
+* [Text Summarization using NLTK: TF-IDF Algorithm](https://towardsdatascience.com/text-summarization-using-tf-idf-e64a0644ace3)
 
 
 ## Machine Learning/Keras - General
