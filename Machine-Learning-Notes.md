@@ -1,6 +1,11 @@
 ## General Concepts
 
-[Precision, Recall & Accuracy](https://medium.com/@shivangisareen/precision-recall-accuracy-6a214187f059) Spam detection, precision makes sense, while fraud detection and sick patient detection, recall makes sense.  
+* [Precision, Recall & Accuracy](https://medium.com/@shivangisareen/precision-recall-accuracy-6a214187f059) Spam detection, precision makes sense, while fraud detection and sick patient detection, recall makes sense.  
+
+## Natural Language Processing
+
+* [Text Summarization using NLTK: TF-IDF Algorithm](https://towardsdatascience.com/text-summarization-using-tf-idf-e64a0644ace3#:~:text=Term%20frequency%20is%20how%20common,or%20rare%20a%20word%20is.&text=Example%2C,5%20%2F%20100)%20%3D%200.05.)
+
 
 ## Machine Learning/Keras - General
 * [Book: Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/)
