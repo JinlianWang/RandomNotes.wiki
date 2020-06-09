@@ -1,3 +1,7 @@
+## General Concepts
+
+[Precision, Recall & Accuracy](https://medium.com/@shivangisareen/precision-recall-accuracy-6a214187f059) Spam detection, precision makes sense, while fraud detection and sick patient detection, recall makes sense.  
+
 ## Machine Learning/Keras - General
 * [Book: Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/)
 * [Conda Managing environments](https://conda.io/docs/user-guide/tasks/manage-environments.html#creating-an-environment-with-commands)
