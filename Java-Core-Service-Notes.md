@@ -1,3 +1,4 @@
+* [A new concurrency model in Java](https://medium.com/@theboreddev/a-new-concurrency-model-in-java-975d597dd5e4) CompletableFuture in Java and its related function interfaces. 
 * [Differences between dependencyManagement and dependencies in Maven
 ](https://stackoverflow.com/questions/2619598/differences-between-dependencymanagement-and-dependencies-in-maven)
 * [Maven – Parent and Child POM Example](https://howtodoinjava.com/maven/maven-parent-child-pom-example/)
