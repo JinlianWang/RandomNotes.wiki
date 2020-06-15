@@ -63,6 +63,7 @@
 * [New for AWS Lambda – Predictable start-up times with Provisioned Concurrency](https://aws.amazon.com/blogs/compute/new-for-aws-lambda-predictable-start-up-times-with-provisioned-concurrency/)
 * [10 AWS Lambda Use Cases to Start Your Serverless Journey](https://www.simform.com/serverless-examples-aws-lambda-use-cases/)
 * [aws-serverless-workshops](https://github.com/aws-samples/aws-serverless-workshops) Code and walkthrough labs to set up serverless applications for Wild Rydes workshops http://wildrydes.com
+* [Using AWS Gateway API, can I access the cookies?](https://stackoverflow.com/questions/35572887/using-aws-gateway-api-can-i-access-the-cookies) Node.js example of accessing and creating of Cookies in aws lambda function. 
 
 ## DynamoDB
 
