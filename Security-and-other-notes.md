@@ -1,3 +1,8 @@
+### oAuth
+* [3-Legged OAuth flow step by step](https://developer.orange.com/tech_guide/3-legged-oauth/)
+* [Authorization Code Flow (3-legged OAuth) with LinkedIn](https://docs.microsoft.com/en-us/linkedin/shared/authentication/authorization-code-flow)
+
+
 ### References
 * [MASTERCLASS: SECURE YOUR WEBSITE WITH SSL ENCRYPTION](https://www.linuxvoice.com/masterclass-secure-your-website-with-ssl-encryption/)
 * [SSL in Dot NET – Volume 1 – Hypothesis](https://resources.infosecinstitute.com/ssl-dot-net-volume-1-hypothesis/)
