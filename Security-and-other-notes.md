@@ -3,6 +3,7 @@
 * [Authorization Code Flow (3-legged OAuth) with LinkedIn](https://docs.microsoft.com/en-us/linkedin/shared/authentication/authorization-code-flow)
 * [Client Credential Flow (2-legged OAuth) with LinkedIn](https://docs.microsoft.com/en-us/linkedin/shared/authentication/client-credentials-flow?context=linkedin/context)
 * [oAuth 2.0 Grant Types](https://docs.pivotal.io/p-identity/1-10/grant-types.html)
+* [OAuth 2.0 Single Sign On Authentication in Chrome Extension](https://medium.com/tech-buddy/oauth-2-0-single-sign-on-authentication-in-chrome-extension-8f3f3ffd89c7)
 
 
 ### References
