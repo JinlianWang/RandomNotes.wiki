@@ -2,6 +2,7 @@
 * [3-Legged OAuth flow step by step](https://developer.orange.com/tech_guide/3-legged-oauth/)
 * [Authorization Code Flow (3-legged OAuth) with LinkedIn](https://docs.microsoft.com/en-us/linkedin/shared/authentication/authorization-code-flow)
 * [Client Credential Flow (2-legged OAuth) with LinkedIn](https://docs.microsoft.com/en-us/linkedin/shared/authentication/client-credentials-flow?context=linkedin/context)
+* [oAuth 2.0 Grant Types](https://docs.pivotal.io/p-identity/1-10/grant-types.html)
 
 
 ### References
