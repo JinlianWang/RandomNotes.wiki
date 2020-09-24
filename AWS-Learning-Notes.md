@@ -90,6 +90,7 @@
 * [Load CDC data from relational databases to Amazon Kinesis using Database Migration Service](https://aws.amazon.com/blogs/database/load-cdc-data-from-relational-databases-to-amazon-kinesis-using-database-migration-service/)
 * [A deep-dive into lessons learned using Amazon Kinesis Streams at scale](https://read.acloud.guru/deep-dive-into-aws-kinesis-at-scale-2e131ffcfa08)
 * [aws-serverless-workshops](https://github.com/aws-samples/aws-serverless-workshops) Code and walkthrough labs to set up serverless applications for Wild Rydes workshops http://wildrydes.com
+* [Real-Time IoT Device Monitoring with Kinesis Data Analytics](https://aws.amazon.com/solutions/implementations/real-time-iot-device-monitoring-with-kinesis/)
 
 ## Cloudfront
 * [How to Accelerate Your WordPress Site with Amazon CloudFront](https://aws.amazon.com/blogs/startups/how-to-accelerate-your-wordpress-site-with-amazon-cloudfront/)
