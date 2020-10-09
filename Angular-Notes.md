@@ -34,6 +34,10 @@
 * [OAuth 2.0 Single Sign On Authentication in Chrome Extension](https://medium.com/tech-buddy/oauth-2-0-single-sign-on-authentication-in-chrome-extension-8f3f3ffd89c7)
 * [User Authentication: Non-Google account authentication](https://developer.chrome.com/apps/app_identity#non)
 
+## Javascript
+
+* [HTML5 Drag and Drop anywhere on the screen](https://stackoverflow.com/questions/6230834/html5-drag-and-drop-anywhere-on-the-screen)
+
 ## CSS/Angular
 
 * [Angular ngClass and ngStyle: The Complete Guide](https://blog.angular-university.io/angular-ngclass-ngstyle/)
