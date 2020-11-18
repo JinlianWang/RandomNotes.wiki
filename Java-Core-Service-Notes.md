@@ -7,7 +7,7 @@
 * [Java System Properties](https://howtodoinjava.com/java/basics/java-system-properties/)
 * [Sprintboot Externalized Configuration](https://docs.spring.io/spring-boot/docs/1.0.1.RELEASE/reference/html/boot-features-external-config.html)
 * [Gson – How to parse JSON](https://mkyong.com/java/how-to-parse-json-with-gson/)
-
+* [How to Do In Java - tutorials](https://howtodoinjava.com/)
 
 
 
