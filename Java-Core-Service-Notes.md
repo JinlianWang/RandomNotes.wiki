@@ -1,3 +1,4 @@
+* [Java Tutorials](https://howtodoinjava.com/)
 * [A new concurrency model in Java](https://medium.com/@theboreddev/a-new-concurrency-model-in-java-975d597dd5e4) CompletableFuture in Java and its related function interfaces. 
 * [js-cookie/java-cookie](https://github.com/js-cookie/java-cookie)
 * [Differences between dependencyManagement and dependencies in Maven
