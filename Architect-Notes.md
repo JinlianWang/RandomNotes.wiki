@@ -27,3 +27,7 @@
 * [Udemy: The Complete Guide to Becoming a Software Architect](https://www.udemy.com/course/the-complete-guide-to-becoming-a-software-architect/)
 * [Object Oriented Programming vs. Functional Programming](https://www.codenewbie.org/blogs/object-oriented-programming-vs-functional-programming)
 * [List of AWS Icons](https://www.edrawsoft.com/symbols/aws-icons.html)
+
+## Systems Integration
+* [Principles for microservices integration](https://headspring.com/2018/08/24/principles-for-microservices-integration/)
+* [How integration patterns impact your microservices architecture](https://headspring.com/2018/11/14/integration-patterns-microservices-architecture/)
