@@ -138,6 +138,10 @@ public class MQMessageListener implements MessageListener, Serializable {
 * [Building Microservices: Using an API Gateway Part 2](https://dzone.com/articles/building-microservices-using-an-api-gateway-part-2)
 * [Comparing API Gateway Performances: NGINX vs. ZUUL vs. Spring Cloud Gateway vs. Linkerd](https://engineering.opsgenie.com/comparing-api-gateway-performances-nginx-vs-zuul-vs-spring-cloud-gateway-vs-linkerd-b2cc59c65369)
 
+### Postman 
+
+* [Authorizing requests](https://learning.postman.com/docs/sending-requests/authorization/) 
+
 ### Other Useful Articles
 * [Disable Spring Boot Production Ready Services](https://dzone.com/articles/disable-spring-boot-production)
 * [Eureka at a glance](https://github.com/Netflix/eureka/wiki/Eureka-at-a-glance)
