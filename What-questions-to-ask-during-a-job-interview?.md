@@ -18,3 +18,5 @@
 
 * What are the most important characteristics you are looking for toward a SA, from a sale manager's perspective? 
 
+* How often do we work with peer SAs? In what scenarios? 
+
