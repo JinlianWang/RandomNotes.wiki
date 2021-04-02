@@ -1,3 +1,6 @@
+I am a leaner, builder and innovator who has spent the last 17 years to architect and develop great softwares. I am lucky to work with multiple talented engineering groups across various software disciplines including mobile, web, serverless, microservice, cloud, DevOps, architecture, security, big data, and machine learning, and have accrued lots of experience in many aspects. I am hoping to bring what I have learned to help others in particular our clients to create software applications in the cloud as a solution architect. 
+
+
 * What do you like most about this job? 
 
 * What is the most challenging part about this job? 
