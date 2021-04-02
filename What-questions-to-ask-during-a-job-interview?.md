@@ -1,4 +1,4 @@
-I am a leaner, builder and innovator who has spent the last 17 years to architect and develop great softwares. I am lucky to work with multiple talented engineering groups across various software disciplines ranging from mobile to web, from front end, backend and database design, and have accrued lots of experience in many aspects and accrued lots of experiences.  I am hoping to bring these experiences to help others in particular our clients to create software applications natively in the cloud as a solution architect. 
+I am a leaner, builder and innovator who has spent the last 17 years to architect and develop great softwares. I am lucky to work with multiple talented engineering groups across various software disciplines ranging from web to mobile, from front end, backend and database design, and have accrued lots of experience in many aspects and accrued lots of experiences.  I am hoping to bring these experiences to help others in particular our clients to create software applications natively in the cloud as a solution architect. 
 
 
 * What do you like most about this job? 
