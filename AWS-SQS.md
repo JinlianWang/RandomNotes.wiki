@@ -1,0 +1,5 @@
+* [Tutorial: Using AWS Lambda with Amazon Simple Queue Service](https://docs.aws.amazon.com/lambda/latest/dg/with-sqs-example.html) 
+* [awsdocs/aws-doc-sdk-examples: Send Messages](https://docs.aws.amazon.com/code-samples/latest/catalog/code-catalog-javav2-example_code-sqs.html)
+* [Java (SDK V2) Code Samples for Amazon Simple Queue Service](https://github.com/awsdocs/aws-doc-sdk-examples/blob/master/javav2/example_code/sqs/src/main/java/com/example/sqs/SendMessages.java)
+* [Available CloudWatch metrics for Amazon SQS](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-available-cloudwatch-metrics.html)
+* [Scaling based on Amazon SQS](https://docs.aws.amazon.com/autoscaling/ec2/userguide/as-using-sqs-queue.html)
