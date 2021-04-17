@@ -32,6 +32,10 @@
 * [Principles for microservices integration](https://headspring.com/2018/08/24/principles-for-microservices-integration/)
 * [How integration patterns impact your microservices architecture](https://headspring.com/2018/11/14/integration-patterns-microservices-architecture/)
 
+## Diagrams
+
+* [What is Sequence Diagram?](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-sequence-diagram/)
+
 ## oAuth
 * [Social Login with LinkedIn API and OAuth – Live Coding – Part 1](https://api-university.com/blog/api-usage/social-login-with-linkedin-part-1/)
 * [Social Login with LinkedIn API and OAuth – Live Coding – Part 2](https://api-university.com/blog/api-usage/social-login-with-linkedin-part-2/)
