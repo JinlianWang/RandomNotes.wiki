@@ -28,6 +28,10 @@
 * [Object Oriented Programming vs. Functional Programming](https://www.codenewbie.org/blogs/object-oriented-programming-vs-functional-programming)
 * [List of AWS Icons](https://www.edrawsoft.com/symbols/aws-icons.html)
 
+## MicroServices vs Monolithic
+
+* [Microservices vs Monolith: which architecture is the best choice for your business?](https://www.n-ix.com/microservices-vs-monolith-which-architecture-best-choice-your-business/#:~:text=While%20a%20monolithic%20application%20is,as%20perform%20the%20specific%20functions.) 
+
 ## Systems Integration
 * [Principles for microservices integration](https://headspring.com/2018/08/24/principles-for-microservices-integration/)
 * [How integration patterns impact your microservices architecture](https://headspring.com/2018/11/14/integration-patterns-microservices-architecture/)
