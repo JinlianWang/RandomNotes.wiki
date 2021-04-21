@@ -44,3 +44,7 @@
 * [Social Login with LinkedIn API and OAuth – Live Coding – Part 1](https://api-university.com/blog/api-usage/social-login-with-linkedin-part-1/)
 * [Social Login with LinkedIn API and OAuth – Live Coding – Part 2](https://api-university.com/blog/api-usage/social-login-with-linkedin-part-2/)
 * [Social Login with LinkedIn API and OAuth – Live Coding – Part 3](https://api-university.com/blog/api-usage/social-login-with-linkedin-part-3/)
+
+## Design
+
+* [Prototyping vs. Production Development: How to Avoid Creating a Monster](https://www.olioapps.com/blog/prototype-vs-production/)
