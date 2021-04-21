@@ -50,3 +50,4 @@
 * [What is SDLC? Phases of Software Development, Models, & Best Practices](https://phoenixnap.com/blog/software-development-life-cycle)
 * [Prototyping vs. Production Development: How to Avoid Creating a Monster](https://www.olioapps.com/blog/prototype-vs-production/)
 * [5 Stages in the Design Thinking Process](https://www.interaction-design.org/literature/article/5-stages-in-the-design-thinking-process)
+* [Shift Left Testing: What, Why & How To Shift Left](https://www.bmc.com/blogs/what-is-shift-left-shift-left-testing-explained/)
