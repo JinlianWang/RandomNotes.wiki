@@ -51,3 +51,5 @@
 * [Prototyping vs. Production Development: How to Avoid Creating a Monster](https://www.olioapps.com/blog/prototype-vs-production/)
 * [5 Stages in the Design Thinking Process](https://www.interaction-design.org/literature/article/5-stages-in-the-design-thinking-process)
 * [Shift Left Testing: What, Why & How To Shift Left](https://www.bmc.com/blogs/what-is-shift-left-shift-left-testing-explained/)
+* [The Shift Left Principle and DevOps](https://dzone.com/articles/the-shift-left-principle-and-devops-1)
+* [Shift left thinking applied to the full software delivery cycle](https://blog.jdriven.com/2018/10/devops-shift-left-paradigm/)
