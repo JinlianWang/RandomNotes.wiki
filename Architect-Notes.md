@@ -55,3 +55,4 @@
 * [Shift left thinking applied to the full software delivery cycle](https://blog.jdriven.com/2018/10/devops-shift-left-paradigm/)
 * [WHAT IS RAPID PROTOTYPING AND WHY IS IT USED IN DEVELOPMENT?](https://devsquad.com/blog/what-is-rapid-prototyping-and-why-is-it-used-in-development/)
 * [Rapid Prototyping practices for Software Engineering teams](https://medium.com/innovation-machine/innovation-at-pace-rapid-prototyping-practices-for-software-engineering-teams-442929fdd5ea)
+* [Wireframe, Mockup, Prototype: What is What?](https://uxplanet.org/wireframe-mockup-prototype-what-is-what-8cf2966e5a8b)
