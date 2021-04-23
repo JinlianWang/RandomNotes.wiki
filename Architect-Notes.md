@@ -53,3 +53,4 @@
 * [Shift Left Testing: What, Why & How To Shift Left](https://www.bmc.com/blogs/what-is-shift-left-shift-left-testing-explained/)
 * [The Shift Left Principle and DevOps](https://dzone.com/articles/the-shift-left-principle-and-devops-1)
 * [Shift left thinking applied to the full software delivery cycle](https://blog.jdriven.com/2018/10/devops-shift-left-paradigm/)
+* [WHAT IS RAPID PROTOTYPING AND WHY IS IT USED IN DEVELOPMENT?](https://devsquad.com/blog/what-is-rapid-prototyping-and-why-is-it-used-in-development/)
