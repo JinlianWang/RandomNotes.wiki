@@ -1,5 +1,6 @@
 ## Serverless
 
+* [Serverless Land](https://serverlessland.com/)
 * [aws-samples/aws-serverless-workshops](https://github.com/aws-samples/aws-serverless-workshops)
 
 ## Cognito
