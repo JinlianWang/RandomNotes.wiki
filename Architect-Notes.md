@@ -45,6 +45,7 @@
 * [Social Login with LinkedIn API and OAuth – Live Coding – Part 2](https://api-university.com/blog/api-usage/social-login-with-linkedin-part-2/)
 * [Social Login with LinkedIn API and OAuth – Live Coding – Part 3](https://api-university.com/blog/api-usage/social-login-with-linkedin-part-3/)
 * [SAML Simplified](https://medium.com/@jonmbake/saml-simplified-3485feac99f)
+* [SAML V2.0 Executive Overview](https://www.oasis-open.org/committees/download.php/13525/sstc-saml-exec-overview-2.0-cd-01-2col.pdf)
 
 ## SDLC
 
