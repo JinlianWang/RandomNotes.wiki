@@ -2,6 +2,7 @@
 
 * [Serverless Land](https://serverlessland.com/)
 * [aws-samples/aws-serverless-workshops](https://github.com/aws-samples/aws-serverless-workshops)
+* [Introduction: Build a Serverless Web Application](https://aws.amazon.com/getting-started/hands-on/build-serverless-web-app-lambda-apigateway-s3-dynamodb-cognito/)
 
 ## Cognito
 
