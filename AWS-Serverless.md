@@ -7,3 +7,7 @@
 ## Cognito
 
 * [ENRICHING REQUESTS WITH AN AWS LAMBDA AUTHORIZER](https://www.kabisa.nl/tech/enriching-requests-with-an-aws-lambda-authorizer/)
+
+## Python
+
+* [How to deploy a Flask app on AWS Lambda](https://blog.apcelent.com/deploy-flask-aws-lambda.html)
