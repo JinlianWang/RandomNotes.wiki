@@ -11,3 +11,5 @@
 ## Python
 
 * [How to deploy a Flask app on AWS Lambda](https://blog.apcelent.com/deploy-flask-aws-lambda.html)
+* [Auto reloading python Flask app upon code changes](https://stackoverflow.com/questions/16344756/auto-reloading-python-flask-app-upon-code-changes)
+* [Flask QuickStart](https://flask.palletsprojects.com/en/1.1.x/quickstart/)
