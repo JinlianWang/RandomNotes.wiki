@@ -33,6 +33,7 @@
 * [Angular Authentication: Using the Http Client and Http Interceptors](https://medium.com/@ryanchenkie_40935/angular-authentication-using-the-http-client-and-http-interceptors-2f9d1540eb8)
 * [OAuth 2.0 Single Sign On Authentication in Chrome Extension](https://medium.com/tech-buddy/oauth-2-0-single-sign-on-authentication-in-chrome-extension-8f3f3ffd89c7)
 * [User Authentication: Non-Google account authentication](https://developer.chrome.com/apps/app_identity#non)
+* [3 ways to use Angular HTTP Interceptors](https://blog.briebug.com/blog/3-ways-to-use-angular-http-interceptor)
 
 ## Javascript
 
