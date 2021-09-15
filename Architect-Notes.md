@@ -27,6 +27,7 @@
 * [Udemy: The Complete Guide to Becoming a Software Architect](https://www.udemy.com/course/the-complete-guide-to-becoming-a-software-architect/)
 * [Object Oriented Programming vs. Functional Programming](https://www.codenewbie.org/blogs/object-oriented-programming-vs-functional-programming)
 * [List of AWS Icons](https://www.edrawsoft.com/symbols/aws-icons.html)
+* [IT Architecture Diagrams II – Recommended Format and Notation](https://chriseaton.wordpress.com/2008/08/01/it-architecture-diagrams-ii-recommended-format-and-notation/)
 
 ## MicroServices vs Monolithic
 
