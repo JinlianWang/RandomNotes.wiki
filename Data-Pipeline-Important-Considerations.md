@@ -4,7 +4,7 @@ Kafka and Kinesis only maintain ordering in each partition. Try to set partition
 
 * Error handling/DLQ
 
-Set up DLQ if its support is built-in, like SQS. Otherwise, catch the exception and write it to another queue or stream, like another Kafka topic. See more: https://stackoverflow.com/questions/32501985/amazon-kinesis-aws-lambda-retries. 
+Set up DLQ if its support is built-in, like SQS. Otherwise, catch the exception and write it to another queue or stream, like another Kafka topic. See more: https://stackoverflow.com/questions/32501985/amazon-kinesis-aws-lambda-retries. [Surviving poison messages in MSMQ](https://www.cogin.com/articles/SurvivingPoisonMessages.php#PoisonMessages)
 
 * Duplicates/deduplication/idempotent
 
