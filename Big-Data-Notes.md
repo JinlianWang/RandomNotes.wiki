@@ -1,3 +1,7 @@
+## Kinesis
+* [Field Notes: How to Enable Cross-Account Access for Amazon Kinesis Data Streams using Kinesis Client Library 2.x](https://aws.amazon.com/blogs/architecture/field-notes-how-to-enable-cross-account-access-for-amazon-kinesis-data-streams-using-kinesis-client-library-2-x/)
+
+## Spark
 * [Introducing Apache Spark Datasets](https://databricks.com/blog/2016/01/04/introducing-apache-spark-datasets.html). Talk about how the new Datasets would work better than previous RDD and Dataframe APIs. 
 * [Structured Streaming Programming Guide
 ](https://spark.apache.org/docs/latest/structured-streaming-programming-guide.html)
