@@ -9,6 +9,7 @@
 
 * [How SAML Authentication Works](https://auth0.com/blog/how-saml-authentication-works/)
 * [SAML Authentication XML-Signature Verification](https://docs.oracle.com/cd/E21455_01/common/tutorials/authn_saml_xml_sig.html)
+* [Part 1 : Single Sign-On (SSO) between AWS SSO and SAML Application](https://awskarthik82.medium.com/single-sign-on-sso-between-aws-sso-and-java-saml-app-36704d989ee0)
 
 ### References
 * [MASTERCLASS: SECURE YOUR WEBSITE WITH SSL ENCRYPTION](https://www.linuxvoice.com/masterclass-secure-your-website-with-ssl-encryption/)
