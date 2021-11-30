@@ -1,0 +1,1 @@
+* [Handling data in OPA policies](https://www.aserto.com/blog/handling-data-in-opa-policies)
