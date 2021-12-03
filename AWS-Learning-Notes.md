@@ -36,6 +36,7 @@
 * [Asynchronous Client: AmazonRDSAsyncClient](https://docs.aws.amazon.com/AWSJavaSDK/latest/javadoc/com/amazonaws/services/rds/AmazonRDSAsyncClient.html)
 * [Getting started with RDS Proxy](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/rds-proxy-setup.html)
 * [Use RDS Proxy with AWS Lambda and IAM authentication](https://mbio.medium.com/aws-lambda-rds-proxy-iam-authentication-538987146239)
+* [Connecting your Java AWS Lambda to an RDS database and RDS Proxy](https://medium.com/i-love-my-local-farmer-engineering-blog/connecting-your-java-aws-lambda-to-an-rds-database-and-rds-proxy-4512a3ba1c3d)
 
 
 ## Lambda 
