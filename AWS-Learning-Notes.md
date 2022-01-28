@@ -37,6 +37,7 @@
 * [Getting started with RDS Proxy](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/rds-proxy-setup.html)
 * [Use RDS Proxy with AWS Lambda and IAM authentication](https://mbio.medium.com/aws-lambda-rds-proxy-iam-authentication-538987146239)
 * [Connecting your Java AWS Lambda to an RDS database and RDS Proxy](https://medium.com/i-love-my-local-farmer-engineering-blog/connecting-your-java-aws-lambda-to-an-rds-database-and-rds-proxy-4512a3ba1c3d)
+* [Creating an RDS Proxy using Serverless Framework](https://montecha.com/blog/creating-an-rds-proxy-using-serverless-framework/)
 
 
 ## Lambda 
