@@ -4,4 +4,5 @@
 * [How to create custom group attributes in Active Directory](https://www.windowstechno.com/how-to-create-custom-attributes-in-active-directory/)
 * [Securely extend and access on-premises Active Directory domain controllers in AWS](https://aws.amazon.com/blogs/security/securely-extend-and-access-on-premises-active-directory-domain-controllers-in-aws/)
 * [Active Directory Domain Services on the AWS Cloud - Quick Start Reference Deployment](https://aws-quickstart.github.io/quickstart-microsoft-activedirectory/)
+* [How to Configure an LDAPS Endpoint for Simple AD](https://aws.amazon.com/blogs/security/how-to-configure-an-ldaps-endpoint-for-simple-ad/)
 
