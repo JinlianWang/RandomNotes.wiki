@@ -6,3 +6,6 @@
 * [Active Directory Domain Services on the AWS Cloud - Quick Start Reference Deployment](https://aws-quickstart.github.io/quickstart-microsoft-activedirectory/)
 * [How to Configure an LDAPS Endpoint for Simple AD](https://aws.amazon.com/blogs/security/how-to-configure-an-ldaps-endpoint-for-simple-ad/)
 
+## SSO
+
+* [Field Notes: Integrating Active Directory Federation Service with AWS Single Sign-On](https://aws.amazon.com/blogs/architecture/field-notes-integrating-active-directory-federation-service-with-aws-single-sign-on/)
