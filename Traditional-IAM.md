@@ -10,7 +10,14 @@
 
 * [Field Notes: Integrating Active Directory Federation Service with AWS Single Sign-On](https://aws.amazon.com/blogs/architecture/field-notes-integrating-active-directory-federation-service-with-aws-single-sign-on/)
 
+## Secrets Management
+
+* [A guide to automating HashiCorp Vault #1: Auto-unsealing](https://blog.gruntwork.io/a-guide-to-automating-hashicorp-vault-1-auto-unsealing-b219970f02c6)
+
 ## Zero Trust/General Security
 
 * [Moving the U.S. Government Toward Zero Trust Cybersecurity Principles](https://www.whitehouse.gov/wp-content/uploads/2022/01/M-22-09.pdf)
 * [Privileged Access Management: A Professional Intro to PAM](https://thycotic.com/resources/privileged-access-management/)
+
+
+
