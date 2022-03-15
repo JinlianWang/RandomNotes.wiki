@@ -10,6 +10,7 @@
 
 * [Field Notes: Integrating Active Directory Federation Service with AWS Single Sign-On](https://aws.amazon.com/blogs/architecture/field-notes-integrating-active-directory-federation-service-with-aws-single-sign-on/)
 * [Issues logging into Vault using AWS IAM auth - Assumed Role](https://groups.google.com/g/vault-tool/c/tC3Vd9UhvIA?pli=1)
+* [What is SAML and How Does it Work?](https://www.varonis.com/blog/what-is-saml)
 
 ## Secrets Management
 
