@@ -14,6 +14,9 @@
 
 ## Cognito
 
+* [ENRICHING REQUESTS WITH AN AWS LAMBDA AUTHORIZER](https://www.kabisa.nl/tech/enriching-requests-with-an-aws-lambda-authorizer/)
+
+
 ## IAM
 
 * [How to use trust policies with IAM roles](https://aws.amazon.com/blogs/security/how-to-use-trust-policies-with-iam-roles/)
