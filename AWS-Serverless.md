@@ -5,10 +5,6 @@
 * [Introduction: Build a Serverless Web Application](https://aws.amazon.com/getting-started/hands-on/build-serverless-web-app-lambda-apigateway-s3-dynamodb-cognito/)
 * [SERVERLESS LIVE EVENT CONTENT](https://amer.resources.awscloud.com/serverless-live)
 
-## Cognito
-
-* [ENRICHING REQUESTS WITH AN AWS LAMBDA AUTHORIZER](https://www.kabisa.nl/tech/enriching-requests-with-an-aws-lambda-authorizer/)
-
 ## API Gateway
 
 * [Introduction to CloudFormation for API Gateway](https://blog.jayway.com/2016/08/17/introduction-to-cloudformation-for-api-gateway/)
