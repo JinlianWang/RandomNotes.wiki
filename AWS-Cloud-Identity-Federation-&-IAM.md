@@ -17,6 +17,7 @@
 * [ENRICHING REQUESTS WITH AN AWS LAMBDA AUTHORIZER](https://www.kabisa.nl/tech/enriching-requests-with-an-aws-lambda-authorizer/)
 * [User Authentication For Web And iOS Apps With AWS Cognito (Part 1)](https://www.smashingmagazine.com/2017/08/user-authentication-web-ios-apps-aws-cognito-part-1/)
 * [User Authentication For Web And iOS Apps With AWS Cognito (Part 2)](https://www.smashingmagazine.com/2017/09/user-authentication-web-ios-apps-aws-cognito-part-2/)
+* [User authentication through authorization code grant type using AWS Cognito with sample projects](https://dev.to/jinlianwang/user-authentication-through-authorization-code-grant-type-using-aws-cognito-1f93)
 
 ## IAM
 
