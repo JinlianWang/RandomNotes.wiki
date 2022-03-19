@@ -14,6 +14,17 @@
 
 ## Cognito
 
-## Other IAM
+## IAM
 
 * [How to use trust policies with IAM roles](https://aws.amazon.com/blogs/security/how-to-use-trust-policies-with-iam-roles/)
+
+* [Video: Security groups: Deep dive](https://www.linkedin.com/learning/amazon-ec2-deep-dive/security-groups-deep-dive)
+
+* [AWS Documentation: Policy Evaluation Logic](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html)
+
+* [AWS IAM Deep Dive. Chapter 3: Credential evaluation, Principals, Conditions, Policy variables](https://medium.com/@thomas.storm/aws-iam-deep-dive-chapter-3-credential-evaluation-principals-conditions-policy-variables-89b2026918e8)
+
+* [AWS IAM Deep Dive. Chapter 4: Policy Evaluation Logic, Permission Boundaries, Identity Federation](https://medium.com/@thomas.storm/aws-iam-deep-dive-chapter-4-policy-evaluation-logic-permission-boundaries-identity-federation-5bbdcf726d74)
+* [AWS IAM Policies in a Nutshell](https://start.jcolemorrison.com/aws-iam-policies-in-a-nutshell/)
+
+* [AWS Policy Generator](https://awspolicygen.s3.amazonaws.com/policygen.html)
