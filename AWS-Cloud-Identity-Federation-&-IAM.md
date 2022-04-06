@@ -33,3 +33,7 @@
 * [AWS IAM Policies in a Nutshell](https://start.jcolemorrison.com/aws-iam-policies-in-a-nutshell/)
 
 * [AWS Policy Generator](https://awspolicygen.s3.amazonaws.com/policygen.html)
+
+## AWS Directory Services
+
+* [Migrating Microsoft Workloads to AWS](https://catalog.us-east-1.prod.workshops.aws/workshops/083bc5bf-fe21-42ea-8143-61baa40f4f2f/en-US/)
