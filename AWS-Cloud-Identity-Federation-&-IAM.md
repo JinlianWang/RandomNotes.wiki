@@ -38,3 +38,4 @@
 
 * [Migrating Microsoft Workloads to AWS](https://catalog.us-east-1.prod.workshops.aws/workshops/083bc5bf-fe21-42ea-8143-61baa40f4f2f/en-US/)
 * [Everything you wanted to know about trusts with AWS Managed Microsoft AD](https://aws.amazon.com/blogs/security/everything-you-wanted-to-know-about-trusts-with-aws-managed-microsoft-ad/)
+* [Securely extend and access on-premises Active Directory domain controllers in AWS](https://awscloudfeed.com/whats-new/security/securely-extend-and-access-on-premises-active-directory-domain-controllers-in-aws)
