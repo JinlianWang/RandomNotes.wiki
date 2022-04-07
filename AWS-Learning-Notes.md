@@ -97,6 +97,7 @@
 * [aws x-ray and lambda : the good, the bad and the ugly](https://theburningmonk.com/2017/06/aws-x-ray-and-lambda-the-good-the-bad-and-the-ugly/)
 * [EVENTBRIDGE VS CLOUDWATCH EVENTS, KINESIS AND SNS](https://lumigo.io/blog/eventbridge-vs-cloudwatch-events-kinesis-and-sns/)
 
-## CDK
+## CDK/Cloudformation
 
 * [Finally, the end of YAML? AWS CDK for Serverless](https://medium.com/serverless-transformation/easily-provision-your-cloud-infrastructure-as-code-with-aws-cdk-6e75213550e3)
+* [How to Create IAM Role using CloudFormation](https://cloudkatha.com/how-to-create-iam-role-using-cloudformation/)
