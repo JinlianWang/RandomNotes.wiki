@@ -96,3 +96,7 @@
 * [Capturing Custom, High-Resolution Metrics from Containers Using AWS Step Functions and AWS Lambda](https://aws.amazon.com/blogs/compute/capturing-custom-high-resolution-metrics-from-containers-using-aws-step-functions-and-aws-lambda/) How to use a serverless architecture (Step + Lambda) to publish multiple cloudwatch custom metric every 5 second. 
 * [aws x-ray and lambda : the good, the bad and the ugly](https://theburningmonk.com/2017/06/aws-x-ray-and-lambda-the-good-the-bad-and-the-ugly/)
 * [EVENTBRIDGE VS CLOUDWATCH EVENTS, KINESIS AND SNS](https://lumigo.io/blog/eventbridge-vs-cloudwatch-events-kinesis-and-sns/)
+
+## CDK
+
+*[Finally, the end of YAML? AWS CDK for Serverless](https://medium.com/serverless-transformation/easily-provision-your-cloud-infrastructure-as-code-with-aws-cdk-6e75213550e3)
