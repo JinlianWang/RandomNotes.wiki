@@ -99,4 +99,4 @@
 
 ## CDK
 
-*[Finally, the end of YAML? AWS CDK for Serverless](https://medium.com/serverless-transformation/easily-provision-your-cloud-infrastructure-as-code-with-aws-cdk-6e75213550e3)
+* [Finally, the end of YAML? AWS CDK for Serverless](https://medium.com/serverless-transformation/easily-provision-your-cloud-infrastructure-as-code-with-aws-cdk-6e75213550e3)
