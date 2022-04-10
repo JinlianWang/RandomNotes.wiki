@@ -6,3 +6,6 @@
 * [Interview Questions and Answers!](https://www.youtube.com/channel/UCrtPXCqjm9c7nqgJL-vBSZg)
 * [Amazon Interview Questions – Vetted (2021)](https://www.dayone.careers/blog/amazon-interview-questions/)
 
+## Presentation
+
+* [Articulate Your Project Plan in 15 Minutes or less — or risk losing attention](https://marcgmonday.medium.com/nail-your-pitch-walk-f22a090b136)
