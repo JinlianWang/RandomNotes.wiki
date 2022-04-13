@@ -14,6 +14,7 @@
 * [Locate JSON Web Key Sets](https://auth0.com/docs/secure/tokens/json-web-tokens/locate-json-web-key-sets)
 * [CapitalOne OIDC WellKnown Endpoints](https://authn.capitalone.com/.well-known/openid-configuration)
 * [ITEF: JSON Web Token (JWT)](https://self-issued.info/docs/draft-ietf-oauth-json-web-token.html)
+* [Using Auth0 as an Identity Provider for GraphQL APIs with AWS AppSync](https://aws.amazon.com/blogs/mobile/appsync-auth0/)
 
 
 ## SAML
