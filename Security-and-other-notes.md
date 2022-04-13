@@ -5,6 +5,16 @@
 * [oAuth 2.0 Grant Types](https://docs.pivotal.io/p-identity/1-10/grant-types.html)
 * [OAuth 2.0 Single Sign On Authentication in Chrome Extension](https://medium.com/tech-buddy/oauth-2-0-single-sign-on-authentication-in-chrome-extension-8f3f3ffd89c7)
 
+### OIDC
+
+* [JSON Web Token Structure](https://auth0.com/docs/secure/tokens/json-web-tokens/json-web-token-structure)
+* [Validate JSON Web Tokens](https://auth0.com/docs/secure/tokens/json-web-tokens/validate-json-web-tokens)
+* [node-jsonwebtoken library - git repo](https://github.com/auth0/node-jsonwebtoken)
+* [Navigating RS256 and JWKS](https://auth0.com/blog/navigating-rs256-and-jwks/)
+* [Locate JSON Web Key Sets](https://auth0.com/docs/secure/tokens/json-web-tokens/locate-json-web-key-sets)
+* [CapitalOne OIDC WellKnown Endpoints](https://authn.capitalone.com/.well-known/openid-configuration)
+
+
 ## SAML
 
 * [How SAML Authentication Works](https://auth0.com/blog/how-saml-authentication-works/)
