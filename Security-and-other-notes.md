@@ -15,6 +15,8 @@
 * [CapitalOne OIDC WellKnown Endpoints](https://authn.capitalone.com/.well-known/openid-configuration)
 * [ITEF: JSON Web Token (JWT)](https://self-issued.info/docs/draft-ietf-oauth-json-web-token.html)
 * [Using Auth0 as an Identity Provider for GraphQL APIs with AWS AppSync](https://aws.amazon.com/blogs/mobile/appsync-auth0/)
+* [ID Token and Access Token: What's the Difference?](https://auth0.com/blog/id-token-access-token-what-is-the-difference/) It contains a valid ID Token/JWT Token which can be used to play on [JWT Debugger](https://jwt.io/)
+
 
 
 ## SAML
