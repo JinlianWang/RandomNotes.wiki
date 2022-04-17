@@ -66,9 +66,9 @@
 * [Comparing DynamoDB and MongoDB](https://www.mongodb.com/compare/mongodb-dynamodb)
 * [DynamoDB Developer Guide](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide)
 * [Amazon DynamoDB Accelerator (DAX): A Read-Through/Write-Through Cache for DynamoDB](https://aws.amazon.com/blogs/database/amazon-dynamodb-accelerator-dax-a-read-throughwrite-through-cache-for-dynamodb/)
-* [How to model one-to-many relationships in DynamoDB](https://www.alexdebrie.com/posts/dynamodb-one-to-many/)
 * [Best Practices for Managing Many-to-Many Relationships](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/bp-adjacency-graphs.html)
 * [From relational DB to single DynamoDB table: a step-by-step exploration](https://www.trek10.com/blog/dynamodb-single-table-relational-modeling)
+* [How to model one-to-many relationships in DynamoDB](https://www.alexdebrie.com/posts/dynamodb-one-to-many/)
 * [How to Set Up a Local DynamoDB in a Docker Container](https://medium.com/better-programming/how-to-set-up-a-local-dynamodb-in-a-docker-container-and-perform-the-basic-putitem-getitem-38958237b968)
 * [AMAZON DYNAMODB LABS](https://amazon-dynamodb-labs.com/)
 
