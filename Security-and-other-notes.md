@@ -8,6 +8,7 @@
 ### OIDC
 
 * [JSON Web Token Structure](https://auth0.com/docs/secure/tokens/json-web-tokens/json-web-token-structure)
+* [How to create a Json Web Token (JWT) using OpenSSL shell commands?](https://stackoverflow.com/questions/59002949/how-to-create-a-json-web-token-jwt-using-openssl-shell-commands)
 * [Validate JSON Web Tokens](https://auth0.com/docs/secure/tokens/json-web-tokens/validate-json-web-tokens)
 * [node-jsonwebtoken library - git repo](https://github.com/auth0/node-jsonwebtoken)
 * [Navigating RS256 and JWKS](https://auth0.com/blog/navigating-rs256-and-jwks/)
