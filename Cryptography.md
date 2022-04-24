@@ -2,6 +2,7 @@
 
 * [How to verify AWS KMS asymmetric key signatures locally with OpenSSL](https://aws.amazon.com/blogs/security/how-to-verify-aws-kms-asymmetric-key-signatures-locally-with-openssl/)
 * [Combining encryption and signing with AWS KMS asymmetric keys](https://aws.amazon.com/blogs/security/combining-encryption-and-signing-with-aws-asymmetric-keys/)
+* [How to protect HMACs inside AWS KMS](https://aws.amazon.com/blogs/security/how-to-protect-hmacs-inside-aws-kms/)
 * [AWS CLI: KMS](https://docs.aws.amazon.com/cli/latest/reference/kms/index.html#cli-aws-kms)
 
 ## JWT
