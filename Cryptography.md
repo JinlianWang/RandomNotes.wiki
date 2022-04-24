@@ -1,0 +1,8 @@
+## AWS KMS
+
+* [How to verify AWS KMS asymmetric key signatures locally with OpenSSL](https://aws.amazon.com/blogs/security/how-to-verify-aws-kms-asymmetric-key-signatures-locally-with-openssl/)
+* [AWS CLI: KMS](https://docs.aws.amazon.com/cli/latest/reference/kms/index.html#cli-aws-kms)
+
+## JWT
+
+* [How to create a Json Web Token (JWT) using OpenSSL shell commands?](https://stackoverflow.com/questions/59002949/how-to-create-a-json-web-token-jwt-using-openssl-shell-commands)
