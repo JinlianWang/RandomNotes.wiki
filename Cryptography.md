@@ -24,7 +24,7 @@
 
 * [How to Create SHA256 RSA Signature Using Java](https://www.quickprogrammingtips.com/java/how-to-create-sha256-rsa-signature-using-java.html)
 
-## Encryption
+## Encrypt/Decrypt
 
 
 
