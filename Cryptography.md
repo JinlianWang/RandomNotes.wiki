@@ -20,7 +20,7 @@
 * [What Is HMAC And How Does It Secure File Transfers?](https://www.jscape.com/blog/what-is-hmac-and-how-does-it-secure-file-transfers)
 * [What Is A Key Exchange?](https://www.jscape.com/blog/key-exchange)
 
-## Signature/Signing
+## Sign/Verify
 
 * [How to Create SHA256 RSA Signature Using Java](https://www.quickprogrammingtips.com/java/how-to-create-sha256-rsa-signature-using-java.html)
 
