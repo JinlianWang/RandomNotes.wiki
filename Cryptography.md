@@ -12,3 +12,8 @@
 ## Encoding
 
 * [How Base64 Encoding Works](https://www.lifewire.com/base64-encoding-overview-1166412)
+
+
+## Hashing
+
+* [HMACSHA256](https://docs.microsoft.com/en-us/dotnet/api/system.security.cryptography.hmacsha256?view=net-6.0#remarks)
