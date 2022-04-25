@@ -8,3 +8,7 @@
 ## JWT
 
 * [How to create a Json Web Token (JWT) using OpenSSL shell commands?](https://stackoverflow.com/questions/59002949/how-to-create-a-json-web-token-jwt-using-openssl-shell-commands)
+
+## Encoding
+
+* [How Base64 Encoding Works](https://www.lifewire.com/base64-encoding-overview-1166412)
