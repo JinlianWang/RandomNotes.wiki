@@ -11,9 +11,10 @@
 
 ## Encoding
 
-* [How Base64 Encoding Works](https://www.lifewire.com/base64-encoding-overview-1166412)
+* [How Base64 Encoding Works](https://www.lifewire.com/base64-encoding-overview-1166412) 
 
 
 ## Hashing
 
-* [HMACSHA256](https://docs.microsoft.com/en-us/dotnet/api/system.security.cryptography.hmacsha256?view=net-6.0#remarks)
+* [What Is HMAC And How Does It Secure File Transfers?](https://www.jscape.com/blog/what-is-hmac-and-how-does-it-secure-file-transfers)
+* [HMACSHA256](https://docs.microsoft.com/en-us/dotnet/api/system.security.cryptography.hmacsha256?view=net-6.0#remarks) Hashing is usually keyless, this section explains how a key can be used and mixed with payload, generating a hash value that can only be reproducible, with the knowledge of both key and payload. 
