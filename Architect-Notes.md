@@ -1,3 +1,10 @@
+## Architect Role Defined
+
+* [Solution Architect: Processes, Role Description, Responsibilities, and Certifications](https://www.altexsoft.com/blog/engineering/solution-architect-role/)
+
+
+## Others to to organized 
+
 * [What the heck does a solution architect do anyway?](https://www.equinox.co.nz/blog/what-the-heck-does-solution-architect-do-anyway)
 * [What makes a damn good solution architect?](https://www.equinox.co.nz/blog/what-makes-a-damn-good-solution-architect)
 * [Who is Solution Architect: Processes, Role Description, Responsibilities, and Outcomes](https://www.altexsoft.com/blog/engineering/solution-architect-role/)
