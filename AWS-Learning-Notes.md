@@ -56,9 +56,6 @@
 * [aws-serverless-workshops](https://github.com/aws-samples/aws-serverless-workshops) Code and walkthrough labs to set up serverless applications for Wild Rydes workshops http://wildrydes.com
 * [Using AWS Gateway API, can I access the cookies?](https://stackoverflow.com/questions/35572887/using-aws-gateway-api-can-i-access-the-cookies) Node.js example of accessing and creating of Cookies in aws lambda function. 
 
-## Secrets
-
-* [How To Store Your AWS Lambda Secrets](https://medium.com/better-programming/how-to-store-your-aws-lambda-secrets-cheaply-without-compromising-scalability-or-security-d3e8a250f12c)
 
 ## DynamoDB
 
