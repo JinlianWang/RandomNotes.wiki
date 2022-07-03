@@ -10,3 +10,7 @@
 * [YubiKey OTP Explained](https://developers.yubico.com/OTP/OTPs_Explained.html)
 * [One-Time Password (OTP) Walk-Through](https://developers.yubico.com/OTP/OTP_Walk-Through.html)
 * [Test your YubiKey with Yubico OTP](https://demo.yubico.com/otp/verify)
+
+## FIDO2
+
+* [FIDO2/WebAuthn Introduction](https://developers.yubico.com/WebAuthn/)
