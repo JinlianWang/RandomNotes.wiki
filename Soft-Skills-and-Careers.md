@@ -5,6 +5,7 @@
 * [AMAZON LEADERSHIP PRINCIPLES Interview Questions & Answers](https://www.youtube.com/watch?v=Ta9tCwcMbXs)
 * [Interview Questions and Answers!](https://www.youtube.com/channel/UCrtPXCqjm9c7nqgJL-vBSZg)
 * [Amazon Interview Questions – Vetted (2021)](https://www.dayone.careers/blog/amazon-interview-questions/)
+* [印度人接管硅谷的十大法宝](https://zhuanlan.zhihu.com/p/445750826)
 
 ## Presentation
 
