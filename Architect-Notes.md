@@ -52,6 +52,10 @@
 
 * [What is Sequence Diagram?](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-sequence-diagram/)
 
+## MicroFrontends
+
+* [Micro Frontends](https://micro-frontends.org/)
+
 ## oAuth
 * [Social Login with LinkedIn API and OAuth – Live Coding – Part 1](https://api-university.com/blog/api-usage/social-login-with-linkedin-part-1/)
 * [Social Login with LinkedIn API and OAuth – Live Coding – Part 2](https://api-university.com/blog/api-usage/social-login-with-linkedin-part-2/)
